@@ -1,0 +1,4202 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-28T16:18:10.960Z",
+  "generatedDate": "2026-11-29",
+  "timezone": "Asia/Taipei",
+  "source": "GitHub Actions daily crawler + Google News RSS",
+  "note": "新聞以公開 RSS 自動彙整，僅保留 Google News 發布時間為台灣時間當日且標題/摘要未出現舊日期線索的新聞；社群巡查列出 Facebook、Instagram、Threads、YouTube、Dcard、PTT 的公開搜尋入口，不登入、不抓私人資料。",
+  "strictTodayOnly": true,
+  "feeds": [
+    {
+      "name": "國際重大新聞",
+      "classification": "國際重大新聞",
+      "query": "國際 重大新聞 OR 全球 重大新聞",
+      "region": "國際"
+    },
+    {
+      "name": "與台灣相關的國際新聞",
+      "classification": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞 OR 臺灣 國際 新聞 OR 台海 國際",
+      "region": "國際"
+    },
+    {
+      "name": "台灣重大新聞",
+      "classification": "台灣重大新聞",
+      "query": "台灣 重大新聞 OR 全台 最新新聞",
+      "region": "台灣"
+    },
+    {
+      "name": "彰化縣重要新聞（台灣相關）",
+      "classification": "彰化縣重要新聞",
+      "query": "彰化 台灣 新聞 OR 彰化 縣府 OR 秀水 新聞",
+      "region": "彰化",
+      "mustIncludeAny": [
+        "彰化",
+        "鹿港",
+        "福興",
+        "秀水"
+      ]
+    },
+    {
+      "name": "彰化縣重要新聞",
+      "classification": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞 OR 彰化 最新新聞",
+      "region": "彰化",
+      "mustIncludeAny": [
+        "彰化",
+        "鹿港",
+        "福興",
+        "秀水"
+      ]
+    },
+    {
+      "name": "鹿港與福興地方新聞",
+      "classification": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞 OR 福興 新聞 OR 鹿港 福興",
+      "region": "鹿港",
+      "mustIncludeAny": [
+        "鹿港",
+        "福興"
+      ]
+    },
+    {
+      "name": "地方交通停車",
+      "classification": "彰化縣重要新聞",
+      "query": "彰化 交通 OR 彰化 停車 OR 鹿港 停車 OR 福興 交通 OR 秀水 交通",
+      "region": "彰化",
+      "mustIncludeAny": [
+        "彰化",
+        "鹿港",
+        "福興",
+        "秀水"
+      ]
+    },
+    {
+      "name": "地方民生服務",
+      "classification": "彰化縣重要新聞",
+      "query": "彰化 長照 OR 彰化 醫療 OR 彰化 教育 OR 彰化 社福 OR 秀水 民生",
+      "region": "彰化",
+      "mustIncludeAny": [
+        "彰化",
+        "鹿港",
+        "福興",
+        "秀水"
+      ]
+    },
+    {
+      "name": "地方風險事件",
+      "classification": "彰化縣重要新聞",
+      "query": "彰化 環境 OR 彰化 治安 OR 彰化 災害 OR 鹿港 災害 OR 福興 災害 OR 秀水 災害",
+      "region": "彰化",
+      "mustIncludeAny": [
+        "彰化",
+        "鹿港",
+        "福興",
+        "秀水"
+      ]
+    },
+    {
+      "name": "鹿港福興觀光活動",
+      "classification": "鹿港與福興地方新聞",
+      "query": "鹿港 觀光 OR 鹿港 宮廟 OR 福興 活動 OR 福興 觀光",
+      "region": "鹿港",
+      "mustIncludeAny": [
+        "鹿港",
+        "福興"
+      ]
+    }
+  ],
+  "errors": [],
+  "filteredOut": [
+    {
+      "feed": "國際重大新聞",
+      "query": "國際 重大新聞",
+      "title": "川普關稅加碼、三強重新分權：台灣付出天價，繼續把命運交給別人？",
+      "sourceName": "報新聞 Mega News",
+      "pubDate": "Sat, 28 Nov 2026 11:41:16 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "國際 重大新聞",
+      "title": "11/28國際晚報｜日檢12/6開考前官網遭駭關閉、輝達管制晶片被中企當上海貸款擔保品、神學士刑法把國民分4等",
+      "sourceName": "Storm.mg",
+      "pubDate": "Sat, 28 Nov 2026 10:00:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "國際 重大新聞",
+      "title": "俄國灰帶行動年增16％ 英智庫籲訂紅線：恐有重大傷亡事件",
+      "sourceName": "自由時報",
+      "pubDate": "Sat, 28 Nov 2026 10:45:08 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "國際 重大新聞",
+      "title": "4.5萬席打造360度優質觀賽視野！台灣超巨蛋引進600億投資 中市府攜手民間打造國際級場館",
+      "sourceName": "蕃新聞",
+      "pubDate": "Sat, 28 Nov 2026 14:30:50 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "國際 重大新聞",
+      "title": "聚焦台灣九合一選舉 外媒：2028前重要觀察指標",
+      "sourceName": "中天新聞網",
+      "pubDate": "Sat, 28 Nov 2026 03:01:32 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "國際 重大新聞",
+      "title": "紐西蘭大選結果翻盤 執政聯盟未過半",
+      "sourceName": "世界新聞網",
+      "pubDate": "Sat, 28 Nov 2026 07:08:29 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "國際 重大新聞",
+      "title": "美空軍爆重大資安危機！旗艦雲端平台遭入侵 機敏資料恐外洩 | 國際 | CTWANT",
+      "sourceName": "CTWANT",
+      "pubDate": "Sat, 28 Nov 2026 01:10:26 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "國際 重大新聞",
+      "title": "社評／氣候治理不能被政治綁架- 國際",
+      "sourceName": "旺得富理財網",
+      "pubDate": "Fri, 27 Nov 2026 20:29:29 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "國際 重大新聞",
+      "title": "衛福部社研卓越獎頒獎長庚馬偕慈濟分獲三大獎項- 生活新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Sat, 28 Nov 2026 04:15:58 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "國際 重大新聞",
+      "title": "馬里亞納海溝驚現最深火山噴發 SpaceX獲准發射百萬衛星 | 民視新聞網",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Fri, 27 Nov 2026 21:51:28 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "國際 重大新聞",
+      "title": "金融時報：即便沈伯洋落選 仍是民進黨重要人才、中共最頭痛人物",
+      "sourceName": "鏡報",
+      "pubDate": "Sat, 28 Nov 2026 10:21:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "全球機器人募資翻倍破970億美元 國防無人機吸金超越人型機器人",
+      "sourceName": "商傳媒",
+      "pubDate": "Sat, 28 Nov 2026 13:44:08 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "深海火山與太空AI！科學界發現最深火山噴發紀錄 | 民視新聞網",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Sat, 28 Nov 2026 13:09:34 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "日媒：國民黨失守台中市盧秀燕選2028添隱憂| 國際焦點| 全球",
+      "sourceName": "UDN",
+      "pubDate": "Sat, 28 Nov 2026 14:22:32 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "AI威脅日益加劇：大規模網路故障席捲西方 OpenAI視為比編程更大市場",
+      "sourceName": "鉅亨網",
+      "pubDate": "Sat, 28 Nov 2026 05:00:23 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "【蔡鎤銘專欄】黃仁勳復職掀暗潮：華府權鬥與台灣三重危機- 生活新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Sat, 28 Nov 2026 12:00:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "美國空軍驚傳遭駭！核心雲端平台遭入侵 掌管防空雷達、飛彈庫存",
+      "sourceName": "NOWnews今日新聞",
+      "pubDate": "Sat, 28 Nov 2026 01:20:25 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "美空軍雲端傳遭駭！美官員曝「敏感資訊恐外洩」 五角大廈否認",
+      "sourceName": "TVBS新聞",
+      "pubDate": "Sat, 28 Nov 2026 08:37:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "海洋升溫前所未見！鄭明典憂：氣候變太快",
+      "sourceName": "鏡週刊Mirror Media",
+      "pubDate": "Sat, 28 Nov 2026 01:25:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "國際油價大跌！專家卻曝驚人預測",
+      "sourceName": "自由財經",
+      "pubDate": "Sat, 28 Nov 2026 02:25:01 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "當通訊成為戰略弱點 台灣必須建立全層次國家通訊韌性",
+      "sourceName": "ETtoday新聞雲",
+      "pubDate": "Fri, 27 Nov 2026 22:00:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "伸興、程泰集團達成董事提名共識 程泰獲1席",
+      "sourceName": "鉅亨網",
+      "pubDate": "Sat, 28 Nov 2026 06:12:36 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "太平洋現最深海底火山 SpaceX獲准發射百萬衛星 | 民視新聞網",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Sat, 28 Nov 2026 05:20:03 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "4.5萬席打造360度優質觀賽視野！台灣超巨蛋引進600億投資中市府攜手民間打造國際級場館- 生活新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Sat, 28 Nov 2026 07:03:46 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "鄭永年：深圳APEC，為什麼註定是一個里程碑？",
+      "sourceName": "鉅亨號",
+      "pubDate": "Fri, 27 Nov 2026 23:58:17 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "拚AI轉型 思愛普擬裁至少萬人 約占全球員工1成",
+      "sourceName": "世界新聞網",
+      "pubDate": "Sat, 28 Nov 2026 06:13:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "地方大選成賴清德期中考！澳媒解析九合一 直接牽動2028局勢",
+      "sourceName": "自由時報",
+      "pubDate": "Sat, 28 Nov 2026 03:46:36 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "羽球｜不只「15分制」上路！世界羽聯改革主要賽事 2027年起陸續引進新賽制",
+      "sourceName": "知新聞",
+      "pubDate": "Fri, 27 Nov 2026 23:00:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "臨工重機全球首發VTH150電動輪礦用自卸車，亮相2026上海寶馬展",
+      "sourceName": "鉅聞天下",
+      "pubDate": "Sat, 28 Nov 2026 05:23:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "2027資金進入驗收年，AI、債市與供應鏈都要拿出真本領成績單",
+      "sourceName": "蕃新聞",
+      "pubDate": "Sat, 28 Nov 2026 08:22:59 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "西班牙提前大選將右轉？ 抗川普贏得聲望的桑傑士民調落後",
+      "sourceName": "世界新聞網",
+      "pubDate": "Sat, 28 Nov 2026 01:25:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "主權基金擬聚60兆美元活水 首屆I20峰會鎖定美國市場",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 27 Nov 2026 19:51:15 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "全球科技癱瘓與保險業 AI 大轉彎：Allstate 斷線風暴暴露金融基礎設施新危機",
+      "sourceName": "CMoney投資網誌",
+      "pubDate": "Fri, 27 Nov 2026 17:00:23 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "世界生命科技大會促AI與醫學融合",
+      "sourceName": "TDM",
+      "pubDate": "Sat, 28 Nov 2026 11:26:15 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "基隆新住民以瑜伽舒壓用色彩與心靈對話- 生活新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Sat, 28 Nov 2026 00:49:21 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "民眾個資成牟利工具？桃園警、越籍女友人涉收賄洩密 2人遭羈押禁見",
+      "sourceName": "民視新聞網",
+      "pubDate": "Sat, 28 Nov 2026 07:22:14 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "全球微短劇規模衝200億美元 面臨行銷成本攀升變現挑戰",
+      "sourceName": "商傳媒",
+      "pubDate": "Fri, 27 Nov 2026 16:42:42 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "美食無需翻譯…川普念念不忘中國菜 普亭打包帶上飛機",
+      "sourceName": "世界新聞網",
+      "pubDate": "Fri, 27 Nov 2026 18:03:38 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "全球香水禮盒套組市場展望至2035年：高階化與體驗式送禮帶動成長",
+      "sourceName": "IndexBox",
+      "pubDate": "Fri, 27 Nov 2026 23:36:05 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "被套組市場展望2035：高階化與電子商務推動成長 - 新聞與統計",
+      "sourceName": "IndexBox",
+      "pubDate": "Fri, 27 Nov 2026 20:51:05 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "IMO MEPC 85：清潔航運聯盟促維持氣候雄心 - 新聞與統計",
+      "sourceName": "IndexBox",
+      "pubDate": "Sat, 28 Nov 2026 04:20:27 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "桃園大溪高中棒球隊遠征美國「七連勝」奪貝比魯斯16-18U世界冠軍| 專欄",
+      "sourceName": "三立新聞",
+      "pubDate": "Fri, 27 Nov 2026 18:01:31 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "亞歷山卓每年下沉6公釐，比全球海平面上升還快",
+      "sourceName": "Martin Cid Magazine",
+      "pubDate": "Sat, 28 Nov 2026 13:16:35 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "全球八成股市資金湧入美國 投資家夏爾馬示警泡沫風險",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Sat, 28 Nov 2026 13:57:07 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "習頭銜突變！北京反常保持沉默 美軍新據點曝光？戰略布局直連南海台海 【全球視野】",
+      "sourceName": "禁闻网",
+      "pubDate": "Sat, 28 Nov 2026 11:21:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "黃仁勳昔豪宅內裝曝光！私人酒窖、跑車全入鏡 妻私下一面曝光",
+      "sourceName": "壹蘋新聞網",
+      "pubDate": "Sat, 28 Nov 2026 01:49:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "埃及開羅環狀公路發生貨車追撞油罐車重大火警，釀成至少31人死亡、21人受傷，檢方已下令逮捕涉案駕駛。",
+      "sourceName": "The Taiwan Times",
+      "pubDate": "Fri, 27 Nov 2026 16:24:05 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "國際藝術節舞蹈賽新加坡登場台灣新秀交流拓視野| 文化",
+      "sourceName": "中央社 CNA",
+      "pubDate": "Sat, 28 Nov 2026 08:10:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "台灣「九合一」選舉開票結果實時更新",
+      "sourceName": "BBC",
+      "pubDate": "Sat, 28 Nov 2026 13:02:15 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "1151128《今日國際重點新聞》",
+      "sourceName": "台灣華報",
+      "pubDate": "Sat, 28 Nov 2026 00:33:43 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "台灣“九合一”選舉：民進黨奪回台中，蔣萬安連任台北市長",
+      "sourceName": "美南新聞",
+      "pubDate": "Sat, 28 Nov 2026 14:25:51 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "「92-96-95」台灣HIV防治數據超越國際！但仍有進步空間 「原因」曝",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 09:03:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "九合一大選》國際媒體關注選舉結果對東亞局勢與全球經濟的衝擊| 政治",
+      "sourceName": "Newtalk新聞",
+      "pubDate": "Sat, 28 Nov 2026 12:51:55 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "【彭博：台灣地方選舉牽動2028大選版圖 中國密切關注】 首都台北出乎意料的膠著戰況更燃起選民熱情！ （#豬頭皮）",
+      "sourceName": "Facebook",
+      "pubDate": "Sat, 28 Nov 2026 04:24:01 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "11/28國際早報｜立陶宛前總理批台灣代表處改名爭議「有失尊嚴」、中國企業家具名信要習近平退任、中國大使：涉台爭議熊貓暫不送光州| 國際中心| 新聞",
+      "sourceName": "Storm.mg",
+      "pubDate": "Fri, 27 Nov 2026 23:45:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "301台灣稅率仍具優勢! 新纖估Q4營運仍高檔| 產經",
+      "sourceName": "非凡新聞台",
+      "pubDate": "Sat, 28 Nov 2026 10:22:47 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "彭博解析台灣九合一：國民黨擋下綠營奪首都 多縣市失守成隱憂",
+      "sourceName": "知新聞",
+      "pubDate": "Sat, 28 Nov 2026 12:46:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "[外稿新聞]-從太空教育走向太空產業台灣學聯布局國際人才與產學合作新契機",
+      "sourceName": "https://www.atanews.net/",
+      "pubDate": "Sat, 28 Nov 2026 09:16:04 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "日媒關注台灣選舉 直指中國持續施壓",
+      "sourceName": "自由時報",
+      "pubDate": "Sat, 28 Nov 2026 03:39:10 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "日媒聚焦台灣地方選舉！關注民進黨能否力挽狂瀾 AI假訊息暴增8成",
+      "sourceName": "ETtoday新聞雲",
+      "pubDate": "Sat, 28 Nov 2026 11:37:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "臺中榮總攜手北美醫師協會 「2026台灣–北美醫療生技產業論壇」聚焦AI智慧醫療與國際合作",
+      "sourceName": "行銷人",
+      "pubDate": "Sat, 28 Nov 2026 12:15:25 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "台灣「九合一」選舉BBC視像直播",
+      "sourceName": "BBC",
+      "pubDate": "Sat, 28 Nov 2026 09:00:35 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "日媒評析台灣九合一選舉：藍營守住台北 民進黨版圖增、備戰2028",
+      "sourceName": "知新聞",
+      "pubDate": "Sat, 28 Nov 2026 13:16:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "川普關稅加碼、三強重新分權：台灣付出天價，繼續把命運交給別人？",
+      "sourceName": "行銷人",
+      "pubDate": "Sat, 28 Nov 2026 12:15:12 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "洛馬公開4000噸級「國際級巡防艦」跟台灣輕巡有設計淵源！已向9國推銷",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Fri, 27 Nov 2026 22:31:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "台灣2026九合一選舉外媒都在關注什麼？沈伯洋、雙北選戰成主要焦點 | 國際中心 | 新聞",
+      "sourceName": "Storm.mg",
+      "pubDate": "Sat, 28 Nov 2026 09:15:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "沈伯洋票數落後取消國際記者會 預計19:35上台│直播",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 11:29:27 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "聚焦台灣九合一選舉 外媒：2028前重要觀察指標",
+      "sourceName": "中天新聞網",
+      "pubDate": "Sat, 28 Nov 2026 03:01:32 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "11/28國際晚報｜日檢12/6開考前官網遭駭關閉、輝達管制晶片被中企當上海貸款擔保品、神學士刑法把國民分4等",
+      "sourceName": "Storm.mg",
+      "pubDate": "Sat, 28 Nov 2026 10:00:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "《會稽國中心發明社揚威國際跨校發明團隊勇奪三金三銀》生活創意化為實用發明青年學子展現臺灣科技創新實力",
+      "sourceName": "天晴報媒體",
+      "pubDate": "Sat, 28 Nov 2026 09:27:41 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "賴清德：選舉總有勝負民主永遠是贏家| 政壇風雲錄| 台灣 | 世界新聞網",
+      "sourceName": "世界新聞網",
+      "pubDate": "Sat, 28 Nov 2026 13:30:16 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "國際藝術節舞蹈賽新加坡登場 台灣舞者異國交流 (圖)",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 08:06:32 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "洛馬4000噸級「國際級巡防艦」與台灣輕巡有設計淵源已向9國推銷- 生活新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Sat, 28 Nov 2026 07:55:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "大選快評／力抗「洋流幻象」 蔣萬安三大關鍵守住首都藍天| 政壇風雲錄| 台灣 | 世界新聞網",
+      "sourceName": "世界新聞網",
+      "pubDate": "Sat, 28 Nov 2026 12:16:37 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "台灣選舉引國際關注！路透：中國持續軍事施壓 官媒猛轟沈伯洋",
+      "sourceName": "自由時報",
+      "pubDate": "Sat, 28 Nov 2026 04:52:04 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "測試登陸台灣？ 美國衛星拍到福建「民船搭橋」",
+      "sourceName": "華視新聞網",
+      "pubDate": "Sat, 28 Nov 2026 01:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "國語實小Lumos主題書展 即日起至12月18日點亮國際與和平",
+      "sourceName": "蕃新聞",
+      "pubDate": "Sat, 28 Nov 2026 07:35:45 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "1151128《今日觀光旅遊重點新聞》",
+      "sourceName": "台灣華報",
+      "pubDate": "Sat, 28 Nov 2026 02:21:12 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "1151128《今日國內重點新聞》",
+      "sourceName": "台灣華報",
+      "pubDate": "Sat, 28 Nov 2026 00:38:43 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "傳南韓國情院為營救情報員 擬向中國提供台灣情資惹美震怒",
+      "sourceName": "自由時報",
+      "pubDate": "Fri, 27 Nov 2026 21:56:28 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "柯文哲隔近3年再投票稱「沒特殊心情」下午才投票因AI說人少| 政壇風雲錄| 台灣 | 世界新聞網",
+      "sourceName": "世界新聞網",
+      "pubDate": "Sat, 28 Nov 2026 07:31:54 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "台灣選舉像嘉年華！法新社直擊選民瘋飄帶 綁上寵物與包包",
+      "sourceName": "自由時報",
+      "pubDate": "Sat, 28 Nov 2026 03:14:50 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "吳承祐獲國際肯定! 北港媽祖走向國際視野",
+      "sourceName": "台灣生活新聞",
+      "pubDate": "Sat, 28 Nov 2026 06:05:54 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "日檢JLPT官網爆資安危機緊急關閉官方：12／6考試照常舉行- 國際新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Sat, 28 Nov 2026 09:46:12 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "北市中山大同 綠4席全壘打",
+      "sourceName": "美洲台灣日報",
+      "pubDate": "Sat, 28 Nov 2026 13:28:50 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "不只去首爾！韓聯社：台灣旅客更愛釜山，金海機場入境比例連3月超越仁川 | 李靖棠 | 新聞",
+      "sourceName": "Storm.mg",
+      "pubDate": "Sat, 28 Nov 2026 02:25:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "地方大選成賴清德期中考！澳媒解析九合一 直接牽動2028局勢",
+      "sourceName": "自由時報",
+      "pubDate": "Sat, 28 Nov 2026 03:46:36 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "支持者喊「啟臣轉何 迎接欣時代」何欣純當選台中市長",
+      "sourceName": "世界新聞網",
+      "pubDate": "Sat, 28 Nov 2026 15:07:03 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "台灣人瘋釜山！連續3個月「金海機場入境」超車仁川 9月飆40.7%",
+      "sourceName": "ETtoday新聞雲",
+      "pubDate": "Sat, 28 Nov 2026 06:14:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "秦慧珠投票現場突哽咽！坦言承受巨大壓力- 生活新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Sat, 28 Nov 2026 01:45:42 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "基隆運動i台灣2.0國民體育日熱鬧開幕 謝國樑：打造運動城市 讓健康成為基隆日常",
+      "sourceName": "基隆市政府",
+      "pubDate": "Fri, 27 Nov 2026 18:29:40 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "蘇巧慧選前之夜賴清德：讓李四川退休好了| 台灣即時| 台灣 | 世界新聞網",
+      "sourceName": "世界新聞網",
+      "pubDate": "Fri, 27 Nov 2026 22:22:50 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "開票過半持續落後 沈伯洋取消國際記者會 將對支持者發表談話",
+      "sourceName": "世界新聞網",
+      "pubDate": "Sat, 28 Nov 2026 11:20:23 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "美國酒店華裔協會 領導層續任至2028",
+      "sourceName": "世界新聞網",
+      "pubDate": "Sat, 28 Nov 2026 06:00:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "黃偉哲訪視無人機業者 促進產業轉型",
+      "sourceName": "蕃新聞",
+      "pubDate": "Sat, 28 Nov 2026 04:09:15 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "無人機襲科威特釀2義大利人死亡 聯合國秘書長籲各方克制",
+      "sourceName": "世界新聞網",
+      "pubDate": "Fri, 27 Nov 2026 19:31:41 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "即時開票／2026台灣縣市長選舉 藍綠白爭鋒實況",
+      "sourceName": "世界新聞網",
+      "pubDate": "Sat, 28 Nov 2026 01:17:02 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "被跳過的城市",
+      "sourceName": "世界新聞網",
+      "pubDate": "Sat, 28 Nov 2026 06:00:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "台經濟成長上修13.28%創48年新高 明年人均GDP挑戰5萬美元",
+      "sourceName": "世界新聞網",
+      "pubDate": "Sat, 28 Nov 2026 01:55:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "南韓爆向中國提供「台灣機密」救情報員 惹怒美國",
+      "sourceName": "ETtoday新聞雲",
+      "pubDate": "Fri, 27 Nov 2026 22:06:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "川普稱普亭「我的朋友」澤倫斯基直呼奇怪",
+      "sourceName": "世界新聞網",
+      "pubDate": "Fri, 27 Nov 2026 16:31:35 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "一級國際賽連6年 台棒挑戰全in",
+      "sourceName": "自由體育",
+      "pubDate": "Fri, 27 Nov 2026 21:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "IBM限H-1B員工年底前調離美或離職⋯今日5件事",
+      "sourceName": "世界新聞網",
+      "pubDate": "Fri, 27 Nov 2026 18:39:03 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "【新聞直擊】廢掉伊朗！以軍爆末日計劃 烏激光武器首殺！",
+      "sourceName": "新唐人電視台",
+      "pubDate": "Sat, 28 Nov 2026 11:25:02 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "台灣投票前夕中共45機艦船圍台 27架次共機越海峽中線",
+      "sourceName": "VOCO News",
+      "pubDate": "Sat, 28 Nov 2026 11:14:39 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "來台觀選「嘆中國落後台灣50年」 他激動落淚",
+      "sourceName": "壹蘋新聞網",
+      "pubDate": "Sat, 28 Nov 2026 04:37:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "傳南韓國情院為救遭拘留情報人員 向北京提供台灣情報",
+      "sourceName": "VOCO News",
+      "pubDate": "Sat, 28 Nov 2026 09:13:05 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "林佳龍倡「台灣模式」拚經貿外交 組團插旗美歐科技重鎮",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Sat, 28 Nov 2026 07:29:51 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "【新聞大破解】台灣大選三層意義 韌性大考反擊中共介選",
+      "sourceName": "新唐人電視台",
+      "pubDate": "Fri, 27 Nov 2026 22:35:57 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "「桃茶沙龍」臺灣茶博會圓滿推廣 展現百年茶鄉風味 競賽多項獲獎彰顯桃園製茶實力",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Sat, 28 Nov 2026 01:00:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "城市夥伴相挺失智友善 「憶起來開唱」",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 27 Nov 2026 22:20:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "影音／外媒解析台灣九合一大選！ 2028前哨戰、洋流現象引國際關注",
+      "sourceName": "TVBS新聞",
+      "pubDate": "Sat, 28 Nov 2026 14:55:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "川普關稅加碼、三強重新分權：台灣付出天價，繼續把命運交給別人？",
+      "sourceName": "蕃新聞",
+      "pubDate": "Sat, 28 Nov 2026 11:41:16 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "沈榮欽國際視野》《經濟學人》今天做了一件令人玩味的事",
+      "sourceName": "自由評論網",
+      "pubDate": "Sat, 28 Nov 2026 13:00:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "「台灣百Ways」線上環島 再抽舊金山台北來回機票",
+      "sourceName": "世界新聞網",
+      "pubDate": "Sat, 28 Nov 2026 06:04:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "臺灣車輛產業首例！車輛中心OmniDrive電動巴士全方位智慧駕駛安全系統獲研發界奧斯卡獎 - Yahoo",
+      "sourceName": "Yahoo - 汽機車",
+      "pubDate": "Sat, 28 Nov 2026 08:47:24 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "蔣萬安領先沈伯洋 中學者：雙城論壇存續不輕易受台獨勢力衝擊",
+      "sourceName": "世界新聞網",
+      "pubDate": "Sat, 28 Nov 2026 13:10:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "台灣九合一選舉討論 中國社群微博相關話題內容被限流或屏蔽",
+      "sourceName": "放言Fount Media",
+      "pubDate": "Sat, 28 Nov 2026 13:29:59 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "《會稽國中心發明社揚威國際跨校發明團隊勇奪三金三銀》生活創意化為實用發明青年學子展現臺灣科技創新實力",
+      "sourceName": "https://www.atanews.net/",
+      "pubDate": "Sat, 28 Nov 2026 06:35:59 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "「洋流」快速崛起外溢凝聚綠營基本盤洪孟楷：國民黨面臨一大課題| 政壇風雲錄| 台灣 | 世界新聞網",
+      "sourceName": "世界新聞網",
+      "pubDate": "Sat, 28 Nov 2026 12:05:58 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "高科大蘇國瑋特聘教授赴韓國首爾大學交流 領航亞洲人因科技開創新局",
+      "sourceName": "環球日報社",
+      "pubDate": "Sat, 28 Nov 2026 03:29:50 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "旅日女星「美人魚」陳惠珠92歲離世 曾演出「東京假期」",
+      "sourceName": "世界新聞網",
+      "pubDate": "Sat, 28 Nov 2026 14:06:05 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "溫哥華台灣貿易中心看好台灣遊艇出口加拿大市場前景 鼓勵貿易商趁早卡位",
+      "sourceName": "自由時報",
+      "pubDate": "Fri, 27 Nov 2026 23:18:08 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "龐佩奧專訪直言「很擔心」川普對台政策！稱台戰力較10年前大躍進 籲美正式承認台灣",
+      "sourceName": "上報Up Media",
+      "pubDate": "Sat, 28 Nov 2026 05:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "教育部與愛達荷州、奧克拉荷馬州續簽教育備忘錄 落實北卡州交流",
+      "sourceName": "報新聞 Mega News",
+      "pubDate": "Sat, 28 Nov 2026 04:03:34 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "僑委會表揚國際青年親善大使 13名僑青獲選共15人返台",
+      "sourceName": "蕃新聞",
+      "pubDate": "Sat, 28 Nov 2026 04:09:54 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "民眾黨拿下逾30席議員 柯文哲：明早所有黨公職認真工作",
+      "sourceName": "世界新聞網",
+      "pubDate": "Sat, 28 Nov 2026 15:26:55 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "台灣技術參與國際太空研究 休斯生技 RenoFlavone®入選歐洲科研合作計畫",
+      "sourceName": "三立新聞",
+      "pubDate": "Sat, 28 Nov 2026 09:00:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "台灣觀光逆差擴大！前10月出國人次創新高赴日旅客年增近百萬- 生活新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Sat, 28 Nov 2026 03:20:16 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "高雄港區新聞網 / 從碼頭到水花園！高雄港迎新加坡師生 探索智慧港口與低碳轉型",
+      "sourceName": "台灣新聞雲報",
+      "pubDate": "Sat, 28 Nov 2026 02:21:09 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "台灣地方選舉投票登場 中國軍機艦擾台官媒重砲抨擊候選人 | 民視新聞網",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Sat, 28 Nov 2026 08:37:18 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "一級國際賽連6年 台棒挑戰全in | 自由電子報",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Fri, 27 Nov 2026 21:31:48 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "AI需求擴張 台灣景氣連11紅再寫最長紀錄",
+      "sourceName": "世界新聞網",
+      "pubDate": "Sat, 28 Nov 2026 06:13:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "台灣選舉像嘉年華！法新社直擊選民瘋飄帶 綁上寵物與包包",
+      "sourceName": "自由時報",
+      "pubDate": "Sat, 28 Nov 2026 03:14:50 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "洋流效應外溢南加 返台投票者增",
+      "sourceName": "世界新聞網",
+      "pubDate": "Sat, 28 Nov 2026 06:00:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "郵局宣布12/1起「1重要服務」大變動！全台灣同步影響， 最新規定限制一次看",
+      "sourceName": "Storm.mg",
+      "pubDate": "Sat, 28 Nov 2026 05:14:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "台選舉快評／彰化再度政黨輪替 單親媽媽陳素月當選",
+      "sourceName": "世界新聞網",
+      "pubDate": "Sat, 28 Nov 2026 12:26:28 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "本田在中國連33月跌後力挽狂瀾 2028年前將推11款新車型",
+      "sourceName": "世界新聞網",
+      "pubDate": "Sat, 28 Nov 2026 04:47:19 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "歐美資安事件連環爆 駭客與企業、政府AI軍備競賽",
+      "sourceName": "世界新聞網",
+      "pubDate": "Sat, 28 Nov 2026 00:15:36 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "陳文茜獲國際殊榮！勇奪AMMPE「女性領導力獎」 表彰媒體影響力",
+      "sourceName": "TVBS新聞",
+      "pubDate": "Sat, 28 Nov 2026 02:28:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "小參數大效能！鴻海AI語言模型FoxBrain 單台伺服器就能跑",
+      "sourceName": "TVBS新聞",
+      "pubDate": "Sat, 28 Nov 2026 02:39:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "台選舉／台北市「章魚里」投票人潮比以往更踴躍 里民直呼很緊張",
+      "sourceName": "世界新聞網",
+      "pubDate": "Sat, 28 Nov 2026 01:46:16 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "無人機襲科威特釀2義大利人死亡 聯合國秘書長籲各方克制",
+      "sourceName": "世界新聞網",
+      "pubDate": "Fri, 27 Nov 2026 19:31:43 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "黃仁勳來台？同型專機清晨飛抵松山 投票日引聯想",
+      "sourceName": "壹蘋新聞網",
+      "pubDate": "Fri, 27 Nov 2026 22:40:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "川普關稅加碼、三強重新分權：台灣付出天價，繼續把命運交給別人？",
+      "sourceName": "報新聞 Mega News",
+      "pubDate": "Sat, 28 Nov 2026 11:41:16 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "自由開講》你的光復 我的亡國 台灣人要珍惜得來不易的民主",
+      "sourceName": "自由評論網",
+      "pubDate": "Sat, 28 Nov 2026 10:00:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "梅朗雄：若當選法國總統，將立即重啟與中國對話，並拒絕“幫助美國人與中國人開戰”",
+      "sourceName": "RFI",
+      "pubDate": "Sat, 28 Nov 2026 09:22:49 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "台灣地方選舉投票登場 中國機艦船台海周邊活動 | 路透社",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Sat, 28 Nov 2026 08:20:03 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "花俊雄觀點：美軍六大局限，令其不敢介入台海衝突 | 花俊雄 | 評論",
+      "sourceName": "Storm.mg",
+      "pubDate": "Fri, 27 Nov 2026 22:50:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "林佳龍倡「台灣模式」拚經貿外交 組團插旗美歐科技重鎮",
+      "sourceName": "蕃新聞",
+      "pubDate": "Sat, 28 Nov 2026 07:29:51 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "國際法庭駁回阿根廷請求 英國獲准繼續於福克蘭群島鑽油",
+      "sourceName": "民視新聞網",
+      "pubDate": "Sat, 28 Nov 2026 12:24:34 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "投票前又來！共軍45機艦船擾台、27架次共機越中線 國軍緊盯",
+      "sourceName": "TVBS新聞",
+      "pubDate": "Sat, 28 Nov 2026 03:05:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "陸軍6類24型現役武器裝備集中展呈直20T將首秀珠海航展- 內地",
+      "sourceName": "大公文匯網",
+      "pubDate": "Fri, 27 Nov 2026 23:56:49 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "中國美食將進入聯合國教科文組織非物質文化遺產名錄",
+      "sourceName": "RFI",
+      "pubDate": "Fri, 27 Nov 2026 23:34:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "自由開講》一份通稿，不該定義美國的台灣政策",
+      "sourceName": "自由評論網",
+      "pubDate": "Sat, 28 Nov 2026 01:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "國際法庭駁回阿根廷請求 英國獲准繼續福克蘭群島探勘石油",
+      "sourceName": "民視新聞網",
+      "pubDate": "Sat, 28 Nov 2026 13:29:39 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "法國世界報 - 在中國，“中國製造”已經成為一種時尚",
+      "sourceName": "RFI",
+      "pubDate": "Fri, 27 Nov 2026 23:37:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "國際法庭駁回阿根廷請求 准英國在福克蘭群島周邊鑽油",
+      "sourceName": "民視新聞網",
+      "pubDate": "Sat, 28 Nov 2026 12:04:32 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "法國陷入經濟衰退",
+      "sourceName": "RFI",
+      "pubDate": "Fri, 27 Nov 2026 21:54:11 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "接班人問題是死結？",
+      "sourceName": "RFI",
+      "pubDate": "Fri, 27 Nov 2026 22:32:50 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "沈伯洋力拚翻轉台北！開票持續緊咬蔣萬安 暫定取消國際記者會",
+      "sourceName": "民視新聞網",
+      "pubDate": "Sat, 28 Nov 2026 10:23:19 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "台灣九合一大選陸續開票中 備受矚目雙北市長選戰拉鋸由蔣萬安與李四川領先",
+      "sourceName": "RFI",
+      "pubDate": "Sat, 28 Nov 2026 11:21:32 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "台灣九合一地方選舉：台當局警告選舉面臨北京干預風險",
+      "sourceName": "RFI",
+      "pubDate": "Fri, 27 Nov 2026 21:08:45 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "因南韓生隙 北韓飛彈暫停輸俄",
+      "sourceName": "自由時報",
+      "pubDate": "Fri, 27 Nov 2026 21:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "MLS季後賽Columbus傷停補時絕殺 邁阿密國際衛冕夢碎",
+      "sourceName": "民視新聞網",
+      "pubDate": "Sat, 28 Nov 2026 03:43:50 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "中越海軍北部灣舉行反恐聯合巡邏 河內聯訓提升打擊恐怖主義犯罪力量",
+      "sourceName": "TVB",
+      "pubDate": "Fri, 27 Nov 2026 23:21:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "外媒：台灣選舉藍綠互有攻守綠營雖台北落敗但其他縣市有斬獲| 大選結果各界評| 要聞",
+      "sourceName": "UDN",
+      "pubDate": "Sat, 28 Nov 2026 13:18:25 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "王忠銘展現團隊執行力務實推動重大建設為勝選關鍵| 政治",
+      "sourceName": "中央社 CNA",
+      "pubDate": "Sat, 28 Nov 2026 12:06:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "台灣「九合一」選舉BBC視像直播",
+      "sourceName": "BBC",
+      "pubDate": "Sat, 28 Nov 2026 09:00:35 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "川普關稅加碼、三強重新分權：台灣付出天價，繼續把命運交給別人？",
+      "sourceName": "報新聞 Mega News",
+      "pubDate": "Sat, 28 Nov 2026 11:41:16 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "核能公投過關！同意票突破法定門檻 台灣能源政策迎來重大轉折",
+      "sourceName": "博識高科技",
+      "pubDate": "Sat, 28 Nov 2026 12:48:50 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "牽動2028最大意外：百里侯大戰國民黨失守台中！",
+      "sourceName": "台灣好報",
+      "pubDate": "Sat, 28 Nov 2026 15:03:05 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "聚焦台灣九合一選舉 外媒：2028前重要觀察指標",
+      "sourceName": "中天新聞網",
+      "pubDate": "Sat, 28 Nov 2026 03:01:32 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "4.5萬席打造360度優質觀賽視野！台灣超巨蛋引進600億投資 中市府攜手民間打造國際級場館",
+      "sourceName": "蕃新聞",
+      "pubDate": "Sat, 28 Nov 2026 14:30:50 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "【蔡鎤銘專欄】黃仁勳復職掀暗潮：華府權鬥與台灣三重危機- 生活新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Sat, 28 Nov 2026 12:00:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "謝謝嘉義！王美惠：用每一天認真回報信任",
+      "sourceName": "台灣新聞雲報",
+      "pubDate": "Sat, 28 Nov 2026 14:26:56 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "快訊》鄭麗文現身沒承認敗選、沒提請辭 喊「立刻準備2028大選」",
+      "sourceName": "Newtalk新聞",
+      "pubDate": "Sat, 28 Nov 2026 13:53:22 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "台灣「九合一」選舉開票結果實時更新",
+      "sourceName": "BBC",
+      "pubDate": "Sat, 28 Nov 2026 13:02:15 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "外媒：台灣選舉藍綠互有攻守綠營雖台北落敗但其他縣市有斬獲| 國際焦點| 全球",
+      "sourceName": "UDN",
+      "pubDate": "Sat, 28 Nov 2026 13:18:25 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "民眾黨議員席次翻倍、全台成立6議會黨團黃國昌：用成績證明站穩腳步| 政治",
+      "sourceName": "Newtalk新聞",
+      "pubDate": "Sat, 28 Nov 2026 13:24:47 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "守住南台灣版圖 周春米宣布連任屏東縣長",
+      "sourceName": "蕃新聞",
+      "pubDate": "Sat, 28 Nov 2026 13:10:33 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "市長勝選、議會單獨過半民進黨高市黨部創歷史紀錄| 政治",
+      "sourceName": "Newtalk新聞",
+      "pubDate": "Sat, 28 Nov 2026 15:03:22 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "外媒看台灣選舉：從縣市選戰 看下一代領袖和2028布局",
+      "sourceName": "UDN",
+      "pubDate": "Sat, 28 Nov 2026 08:01:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "安達人壽攜手華南銀行 開賣「卡放心美元重大傷病終身健康保險」",
+      "sourceName": "ENN台灣電報",
+      "pubDate": "Sat, 28 Nov 2026 14:16:58 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "台灣水泥斥資1.62億美元造新船 大舉擴增散裝航運船隊",
+      "sourceName": "蕃新聞",
+      "pubDate": "Sat, 28 Nov 2026 10:52:27 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "當通訊成為戰略弱點 台灣必須建立全層次國家通訊韌性",
+      "sourceName": "ETtoday新聞雲",
+      "pubDate": "Fri, 27 Nov 2026 22:00:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "地方大選成賴清德期中考！澳媒解析九合一 直接牽動2028局勢",
+      "sourceName": "自由時報",
+      "pubDate": "Sat, 28 Nov 2026 03:46:36 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "【新聞大破解】台灣大選三層意義 韌性大考反擊中共介選",
+      "sourceName": "新唐人電視台",
+      "pubDate": "Fri, 27 Nov 2026 22:35:57 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "不斷更新／全台22縣市長當選名單一次看",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 15:50:20 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "九合一選舉開票結果縣市長完整當選名單| 政治",
+      "sourceName": "中央社 CNA",
+      "pubDate": "Sat, 28 Nov 2026 15:18:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "2026九合一縣市長票都開完了！全台當選結果一途看懂， 雲林縣長票數咬超近",
+      "sourceName": "Storm.mg",
+      "pubDate": "Sat, 28 Nov 2026 15:31:53 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "九合一選舉／全台22縣市首長當選名單一次看",
+      "sourceName": "三立新聞",
+      "pubDate": "Sat, 28 Nov 2026 13:46:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "2026九合一大選》全台22縣市長選舉結果一次看！最新開票進度及當選名單持續更新",
+      "sourceName": "財訊",
+      "pubDate": "Sat, 28 Nov 2026 08:13:25 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "2026九合一開票即時結果》22縣市長當選名單與得票率（不斷更新）",
+      "sourceName": "TVBS新聞",
+      "pubDate": "Sat, 28 Nov 2026 13:18:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "2026九合一大選》全台22縣市長當選名單一次看！最新藍綠版圖「藍10綠9」，開票進度及當選名單持續更新",
+      "sourceName": "今周刊",
+      "pubDate": "Sat, 28 Nov 2026 13:15:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "2026 九合一大選即時開票｜公視新聞 ｜ 公視新聞 PNN",
+      "sourceName": "公視新聞",
+      "pubDate": "Sat, 28 Nov 2026 07:51:45 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "不斷更新／1128九合一大選 六都＋全台縣市長即時開票詳細看 | 政治快訊 | 要聞",
+      "sourceName": "NOWnews今日新聞",
+      "pubDate": "Sat, 28 Nov 2026 12:58:58 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "台中、宜蘭、新竹縣變天！22縣市長最新名單一次看 花蓮、雲林恐驗票",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 13:15:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "全台議員選舉即時開票／22縣市919席誰當選？激戰選區、熱門候選人及連霸紀錄一次看| 議員選情觀察站| 要聞",
+      "sourceName": "UDN",
+      "pubDate": "Sat, 28 Nov 2026 07:58:14 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "11/28九合一開票不斷更新！六都戰況即時直播 全台22 縣市最新得票結果一次看",
+      "sourceName": "Storm.mg",
+      "pubDate": "Sat, 28 Nov 2026 09:16:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "2026九合一大選開票實況 中央社即時更新不搶快不灌票 | 政治",
+      "sourceName": "中央社 CNA",
+      "pubDate": "Sat, 28 Nov 2026 07:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "九合一大選結果出爐！藍營「1屍5命」綠翻轉台中 完整當選名單一次看",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 15:30:13 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "11/28九合一開票電視新聞台直播懶人包！22縣市長戰況即時看， 最新直播連結總整理",
+      "sourceName": "Storm.mg",
+      "pubDate": "Sat, 28 Nov 2026 08:01:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "不斷更新／全台22縣市長當選名單一次看| NOWNEWS今日新聞",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Sat, 28 Nov 2026 08:20:08 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "全台關注選舉開票 中國微博熱搜談綜藝節目",
+      "sourceName": "自由時報",
+      "pubDate": "Sat, 28 Nov 2026 09:07:08 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "2026 九合一選舉當選名單：全台 22 縣市長、六都開票結果、各政黨席次一次看",
+      "sourceName": "蘋果仁",
+      "pubDate": "Sat, 28 Nov 2026 14:28:48 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "2026 縣市長選舉開票結果｜全台 22 縣市即時票數、當選名單",
+      "sourceName": "硬是要學",
+      "pubDate": "Sat, 28 Nov 2026 07:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "全台最狂唱票名場面來了！王妃親赴開票所「目睹震撼一幕」當場激動反應曝光",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 08:40:55 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "九合一選舉／全台最大票倉！好天氣助攻 新北市中午前投票率破3成",
+      "sourceName": "三立新聞",
+      "pubDate": "Sat, 28 Nov 2026 05:58:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "台灣九合一大選全球矚目 本報即時開票完整呈現",
+      "sourceName": "自由時報",
+      "pubDate": "Sat, 28 Nov 2026 06:00:01 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "《寶可夢》30 週年主題快閃店全台巡迴！最新主題周邊開賣 消費贈紀念貼紙、圖卡",
+      "sourceName": "上報Up Media",
+      "pubDate": "Sat, 28 Nov 2026 05:00:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "2026九合一選舉懶人包》投票時間、選哪九個、候選人名單與核電公投整理",
+      "sourceName": "TVBS新聞",
+      "pubDate": "Fri, 27 Nov 2026 23:18:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "全台最晚開完！雲林縣長激戰翻盤 劉建國險勝張嘉郡173票",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Sat, 28 Nov 2026 15:34:48 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "「台灣第七都」藍天變綠地！陳素月宣布當選彰化縣長",
+      "sourceName": "震傳媒",
+      "pubDate": "Sat, 28 Nov 2026 11:43:51 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "快新聞／彰化「兩藍一綠」魔咒生效！陳素月票數一路領先 自行宣布當選",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 14:01:44 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "彰化縣議員開票結果出爐！當選名單一次看 綠營29席、藍營28席、無黨籍5席、民眾黨3席",
+      "sourceName": "Newtalk新聞",
+      "pubDate": "Sat, 28 Nov 2026 15:19:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "九合一選舉開票結果縣市長完整當選名單| 政治",
+      "sourceName": "中央社 CNA",
+      "pubDate": "Sat, 28 Nov 2026 15:18:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "彰化縣反轉藍天變綠地！陳素月自行宣布當選彰化縣長",
+      "sourceName": "台灣好報",
+      "pubDate": "Sat, 28 Nov 2026 12:36:34 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "不斷更新／陳素月宣布當選！得票數29萬7841票狠甩魏平政",
+      "sourceName": "三立新聞",
+      "pubDate": "Sat, 28 Nov 2026 14:28:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "【不斷更新】2026縣市長選舉最新開票結果",
+      "sourceName": "Rti 中央廣播電臺",
+      "pubDate": "Sat, 28 Nov 2026 13:57:33 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "彰化大選近9成選票流向藍綠！ 第三勢力難吸基本盤",
+      "sourceName": "自由時報",
+      "pubDate": "Sat, 28 Nov 2026 11:25:45 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "「台灣第七都」彰化15:30投票數據出爐 縣長投票率破六成",
+      "sourceName": "民視新聞網",
+      "pubDate": "Sat, 28 Nov 2026 08:35:09 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "不斷更新／彰化「兩藍一綠」魔咒生效？陳素月票數一路領先魏平政| 民視新聞網",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Sat, 28 Nov 2026 09:34:39 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "彰化老店獲獎！陳素月車掃空檔走訪阿樹擔仔麵",
+      "sourceName": "蕃新聞",
+      "pubDate": "Sat, 28 Nov 2026 12:54:39 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "民進黨陳素月翻轉彰化縣 魏平政致歉扛責任",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 15:39:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "9/17後再也沒跑選舉行程....謝典霖彰化縣議員選票直衝第二| 政治",
+      "sourceName": "Newtalk新聞",
+      "pubDate": "Sat, 28 Nov 2026 11:22:47 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "彰化市變藍天！陳文賓宣布當選 終結綠營17年執政",
+      "sourceName": "自由時報",
+      "pubDate": "Sat, 28 Nov 2026 11:41:59 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "「台灣第七都」彰化15:30投票數據出爐 縣長投票率破六成",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 08:35:09 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "朱蒲青觀點》從5席到9席 台中翻轉、彰化接力 民進黨敲開中台灣戰略大門",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 14:24:10 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "陳素月擊敗魏平政 民進黨拿下彰化縣",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 11:25:42 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "開票超過1小時！彰化縣藍綠激戰 魏平政、陳素月最新票數曝光",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 09:43:52 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "謝典霖收押「獄中當選」 破萬票5連霸！拚彰化議長1變數",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 13:33:43 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "民眾黨彰化縣黨部主委温宗諭請辭 選後回歸勞權工作",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 11:21:56 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "陳素月當選彰化縣長「不分黨派推動縣政」 周春米連任成功- 政治新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Sat, 28 Nov 2026 14:09:15 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "彰化縣議員當選名單！謝典霖成功6連霸 江熊一楓落選（更新）",
+      "sourceName": "NOWnews今日新聞",
+      "pubDate": "Sat, 28 Nov 2026 14:38:03 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "温宗諭請辭民眾黨彰化縣黨部主委 將回歸勞權戰場為勞工打拼",
+      "sourceName": "三星傳媒",
+      "pubDate": "Sat, 28 Nov 2026 14:58:47 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "2026九合一大選開票實況 中央社即時更新不搶快不灌票 | 政治",
+      "sourceName": "中央社 CNA",
+      "pubDate": "Sat, 28 Nov 2026 07:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "陳素月自行宣布當選彰化縣長！「2藍1綠」魔咒她這樣說",
+      "sourceName": "TEEPR 亮新聞",
+      "pubDate": "Sat, 28 Nov 2026 14:00:10 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "決戰中台灣！「中彰投雲」午前投票率震撼出爐",
+      "sourceName": "民視新聞網",
+      "pubDate": "Sat, 28 Nov 2026 06:55:28 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "彰化議員候選人涉買票 運鈔車司機遭收押禁見",
+      "sourceName": "信吉衛視+",
+      "pubDate": "Sat, 28 Nov 2026 08:01:36 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "彰化縣長王惠美完成投票 慰勉警察選務人員辛勞 | 中廣新聞網",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Sat, 28 Nov 2026 06:38:20 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "温宗諭請辭民眾黨彰化縣黨部主委 階段性任務完成：回歸勞權戰場為勞工打拼",
+      "sourceName": "蕃新聞",
+      "pubDate": "Sat, 28 Nov 2026 13:58:47 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "預備選後返工 台鐵明天加開1列彰化往七堵區間快車 | 自由電子報",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Sat, 28 Nov 2026 07:17:17 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "台選舉快評／彰化再度政黨輪替 單親媽媽陳素月當選",
+      "sourceName": "世界新聞網",
+      "pubDate": "Sat, 28 Nov 2026 12:26:28 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "快訊／震驚！民眾黨彰化主委選後閃辭 溫宗諭：重返勞權戰場",
+      "sourceName": "ETtoday新聞雲",
+      "pubDate": "Sat, 28 Nov 2026 09:07:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "台灣九合一大選全球矚目 本報即時開票完整呈現",
+      "sourceName": "自由時報",
+      "pubDate": "Sat, 28 Nov 2026 06:00:01 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "趙少康估北市投票率衝75% 新北、台中與彰化投票率已破3成",
+      "sourceName": "上報Up Media",
+      "pubDate": "Sat, 28 Nov 2026 06:15:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "彰化縣反轉藍天變綠地！陳素月自行宣布當選彰化縣長",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Sat, 28 Nov 2026 12:36:34 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "階段性任務完成 温宗諭請辭民眾黨彰化縣黨部主委",
+      "sourceName": "newsdaily.tw",
+      "pubDate": "Sat, 28 Nov 2026 09:11:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "天冷了還在外趴趴走！彰化兩隻寵物蛇身世成謎",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Sat, 28 Nov 2026 12:44:02 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "彰化藏版紫色花瀑大爆發！蒜香藤盛開美到像仙境",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Sat, 28 Nov 2026 12:35:57 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "投票日違規事件多 彰化選委會統計多起案件待裁處",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Sat, 28 Nov 2026 12:50:25 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "彰化縣長選舉藍轉綠 陳素月宣布自行當選｜選戰焦點｜ 新唐人",
+      "sourceName": "禁闻网",
+      "pubDate": "Sat, 28 Nov 2026 13:21:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "【彰化篇】從翁金珠到王惠美 彰化四任首長與教會的二十年公益接力",
+      "sourceName": "基督教今日報",
+      "pubDate": "Sat, 28 Nov 2026 13:58:25 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "彰化「伸港青年住宅」今天上梁 規畫100戶拚2027年完工",
+      "sourceName": "經濟日報",
+      "pubDate": "Sat, 28 Nov 2026 11:54:19 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "快評》國民黨彰化縣8年執政優勢 一手好牌打到輸！ | 自由電子報",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Sat, 28 Nov 2026 14:14:37 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "綠營重返執政 陳素月：讓全台再次看見彰化光芒",
+      "sourceName": "Rti 中央廣播電臺",
+      "pubDate": "Sat, 28 Nov 2026 13:43:49 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "快評》國民黨彰化縣8年執政優勢 一手好牌打到輸！",
+      "sourceName": "自由時報",
+      "pubDate": "Sat, 28 Nov 2026 13:53:35 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "全台第一位自行宣布當選！22縣市當選名單一次看 | 社群中心 | 風生活",
+      "sourceName": "Storm.mg",
+      "pubDate": "Sat, 28 Nov 2026 09:11:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "彰化邱建富宣布敗選 坦言藍綠歸隊壓縮中間選票",
+      "sourceName": "翻爆",
+      "pubDate": "Sat, 28 Nov 2026 11:35:34 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "陳素月歡呼收割！魏平政成最孤單藍營候選人- 政治新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Sat, 28 Nov 2026 14:16:50 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "彰縣肉品市場績優單位 王惠美親頒獎",
+      "sourceName": "臺灣導報",
+      "pubDate": "Sat, 28 Nov 2026 10:43:43 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "温宗諭請辭民眾黨彰化縣黨部主委 選後回歸全國總工會深耕勞權",
+      "sourceName": "互傳媒",
+      "pubDate": "Sat, 28 Nov 2026 08:48:43 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "大選快評／彰化縣再次政黨輪替！單親媽媽陳素月當選最大考驗打破魔咒| 2026九合一選舉",
+      "sourceName": "UDN",
+      "pubDate": "Sat, 28 Nov 2026 12:15:56 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "「書香彰化．幸福閱讀」成果豐碩 彰化縣公共圖書館評鑑結果揭曉",
+      "sourceName": "勢傳媒",
+      "pubDate": "Fri, 27 Nov 2026 17:33:51 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "關山青農涂順庭首度參賽 雙色紅龍果奪全國多元色彩組季軍",
+      "sourceName": "蕃新聞",
+      "pubDate": "Sat, 28 Nov 2026 07:55:06 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "不斷更新／彰化縣長開票！陳素月、魏平政雙雙破3萬票 這人微幅領先",
+      "sourceName": "三立新聞",
+      "pubDate": "Sat, 28 Nov 2026 08:40:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "彰化投票日一早湧人潮！王惠美投票談卸任：學習過新生活| 2026九合一選舉",
+      "sourceName": "UDN",
+      "pubDate": "Sat, 28 Nov 2026 05:24:15 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "彰化投票日一早湧人潮！王惠美投票談卸任：學習過新生活",
+      "sourceName": "經濟日報",
+      "pubDate": "Sat, 28 Nov 2026 03:32:45 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "開票超過1小時！彰化縣藍綠激戰 魏平政、陳素月最新票數曝光",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Sat, 28 Nov 2026 09:43:52 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "蘇巧慧一早加入排隊人龍投票 見人潮直呼感動「台灣民主很成熟」",
+      "sourceName": "鏡報",
+      "pubDate": "Sat, 28 Nov 2026 00:56:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "走進山林磨練毅力 香田國小24名學童火炎山探索趣",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Sat, 28 Nov 2026 11:19:08 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "秀水 新聞",
+      "title": "彰化縣第二選舉區 鹿港/福興/秀水選況",
+      "sourceName": "中天新聞網",
+      "pubDate": "Sat, 28 Nov 2026 14:54:16 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "秀水 新聞",
+      "title": "2026 議員開票結果查詢｜全台縣市議員選區、得票與當選名單",
+      "sourceName": "硬是要學",
+      "pubDate": "Sat, 28 Nov 2026 07:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "2026九合一大選》陳素月自行宣布當選彰化縣長！藍營整合失利，民進黨翻轉彰化",
+      "sourceName": "財訊",
+      "pubDate": "Sat, 28 Nov 2026 11:30:31 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "大選快評／彰化縣再次政黨輪替！單親媽媽陳素月當選最大考驗打破魔咒| 2026九合一選舉",
+      "sourceName": "UDN",
+      "pubDate": "Sat, 28 Nov 2026 12:15:56 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "幕後》民進黨拿下彰化！「不敗女王」氣什麼？ 國民黨因兩個女人輸掉第七都 | 劉庭宇 | VIP",
+      "sourceName": "Storm.mg",
+      "pubDate": "Sat, 28 Nov 2026 11:40:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "【彰化篇】從翁金珠到王惠美 彰化四任首長與教會的二十年公益接力",
+      "sourceName": "基督教今日報",
+      "pubDate": "Sat, 28 Nov 2026 13:58:25 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "陳素月自行宣布當選彰化縣長 強調不分黨派全力推動縣政",
+      "sourceName": "中華新聞雲／中華日報",
+      "pubDate": "Sat, 28 Nov 2026 14:06:17 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "影／陳素月宣布當選彰化縣長 民進黨睽違8年重返彰化執政",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 12:57:02 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "快評》國民黨彰化縣8年執政優勢 一手好牌打到輸！",
+      "sourceName": "自由時報",
+      "pubDate": "Sat, 28 Nov 2026 13:53:35 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "陳素月自行宣布當選彰化縣長！談2藍1綠輪替魔咒「現在才新開始」 | 自由電子報",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Sat, 28 Nov 2026 11:55:35 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "稱輸宜蘭、竹縣、彰化是司法介入 鄭麗文選後談話強調明起全台檢討",
+      "sourceName": "上報Up Media",
+      "pubDate": "Sat, 28 Nov 2026 14:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "【九合一選舉】北北基桃守住、台中意外失守！民進黨破濁水溪防線 鄭麗文與盧秀燕面臨2028考驗",
+      "sourceName": "梅花新聞網",
+      "pubDate": "Sat, 28 Nov 2026 12:40:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "彰化三縣議員被羈押禁見 今晚選舉開票中結果各不同",
+      "sourceName": "UDN",
+      "pubDate": "Sat, 28 Nov 2026 11:29:06 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "大選快評／彰化縣再次政黨輪替！單親媽媽陳素月當選 最大考驗打破魔咒",
+      "sourceName": "UDN",
+      "pubDate": "Sat, 28 Nov 2026 12:15:56 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "陳素月自行宣布當選彰化縣長！談2藍1綠輪替魔咒「現在才新開始」",
+      "sourceName": "自由時報",
+      "pubDate": "Sat, 28 Nov 2026 11:54:51 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "大選快評／彰化縣因提名之亂、山頭不挺國民黨自失江山| 2026九合一選舉",
+      "sourceName": "UDN",
+      "pubDate": "Sat, 28 Nov 2026 14:54:38 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "2026彰化縣長當選結果／陳素月自行宣布當選感謝對手及沒選她的鄉親| 2026九合一選舉",
+      "sourceName": "UDN",
+      "pubDate": "Sat, 28 Nov 2026 11:50:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "2026大選當選結果／藍營痛失重點縣市 張其祿：民進黨大勝、白營議價籌碼增",
+      "sourceName": "UDN",
+      "pubDate": "Sat, 28 Nov 2026 14:12:57 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "彰化縣長開票結果／陳素月自行宣布當選 感謝對手及沒選她的鄉親 | 選舉 | 要聞",
+      "sourceName": "經濟日報",
+      "pubDate": "Sat, 28 Nov 2026 11:52:39 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "不斷更新／彰化縣長選戰開票！ 陳素月突破16萬持續領先",
+      "sourceName": "ETtoday新聞雲",
+      "pubDate": "Sat, 28 Nov 2026 11:05:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "温宗諭請辭民眾黨彰化縣黨部主委 階段性任務完成：回歸勞權戰場為勞工打拼",
+      "sourceName": "焦點時報",
+      "pubDate": "Sat, 28 Nov 2026 13:58:47 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "「有沒有收到買票錢？」彰檢通知4鄉鎮50多人說明 2人准押2人交保",
+      "sourceName": "UDN",
+      "pubDate": "Sat, 28 Nov 2026 07:49:15 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "彰化縣長拉鋸戰！陳素月奪14萬票持續領先",
+      "sourceName": "鏡週刊Mirror Media",
+      "pubDate": "Sat, 28 Nov 2026 09:44:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "影／陳素月宣布當選彰化縣長 民進黨睽違8年重返彰化執政",
+      "sourceName": "蕃新聞",
+      "pubDate": "Sat, 28 Nov 2026 13:06:22 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "台選舉快評／彰化再度政黨輪替 單親媽媽陳素月當選",
+      "sourceName": "世界新聞網",
+      "pubDate": "Sat, 28 Nov 2026 12:26:28 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "不敵藍綠歸隊！彰化縣長選戰 邱建富率先認敗親揭落敗主因",
+      "sourceName": "自由時報",
+      "pubDate": "Sat, 28 Nov 2026 10:06:47 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "快訊》全台第一大縣！「搖擺縣」彰化又翻轉？4家電視台開票陳素月全領先 | 蕭宥宸 | 新聞",
+      "sourceName": "Storm.mg",
+      "pubDate": "Sat, 28 Nov 2026 09:03:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "台中、彰化、竹縣全失守！ 鄭麗文不下台：進行徹底檢討| 政治",
+      "sourceName": "CTWANT",
+      "pubDate": "Sat, 28 Nov 2026 13:57:17 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "民眾黨彰化縣黨部主委温宗諭請辭 選後回歸勞權工作",
+      "sourceName": "觀傳媒",
+      "pubDate": "Sat, 28 Nov 2026 11:21:52 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "曾玟學拿下頭份、曾聖凱守住竹北！綠營與友軍新世代走向市政第一線黃柏瑜敗選，彰化市綠轉藍",
+      "sourceName": "放言Fount Media",
+      "pubDate": "Sat, 28 Nov 2026 14:21:53 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "「台灣第七都」彰化15:30投票數據出爐 縣長投票率破六成",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 08:35:09 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "謝典霖獄中當選 挑戰彰縣議長寶座 面臨兩大關卡",
+      "sourceName": "自由時報",
+      "pubDate": "Sat, 28 Nov 2026 14:00:50 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "新／彰化變天了！陳素月「自行宣布當選」",
+      "sourceName": "鏡週刊Mirror Media",
+      "pubDate": "Sat, 28 Nov 2026 11:37:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "2026彰化縣長當選結果／陳素月自行宣布當選 感謝對手及沒選她的鄉親",
+      "sourceName": "UDN",
+      "pubDate": "Sat, 28 Nov 2026 11:50:29 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "快訊》陳素月現身競總發表談話自行宣布當選彰化縣長- 政治",
+      "sourceName": "中時新聞網",
+      "pubDate": "Sat, 28 Nov 2026 11:27:53 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "睽違8年奪回彰化 陳素月當選縣長",
+      "sourceName": "蕃新聞",
+      "pubDate": "Sat, 28 Nov 2026 11:57:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "快訊／狂拿萬張選票！謝典霖收押禁見仍連任 順利6連霸",
+      "sourceName": "ETtoday新聞雲",
+      "pubDate": "Sat, 28 Nov 2026 11:43:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "不敵藍綠歸隊！彰化縣長選戰 邱建富率先認敗親揭落敗主因",
+      "sourceName": "自由時報",
+      "pubDate": "Sat, 28 Nov 2026 10:06:47 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "要求補領公投票補投爆爭執 彰化縣選委會說明兩情況",
+      "sourceName": "UDN",
+      "pubDate": "Sat, 28 Nov 2026 04:16:40 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "邱建富一早投完票最想做這件事",
+      "sourceName": "自由時報",
+      "pubDate": "Sat, 28 Nov 2026 02:11:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "彰化縣議員開票 謝典霖「獄中參選」自行宣布當選",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Sat, 28 Nov 2026 14:12:26 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "人口第一大縣變天！民進黨彰化縣長候選人陳素月自行宣布當選",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Sat, 28 Nov 2026 11:39:53 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "彰化縣變天！ 民進黨陳素月擊敗國民黨魏平政",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Sat, 28 Nov 2026 13:00:40 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "二水選戰理性落幕 許敏適承諾打造幸福宜居新二水",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Sat, 28 Nov 2026 13:02:14 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "開票超過1小時！彰化縣藍綠激戰 魏平政、陳素月最新票數曝光",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Sat, 28 Nov 2026 09:43:52 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "【九合一選舉】團結的民進黨打敗分裂的國民黨 彰化藍天變綠地陳素月勝出",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Sat, 28 Nov 2026 14:11:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "天冷了還在外趴趴走！彰化兩隻寵物蛇身世成謎",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Sat, 28 Nov 2026 12:44:02 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化 最新新聞",
+      "title": "2026彰化縣長》變天了！陳素月自行宣布當選 鄭麗文親自整合仍失守",
+      "sourceName": "TVBS新聞",
+      "pubDate": "Sat, 28 Nov 2026 15:14:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化 最新新聞",
+      "title": "不斷更新／陳素月宣布當選！得票數29萬7841票狠甩魏平政",
+      "sourceName": "三立新聞",
+      "pubDate": "Sat, 28 Nov 2026 14:28:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化 最新新聞",
+      "title": "2026彰化縣即時開票／開票兩小時確定認輸邱建富晚間自行宣布敗選| 百里侯選戰焦點| 要聞",
+      "sourceName": "UDN",
+      "pubDate": "Sat, 28 Nov 2026 10:22:47 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化 最新新聞",
+      "title": "【不斷更新】2026縣市長選舉最新開票結果",
+      "sourceName": "Rti 中央廣播電臺",
+      "pubDate": "Sat, 28 Nov 2026 16:00:29 GMT",
+      "reason": "未命中地方關鍵字：彰化、鹿港、福興、秀水"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化 最新新聞",
+      "title": "開票超過1小時！彰化縣藍綠激戰 魏平政、陳素月最新票數曝光",
+      "sourceName": "中天新聞網",
+      "pubDate": "Sat, 28 Nov 2026 09:25:02 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化 最新新聞",
+      "title": "快新聞／彰化「兩藍一綠」魔咒生效！陳素月票數一路領先 自行宣布當選",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 14:01:44 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化 最新新聞",
+      "title": "彰化縣議員開票結果出爐！當選名單一次看 綠營29席、藍營28席、無黨籍5席、民眾黨3席",
+      "sourceName": "Newtalk新聞",
+      "pubDate": "Sat, 28 Nov 2026 15:19:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化 最新新聞",
+      "title": "彰化縣議員當選名單！謝典霖成功6連霸 江熊一楓落選（更新）",
+      "sourceName": "NOWnews今日新聞",
+      "pubDate": "Sat, 28 Nov 2026 14:38:03 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化 最新新聞",
+      "title": "「台灣第七都」彰化15:30投票數據出爐 縣長投票率破六成",
+      "sourceName": "民視新聞網",
+      "pubDate": "Sat, 28 Nov 2026 08:35:09 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化 最新新聞",
+      "title": "九合一選舉開票結果縣市長完整當選名單| 政治",
+      "sourceName": "中央社 CNA",
+      "pubDate": "Sat, 28 Nov 2026 15:18:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化 最新新聞",
+      "title": "2026彰化縣長即時開票／藍綠歸隊無政黨奧援無黨籍邱建富宣布敗選| 2026九合一選舉",
+      "sourceName": "UDN",
+      "pubDate": "Sat, 28 Nov 2026 10:40:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化 最新新聞",
+      "title": "彰化市變藍天！陳文賓當選市長總票數出爐 終結綠營16年執政",
+      "sourceName": "TVBS新聞",
+      "pubDate": "Sat, 28 Nov 2026 15:16:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化 最新新聞",
+      "title": "陳素月擊敗魏平政 民進黨拿下彰化縣",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 11:25:42 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化 最新新聞",
+      "title": "不斷更新》彰化縣長開票最速報 陳素月自行宣布當選！陳素月17萬7,070票 vs 魏平政15萬2,470票",
+      "sourceName": "Newtalk新聞",
+      "pubDate": "Sat, 28 Nov 2026 11:31:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化 最新新聞",
+      "title": "快訊／脫綠參選彰化縣長落敗！邱建富率先宣布敗選",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 10:58:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化 最新新聞",
+      "title": "2026彰化縣長即時開票／陳素月一路領先 支持者湧入喊「縣長好」",
+      "sourceName": "UDN",
+      "pubDate": "Sat, 28 Nov 2026 10:35:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化 最新新聞",
+      "title": "續任議長？人還在看守所 競總自行宣布：謝典霖當選彰化縣議員",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 11:48:01 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化 最新新聞",
+      "title": "彰化第五選區楊姓縣議員候選人賄選，羈押3人，攔截買票運鈔車。（照片檢方提供）",
+      "sourceName": "台灣華報",
+      "pubDate": "Fri, 27 Nov 2026 18:23:35 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "彰化縣第二選舉區 鹿港/福興/秀水選況",
+      "sourceName": "中天新聞網",
+      "pubDate": "Sat, 28 Nov 2026 14:54:16 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "不斷更新／陳素月宣布當選！得票數29萬7841票狠甩魏平政",
+      "sourceName": "三立新聞",
+      "pubDate": "Sat, 28 Nov 2026 14:28:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "王惠美鹿港投票！祝福參選人「心想事成」 期待新階段挑戰",
+      "sourceName": "ETtoday新聞雲",
+      "pubDate": "Sat, 28 Nov 2026 02:31:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "王惠美鹿港國中投下選票 籲鄉親踴躍投票選賢與能",
+      "sourceName": "Yahoo",
+      "pubDate": "Sat, 28 Nov 2026 02:10:14 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "幕後》民進黨拿下彰化！「不敗女王」氣什麼？ 國民黨因兩個女人輸掉第七都 | 劉庭宇 | VIP",
+      "sourceName": "Storm.mg",
+      "pubDate": "Sat, 28 Nov 2026 11:40:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "卸任倒數計時 王惠美用11個字說出願望 | 自由電子報",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Sat, 28 Nov 2026 01:38:35 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "彰化上午投票率約3成5 傳候選人違規拜票、婦人疑將公投票帶出",
+      "sourceName": "經濟日報",
+      "pubDate": "Sat, 28 Nov 2026 04:53:26 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "卸任倒數計時！王惠美用11個字說出願望：「先放鬆心情」",
+      "sourceName": "TEEPR 亮新聞",
+      "pubDate": "Sat, 28 Nov 2026 04:17:46 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "選舉狀況多！ 彰化發生撕毀與攜出公投票函送法辦",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 04:41:08 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "彰化月影燈季攜人氣「米菲兔」12/ 12繽紛迎賓 歲末演唱會12/19豪華卡司齊聚鹿港",
+      "sourceName": "udn 女子漾",
+      "pubDate": "Sat, 28 Nov 2026 02:00:27 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "彰化大選近9成選票流向藍綠！ 第三勢力難吸基本盤",
+      "sourceName": "自由時報",
+      "pubDate": "Sat, 28 Nov 2026 11:25:45 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "彰化投票日一早湧人潮！王惠美投票談卸任：學習過新生活| 2026九合一選舉",
+      "sourceName": "UDN",
+      "pubDate": "Sat, 28 Nov 2026 05:24:15 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "卸任倒數計時 王惠美用11個字說出願望",
+      "sourceName": "自由時報",
+      "pubDate": "Sat, 28 Nov 2026 01:24:08 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "彰化2美女選將「張愉婕」雙雙當選！民代選舉結果超巧合 高顏值學霸背景曝光",
+      "sourceName": "鏡報",
+      "pubDate": "Sat, 28 Nov 2026 14:54:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "藍消綠漲！民進黨贏10縣市長雖惜敗雙北 「裙擺效應」可望助攻2028大選",
+      "sourceName": "鏡報",
+      "pubDate": "Sat, 28 Nov 2026 15:50:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "雲林翻盤！「大黑馬」劉建國173票險勝張嘉郡 綠營版圖從「台中連到屏東」",
+      "sourceName": "鏡報",
+      "pubDate": "Sat, 28 Nov 2026 15:29:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "2026選舉開票進行中彰化縣4鄉候選人自行宣布當選| 2026九合一選舉",
+      "sourceName": "UDN",
+      "pubDate": "Sat, 28 Nov 2026 11:33:27 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "ThreeBond T.C.Chen菁英挑戰賽辦職業業餘配對賽福興工業頒發50萬獎金予獎金王陳霆宇- 商情",
+      "sourceName": "工商時報",
+      "pubDate": "Sat, 28 Nov 2026 02:45:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "2026九合一選舉開票！蘆竹區里長當選名單出爐",
+      "sourceName": "桃園電子報",
+      "pubDate": "Sat, 28 Nov 2026 14:23:28 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "2026 車城鄉｜村里長選舉開票結果｜小鎮資訊",
+      "sourceName": "news.tw789.net",
+      "pubDate": "Sat, 28 Nov 2026 10:24:27 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "企業女壘》林瑋琪敲出再見滾地球奪勝！ 嘉南鷹勇奪隊史第七冠- 棒球",
+      "sourceName": "TSNA體育新聞團隊",
+      "pubDate": "Sat, 28 Nov 2026 08:51:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "切入CoWoS高階封裝供應鏈！這「隱形冠軍」與建材廠砸8.8億 同步擴產彰化",
+      "sourceName": "FTNN新聞",
+      "pubDate": "Sat, 28 Nov 2026 08:20:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "2026 議員開票結果查詢｜全台縣市議員選區、得票與當選名單",
+      "sourceName": "硬是要學",
+      "pubDate": "Sat, 28 Nov 2026 07:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "企業女壘》再見野手選擇 嘉南鷹延長補蜂7度稱霸",
+      "sourceName": "中時新聞網",
+      "pubDate": "Sat, 28 Nov 2026 09:18:36 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "2026九合一選舉開票！八德區里長當選名單出爐",
+      "sourceName": "桃園電子報",
+      "pubDate": "Sat, 28 Nov 2026 13:29:57 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "「書香彰化．幸福閱讀」成果豐碩 彰化縣公共圖書館評鑑結果揭曉",
+      "sourceName": "勢傳媒",
+      "pubDate": "Fri, 27 Nov 2026 17:33:51 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "2026 車城鄉第2選舉區｜鄉鎮市民代表選舉開票結果｜小鎮資訊",
+      "sourceName": "news.tw789.net",
+      "pubDate": "Sat, 28 Nov 2026 10:26:16 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 福興",
+      "title": "深夜哀嚎聲不斷 北門警摸黑搜救助落坑小狗",
+      "sourceName": "蕃新聞",
+      "pubDate": "Sat, 28 Nov 2026 09:21:14 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "彰化縣- 縣市預報",
+      "sourceName": "交通部中央氣象署",
+      "pubDate": "Fri, 27 Nov 2026 22:38:11 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "陳素月自行宣布當選彰化縣長 強調不分黨派全力推動縣政",
+      "sourceName": "中華新聞雲／中華日報",
+      "pubDate": "Sat, 28 Nov 2026 14:06:17 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "彰化縣長選舉藍轉綠 陳素月宣布自行當選",
+      "sourceName": "新唐人亞太電視台",
+      "pubDate": "Sat, 28 Nov 2026 12:17:50 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "11/29雙鐵加開疏運列車 高鐵8班全車自由座、台鐵增區間快",
+      "sourceName": "民報",
+      "pubDate": "Sat, 28 Nov 2026 11:01:14 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "新／彰化變天了！陳素月「自行宣布當選」",
+      "sourceName": "鏡週刊Mirror Media",
+      "pubDate": "Sat, 28 Nov 2026 11:37:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "朱蒲青觀點》從5席到9席台中翻轉、彰化接力民進黨敲開中台灣戰略大門| 政治",
+      "sourceName": "Newtalk新聞",
+      "pubDate": "Sat, 28 Nov 2026 14:24:10 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "【快訊／藍營挫敗彰化變綠地 民進黨陳素月登上縣長寶座】 （#大表哥）",
+      "sourceName": "Facebook",
+      "pubDate": "Sat, 28 Nov 2026 15:48:20 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "不斷更新／陳素月宣布當選！得票數29萬7841票狠甩魏平政",
+      "sourceName": "三立新聞",
+      "pubDate": "Sat, 28 Nov 2026 14:28:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "彰化市變藍天！陳文賓宣布當選 終結綠營17年執政",
+      "sourceName": "自由時報",
+      "pubDate": "Sat, 28 Nov 2026 11:41:59 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "雙鐵疏運 高鐵明加開8班全車自由座 | NOWNEWS今日新聞",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Sat, 28 Nov 2026 09:02:10 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "選後返工人潮湧現！雙鐵同步加開列車 高鐵籲看燈號搭車 | 生活 | CTWANT",
+      "sourceName": "CTWANT",
+      "pubDate": "Sat, 28 Nov 2026 09:40:18 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "選後北返潮！台鐵明加開區間快車 彰化直奔七堵停靠16站",
+      "sourceName": "中天新聞網",
+      "pubDate": "Sat, 28 Nov 2026 07:07:42 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "台鐵投票人潮比中秋節前夕還多 明日加開區間快",
+      "sourceName": "NOWnews今日新聞",
+      "pubDate": "Sat, 28 Nov 2026 06:26:24 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "快訊／彰化變天了！陳素月一路領先魏平政 破21萬票「自行宣布當選」",
+      "sourceName": "三立新聞",
+      "pubDate": "Sat, 28 Nov 2026 11:37:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "返程人潮來了 台鐵明再加開區間快",
+      "sourceName": "鏡週刊Mirror Media",
+      "pubDate": "Sat, 28 Nov 2026 06:27:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "不斷更新／彰化縣長開票！陳素月、魏平政雙雙破3萬票 這人微幅領先",
+      "sourceName": "三立新聞",
+      "pubDate": "Sat, 28 Nov 2026 08:40:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "投票返程人潮來了！台鐵明再加開區間快 彰化往七堵「16站停靠」一次看",
+      "sourceName": "三立新聞",
+      "pubDate": "Sat, 28 Nov 2026 06:27:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "芋寮滯洪池工程進行南北路雙向封閉 請用路人改道並注意行車安全",
+      "sourceName": "蕃新聞",
+      "pubDate": "Sat, 28 Nov 2026 11:21:24 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "彰化 王惠美陪同魏平政 從南拚到北",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Fri, 27 Nov 2026 20:10:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "彰化2美女選將「張愉婕」雙雙當選！民代選舉結果超巧合 高顏值學霸背景曝光",
+      "sourceName": "鏡報",
+      "pubDate": "Sat, 28 Nov 2026 14:54:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "彰化藏版紫色花瀑大爆發！蒜香藤盛開美到像仙境",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Sat, 28 Nov 2026 12:35:57 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 停車",
+      "title": "彰化嬤投完票驚覺口袋有東西 恍神「攜出公投票」 選委會：不列入計票",
+      "sourceName": "三立新聞",
+      "pubDate": "Sat, 28 Nov 2026 04:08:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "福興 交通",
+      "title": "2026竹北東興圳光藝節12月5日免費點燈 開幕卡司與交通路線一次看",
+      "sourceName": "moonvoke.com",
+      "pubDate": "Sat, 28 Nov 2026 07:32:16 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "陳素月自行宣布當選彰化縣長 強調不分黨派全力推動縣政",
+      "sourceName": "中華新聞雲／中華日報",
+      "pubDate": "Sat, 28 Nov 2026 14:06:17 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "不斷更新／陳素月宣布當選！得票數29萬7841票狠甩魏平政",
+      "sourceName": "三立新聞",
+      "pubDate": "Sat, 28 Nov 2026 14:28:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "史上首見！彰化3鄉市長任滿轉戰議員 原執政黨全失守「藍綠互換」",
+      "sourceName": "自由時報",
+      "pubDate": "Sat, 28 Nov 2026 14:35:12 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "快訊》「兩藍一綠」魔咒再現？陳素月自行宣布當選彰化縣長綠營睽違8年奪回全台第一大縣| 蕭宥宸 | 新聞",
+      "sourceName": "Storm.mg",
+      "pubDate": "Sat, 28 Nov 2026 12:08:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "快訊／脫綠參選彰化縣長落敗！邱建富率先宣布敗選",
+      "sourceName": "FTNN新聞",
+      "pubDate": "Sat, 28 Nov 2026 10:58:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "快訊》變天了！ 彰化縣長選舉民進黨陳素月自行宣布當選| 政治",
+      "sourceName": "Newtalk新聞",
+      "pubDate": "Sat, 28 Nov 2026 11:31:12 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "陳文賓當選彰化市長！承諾做全體市民的市長：讓彰化大步向前",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 11:53:49 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "彰化市變藍天！陳文賓當選市長總票數出爐 終結綠營16年執政",
+      "sourceName": "TVBS新聞",
+      "pubDate": "Sat, 28 Nov 2026 15:16:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "彰化三縣議員被羈押禁見 今晚選舉開票中結果各不同",
+      "sourceName": "UDN",
+      "pubDate": "Sat, 28 Nov 2026 11:29:06 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "民進黨陳素月翻轉彰化縣 魏平政致歉扛責任",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 15:39:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "186公分劍橋學霸敗給在地老將！黃柏瑜認敗 彰化市綠營17年執政畫句點",
+      "sourceName": "自由時報",
+      "pubDate": "Sat, 28 Nov 2026 10:49:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "快訊》全台第一大縣！「搖擺縣」彰化又翻轉？4家電視台開票陳素月全領先 | 蕭宥宸 | 新聞",
+      "sourceName": "Storm.mg",
+      "pubDate": "Sat, 28 Nov 2026 09:03:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "彰化市變藍天！陳文賓宣布當選 終結綠營17年執政",
+      "sourceName": "自由時報",
+      "pubDate": "Sat, 28 Nov 2026 11:41:59 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "快新聞／彰化「兩藍一綠」魔咒生效！陳素月票數一路領先 自行宣布當選",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 14:01:44 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "陳素月擊敗魏平政 民進黨拿下彰化縣",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 11:25:42 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "彰化「2藍1綠」魔咒！民進黨陳素月30萬929票當選 支持者高呼「縣長好」",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 15:37:39 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "「台灣第七都」彰化15:30投票數據出爐 縣長投票率破六成",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 08:35:09 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "陳素月當選彰化縣長「不分黨派推動縣政」 周春米連任成功",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 14:09:15 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "彰化4人看守所內拚選舉！ 謝典霖、黃漢皇雙雙高票當選",
+      "sourceName": "自由時報",
+      "pubDate": "Sat, 28 Nov 2026 13:16:41 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "「台灣第七都」彰化15:30投票數據出爐 縣長投票率破六成",
+      "sourceName": "民視新聞網",
+      "pubDate": "Sat, 28 Nov 2026 08:35:09 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "開票超過1小時！彰化縣藍綠激戰 魏平政、陳素月最新票數曝光",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 09:43:52 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "不斷更新／彰化縣長開票！陳素月、魏平政雙雙破3萬票 這人微幅領先",
+      "sourceName": "三立新聞",
+      "pubDate": "Sat, 28 Nov 2026 08:40:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "彰化變天！陳素月滿臉笑說感謝支持者簇擁高呼「縣長好」 本人19:20發表談話| 政治焦點",
+      "sourceName": "太報 TaiSounds",
+      "pubDate": "Sat, 28 Nov 2026 10:42:07 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "選票不夠保證金沒收！彰化縣長4候選人有2人拿不回",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 10:38:26 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "彰化變天了！陳素月一路領先魏平政 自行宣布「當選縣長」",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 11:42:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "不敵藍綠歸隊！彰化縣長選戰 邱建富率先認敗親揭落敗主因",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 10:06:47 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "彰化縣長王惠美完成投票 慰勉警察選務人員辛勞",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 05:42:25 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "快訊》變天了！ 彰化縣長選舉民進黨陳素月自行宣布當選",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 11:34:23 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "彰化邱建富宣布敗選 坦言藍綠歸隊壓縮中間選票",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 10:26:28 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "國民黨陳文賓當選彰化市長 終結民進黨16年執政！劍橋學霸惜敗",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 11:46:40 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "彰化縣長選舉》穩定領先魏平政逾6％ 陳素月有點緊張",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Sat, 28 Nov 2026 10:07:36 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "2026台南市長激戰落幕！陳亭妃勝出承諾全力推動市政建設",
+      "sourceName": "蕃新聞",
+      "pubDate": "Sat, 28 Nov 2026 13:06:25 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "彰化縣長投票率上午約3成5 選委會提醒下午4點截止",
+      "sourceName": "自由時報",
+      "pubDate": "Sat, 28 Nov 2026 05:48:46 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "蘆竹行政園區新建統包工程已公告招標 桃市府邀請廠商踴躍投標",
+      "sourceName": "蕃新聞",
+      "pubDate": "Sat, 28 Nov 2026 12:42:05 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "快訊》陳素月現身競總發表談話自行宣布當選彰化縣長- 政治",
+      "sourceName": "中時新聞網",
+      "pubDate": "Sat, 28 Nov 2026 11:27:53 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "【快訊／疑疏忽忘記！阿嬤「帶公投票回家」 警移請雄檢偵辦】 阿嬤的票... （#豬頭皮）",
+      "sourceName": "Facebook",
+      "pubDate": "Sat, 28 Nov 2026 05:30:16 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "學者：得台中者得天下 綠營止敗回升對2028相對有利 | 自由電子報",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Sat, 28 Nov 2026 12:54:22 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "投票超踴躍！陳素月攜2子等了30分鐘才投到",
+      "sourceName": "自由時報",
+      "pubDate": "Sat, 28 Nov 2026 06:24:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "投票超踴躍！陳素月攜2子等了30分鐘才投到",
+      "sourceName": "自由時報",
+      "pubDate": "Sat, 28 Nov 2026 02:05:31 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "從社區照護到國際發明舞台 大葉博士生蕭于庭獲年度卓越發明家",
+      "sourceName": "台灣好新聞",
+      "pubDate": "Fri, 27 Nov 2026 22:41:26 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "花蓮縣長僅差268票 張峻宣布聲請驗票",
+      "sourceName": "蕃新聞",
+      "pubDate": "Sat, 28 Nov 2026 12:53:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "陳素月早起投下神聖一票！震撼「脫口1句」網全嗨",
+      "sourceName": "民視新聞網",
+      "pubDate": "Sat, 28 Nov 2026 02:41:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "決戰中台灣！「中彰投雲」午前投票率震撼出爐",
+      "sourceName": "民視新聞網",
+      "pubDate": "Sat, 28 Nov 2026 06:55:28 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "陳素月早起投下神聖一票！震撼「脫口1句」網全嗨 | 民視新聞網",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Sat, 28 Nov 2026 03:24:53 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "「書香彰化．幸福閱讀」成果豐碩 彰化縣公共圖書館評鑑結果揭曉",
+      "sourceName": "勢傳媒",
+      "pubDate": "Fri, 27 Nov 2026 17:33:51 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "彰化生活美學館新粉彩主義 2026洪秀敏粉彩創作展",
+      "sourceName": "勢傳媒",
+      "pubDate": "Fri, 27 Nov 2026 17:33:51 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "快訊／彰化縣藍天變綠地 民進黨陳素月自行宣布當選",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Sat, 28 Nov 2026 11:38:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "蘇巧慧一早加入排隊人龍投票 見人潮直呼感動「台灣民主很成熟」",
+      "sourceName": "鏡報",
+      "pubDate": "Sat, 28 Nov 2026 00:56:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "大葉大學校友王嘉儀創意糕點 勇奪亞盟世界盃伴手禮盒展示金牌",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Sat, 28 Nov 2026 01:37:44 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 醫療",
+      "title": "【彰化篇】從翁金珠到王惠美 彰化四任首長與教會的二十年公益接力",
+      "sourceName": "基督教今日報",
+      "pubDate": "Sat, 28 Nov 2026 13:58:25 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 醫療",
+      "title": "朱蒲青觀點》從5席到9席台中翻轉、彰化接力民進黨敲開中台灣戰略大門| 政治",
+      "sourceName": "Newtalk新聞",
+      "pubDate": "Sat, 28 Nov 2026 14:24:10 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 醫療",
+      "title": "波士頓科學遭語音釣魚攻擊 近 12 萬人個資與醫療資訊外洩",
+      "sourceName": "蕃新聞",
+      "pubDate": "Sat, 28 Nov 2026 09:35:42 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 醫療",
+      "title": "彰基癌症質子醫療大樓雙層天橋吊裝 交管3天",
+      "sourceName": "www.twjinmedia.com",
+      "pubDate": "Fri, 27 Nov 2026 18:50:59 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 醫療",
+      "title": "日睡12小時仍累 慢性疲勞症候群上身",
+      "sourceName": "中華新聞雲／中華日報",
+      "pubDate": "Fri, 27 Nov 2026 22:27:02 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 醫療",
+      "title": "許敏適當選二水鄉長 未來推動二水車站四級發展、幸福就診巴士",
+      "sourceName": "蕃新聞",
+      "pubDate": "Sat, 28 Nov 2026 12:25:58 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 醫療",
+      "title": "讓遊客不只路過二水！許敏適當選 力推農產、鐵道觀光",
+      "sourceName": "蕃新聞",
+      "pubDate": "Sat, 28 Nov 2026 12:36:24 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 醫療",
+      "title": "直播／蔣萬安開票之夜 選情暫時領先支持者陸續湧入",
+      "sourceName": "蕃新聞",
+      "pubDate": "Sat, 28 Nov 2026 09:03:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 醫療",
+      "title": "美國FDA發布處方藥軟體指引 確立三大審查標準規範宣傳內容",
+      "sourceName": "蕃新聞",
+      "pubDate": "Sat, 28 Nov 2026 06:21:37 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 醫療",
+      "title": "全球麻疹死亡創新低 2900萬童防護不足",
+      "sourceName": "蕃新聞",
+      "pubDate": "Sat, 28 Nov 2026 10:00:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 醫療",
+      "title": "從社區照護到國際發明舞台 大葉博士生蕭于庭獲年度卓越發明家",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 27 Nov 2026 22:40:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "綠營重返執政陳素月：讓全台再次看見彰化光芒| 政治",
+      "sourceName": "中央社 CNA",
+      "pubDate": "Sat, 28 Nov 2026 13:28:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "陳素月自行宣布當選彰化縣長 強調不分黨派全力推動縣政 | 中華日報",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Sat, 28 Nov 2026 13:58:41 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "2026彰化縣長即時開票／藍綠歸隊無政黨奧援 無黨籍邱建富宣布敗選",
+      "sourceName": "UDN",
+      "pubDate": "Sat, 28 Nov 2026 10:40:21 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "台選舉快評／彰化再度政黨輪替 單親媽媽陳素月當選",
+      "sourceName": "世界新聞網",
+      "pubDate": "Sat, 28 Nov 2026 12:26:28 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "走進山林磨練毅力 香田國小24名學童火炎山探索趣",
+      "sourceName": "觀傳媒",
+      "pubDate": "Sat, 28 Nov 2026 11:19:04 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "快訊／陳文賓當選彰化市長 終結綠營16年執政",
+      "sourceName": "ETtoday新聞雲",
+      "pubDate": "Sat, 28 Nov 2026 11:24:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "九合一開票不斷更新》台中變天！何欣純持續領先、江啟臣宣布敗選，李四川一路領先，蘇巧慧自行承認敗選",
+      "sourceName": "遠見雜誌",
+      "pubDate": "Sat, 28 Nov 2026 11:18:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "種田翻轉裁併危機！遠雄修繕彰化農村小校 力挺特色教育",
+      "sourceName": "AN不動產新聞網",
+      "pubDate": "Sat, 28 Nov 2026 01:28:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "九合一選舉開票結果縣市長完整當選名單| 政治",
+      "sourceName": "中央社 CNA",
+      "pubDate": "Sat, 28 Nov 2026 15:18:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "名嘴列九合一選舉五大戰犯：國民黨敗選！",
+      "sourceName": "鏡週刊Mirror Media",
+      "pubDate": "Sat, 28 Nov 2026 11:26:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "影／香田國小66人登火炎山！親師志工陪伴學童挑戰7公里山野教育- 社會新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Sat, 28 Nov 2026 02:26:08 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "北斗國小第十一屆游藝書畫展 北斗鎮立圖書館寶斗藝廊展出",
+      "sourceName": "蕃新聞",
+      "pubDate": "Sat, 28 Nov 2026 14:12:10 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "民眾黨拿下逾30席議員 柯文哲：明早所有黨公職認真工作",
+      "sourceName": "世界新聞網",
+      "pubDate": "Sat, 28 Nov 2026 15:26:55 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "地方選舉丟台中彰化藍委：恐影響2028立委選舉| 政治",
+      "sourceName": "中央社 CNA",
+      "pubDate": "Sat, 28 Nov 2026 14:25:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "又有資安事件！摩斯漢堡遭惡意網攻，安心食品籲會員做3防護措施",
+      "sourceName": "遠見雜誌",
+      "pubDate": "Sat, 28 Nov 2026 02:51:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "黃國昌：民眾黨拿下逾30席議員6縣市可成立黨團| 政治",
+      "sourceName": "中央社 CNA",
+      "pubDate": "Sat, 28 Nov 2026 13:33:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "2026九合一大選開票實況 中央社即時更新不搶快不灌票 | 政治",
+      "sourceName": "中央社 CNA",
+      "pubDate": "Sat, 28 Nov 2026 07:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "王惠美鹿港國中投下選票 籲鄉親踴躍投票選賢與能",
+      "sourceName": "互傳媒",
+      "pubDate": "Sat, 28 Nov 2026 02:01:49 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "115學年度全國高級中等學校學生工業類技藝競賽頒獎典禮登場 29職種競技展實力",
+      "sourceName": "勢傳媒",
+      "pubDate": "Fri, 27 Nov 2026 17:33:51 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "影／陳素月宣布當選彰化縣長 民進黨睽違8年重返彰化執政",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Sat, 28 Nov 2026 12:57:02 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "陳文賓當選彰化市長！承諾做全體市民的市長：讓彰化大步向前",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Sat, 28 Nov 2026 11:53:49 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "温宗諭請辭民眾黨彰化縣黨部主委 選後回歸全國總工會深耕勞權",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Sat, 28 Nov 2026 08:48:43 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 社福",
+      "title": "盧秀燕陪江啟臣投票 何欣純盼選舉有好結果｜20261128 公視午間新聞 ｜ 公視新聞 PNN",
+      "sourceName": "公視新聞",
+      "pubDate": "Sat, 28 Nov 2026 06:10:07 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 社福",
+      "title": "快訊／連任成功！屏東縣長周春米自行宣布當選：感謝鄉親",
+      "sourceName": "TVBS新聞",
+      "pubDate": "Sat, 28 Nov 2026 11:32:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "23歲民眾黨新人蘇智弦成黑馬拿下彰化第三選區議員最高票| 2026九合一選舉",
+      "sourceName": "UDN",
+      "pubDate": "Sat, 28 Nov 2026 15:56:30 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "走進山林磨練毅力 香田國小24名學童火炎山探索趣",
+      "sourceName": "觀傳媒",
+      "pubDate": "Sat, 28 Nov 2026 11:19:04 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "邱建富縣長夢碎 坦言缺乏政黨奧援、選戰資源有限",
+      "sourceName": "蕃新聞",
+      "pubDate": "Sat, 28 Nov 2026 13:05:15 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "「書香彰化．幸福閱讀」成果豐碩 彰化縣公共圖書館評鑑結果揭曉",
+      "sourceName": "勢傳媒",
+      "pubDate": "Fri, 27 Nov 2026 17:33:51 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "從社區照護到國際發明舞台 大葉博士生蕭于庭獲年度卓越發明家",
+      "sourceName": "台灣好新聞",
+      "pubDate": "Fri, 27 Nov 2026 22:41:26 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "彰化縣後備旅懇親會- 政治新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Sat, 28 Nov 2026 00:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "彰化縣後備旅懇親會 建立良好溝通管道 | 青年日報",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Fri, 27 Nov 2026 17:01:06 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "影／香田國小66人登火炎山！親師志工陪伴學童挑戰7公里山野教育",
+      "sourceName": "蕃新聞",
+      "pubDate": "Sat, 28 Nov 2026 07:27:59 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "影／香田國小66人登火炎山！親師志工陪伴學童挑戰7公里山野教育- 社會新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Sat, 28 Nov 2026 02:26:08 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "温宗諭請辭民眾黨彰化縣黨部主委 將回歸勞權戰場為勞工打拼",
+      "sourceName": "蕃新聞",
+      "pubDate": "Sat, 28 Nov 2026 09:22:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "一隻黑嚕嚕、一隻紫嘟嘟！彰化兩隻寵物蛇待認養",
+      "sourceName": "蕃新聞",
+      "pubDate": "Sat, 28 Nov 2026 11:20:46 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "階段性任務完成 温宗諭請辭民眾黨彰化縣黨部主委",
+      "sourceName": "記者爆料網",
+      "pubDate": "Sat, 28 Nov 2026 09:11:00 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "極端降雨頻傳易釀淹水風險 桃園推動三坑溪幹線治理強化防洪",
+      "sourceName": "newsdaily.tw",
+      "pubDate": "Sat, 28 Nov 2026 02:20:24 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 治安",
+      "title": "維護選舉治安 彰化投入2500警民力維安",
+      "sourceName": "ShareLife 台灣旅行趣",
+      "pubDate": "Fri, 27 Nov 2026 18:04:28 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 治安",
+      "title": "何欣純由蔡其昌陪同投票 盼迎接台中新開始 | 中廣新聞網",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Sat, 28 Nov 2026 05:03:14 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 災害",
+      "title": "彰化縣- 縣市預報",
+      "sourceName": "交通部中央氣象署",
+      "pubDate": "Fri, 27 Nov 2026 22:38:11 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "鹿港福興觀光活動",
+      "query": "鹿港 觀光",
+      "title": "卸任倒數計時！王惠美用11個字說出願望：「先放鬆心情」",
+      "sourceName": "TEEPR 亮新聞",
+      "pubDate": "Sat, 28 Nov 2026 04:17:46 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    },
+    {
+      "feed": "鹿港福興觀光活動",
+      "query": "福興 活動",
+      "title": "2026竹北東興圳光藝節12月5日免費點燈 開幕卡司與交通路線一次看",
+      "sourceName": "moonvoke.com",
+      "pubDate": "Sat, 28 Nov 2026 07:32:16 GMT",
+      "reason": "RSS 發布時間不是 2026-11-29"
+    }
+  ],
+  "opinionItems": [
+    {
+      "id": "AUTO-2026-11-29-1VWMBNJ",
+      "sourceMode": "auto",
+      "autoClassification": "彰化縣重要新聞",
+      "autoFeedName": "地方民生服務",
+      "date": "2026-11-29",
+      "sourceType": "新聞",
+      "platform": "Google News",
+      "sourceName": "Yahoo新聞",
+      "title": "開票一路領先魏平政 陳素月自行宣布當選彰化縣長｜#鏡新聞",
+      "summary": "開票一路領先魏平政 陳素月自行宣布當選彰化縣長｜#鏡新聞 &nbsp;&nbsp; Yahoo新聞（自動歸類：彰化縣重要新聞）",
+      "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPa2VqQlNXZWxiMmxaXzF6YU9uVE0zbUlNdjhPcnVvaWEySU5vdkFMVy1ObU8xUmk2UmFUbGFRR1lCTGxsb2lEQjVlZjZHd1puNjZLeEJIVURLUVJlYkJpNGRvblJFTTlyQmFkUkV1V2NNT1VteWpXV0ZiZkVyZHktMlAzQUE1dmxsSTlweXo2TGFGaTNSYkhnQUQ3YjR6OE4zQlJ2R2wySUtjQ1hFMUgtb2pjaHdGR1hfZ19TaXIxZW00dkNSaDRGX1ZtQVpPTWg1U1lEQk00a0Vfd2J6a1BxaE44b0lkV2NOM3lXdU1PdTcwaWNqQ2szX2c4NXJNT090dUc3ZTNncklieVlQdEVnd2wxZmo3MDFMQ29XVU43Q0YyX2RXYzBKSnR6T1p3MF9YaGxyRkkzM2lQby01MlM5NlpkWEllOXlqU21TWDlnVUdmM3YzMjAxYnlsTHRxVlZqaExQcF94UlFZWWt6aC1jZWk3SnlBcnM?oc=5",
+      "region": "彰化",
+      "keywords": "彰化, 政治",
+      "category": "政治",
+      "interactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0,
+      "sentiment": "中性",
+      "importance": "高",
+      "status": "觀察",
+      "action": "可發文",
+      "notes": "自動爬抓：地方民生服務。發布時間：2026-11-28T16:00:18.000Z",
+      "publishedAt": "2026-11-28T16:00:18.000Z",
+      "createdAt": "2026-11-28T16:18:10.960Z",
+      "updatedAt": "2026-11-28T16:18:10.960Z"
+    },
+    {
+      "id": "AUTO-2026-11-29-13TL8EN",
+      "sourceMode": "auto",
+      "autoClassification": "台灣重大新聞",
+      "autoFeedName": "台灣重大新聞",
+      "date": "2026-11-29",
+      "sourceType": "新聞",
+      "platform": "Google News",
+      "sourceName": "Rti 中央廣播電臺",
+      "title": "【不斷更新】2026縣市長選舉最新開票結果",
+      "summary": "【不斷更新】2026縣市長選舉最新開票結果 &nbsp;&nbsp; Rti 中央廣播電臺（自動歸類：台灣重大新聞）",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16d3A2WjkySzZtRnpGWmg4aUtZSnpzQVVHTHlvQzRWcVZMMHY3a2FhaEVHS3Y2bmpfanRjVDVOTmdYaVI5Sm9NNkhXWTBLejU2MTZqMkdieTQ?oc=5",
+      "region": "台灣",
+      "keywords": "台灣, 政治",
+      "category": "政治",
+      "interactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0,
+      "sentiment": "中性",
+      "importance": "高",
+      "status": "觀察",
+      "action": "需觀察",
+      "notes": "自動爬抓：台灣重大新聞。發布時間：2026-11-28T16:00:29.000Z",
+      "publishedAt": "2026-11-28T16:00:29.000Z",
+      "createdAt": "2026-11-28T16:18:10.960Z",
+      "updatedAt": "2026-11-28T16:18:10.960Z"
+    }
+  ],
+  "dailyPostIdeas": [
+    {
+      "id": "AUTO-IDEA-2026-11-29-1POE8VP",
+      "sourceMode": "auto",
+      "date": "2026-11-29",
+      "articleType": "地方關懷文",
+      "ideaVariant": "personal",
+      "voiceVersion": "2026-07-human-local-v2",
+      "suggestedTopic": "個人頁｜彰化政治：開票一路領先魏平政 陳素月自行宣布當選彰化縣長｜#鏡新聞",
+      "angle": "用個人頁的口吻，從「生活便利和地方感受」切入，不像新聞摘要，像是在地方跑行程後把一件需要留意的事說給鄉親聽。",
+      "platform": "個人 Facebook / Threads",
+      "title": "彰化日常關心：開票一路領先魏平政 陳素月自行宣布當選彰化縣長｜#鏡新聞",
+      "draft": "彰化日常關心：開票一路領先魏平政 陳素月自行宣布當選彰化縣長｜#鏡新聞\n\n今天這個訊息，我想用比較白話的方式跟大家說一下。\n\n很多事情真的要回到生活裡看，才知道大家為什麼會擔心：生活便利和地方感受。\n\n目前看到的重點是：開票一路領先魏平政 陳素月自行宣布當選彰化縣長｜#鏡新聞（來源：Yahoo新聞）\n\n如果你就在附近，或有遇到相關狀況，麻煩把「時間、地點、照片」留給服務處。我們先把狀況整理清楚，該問的就問，該追的就追。",
+      "materials": "原始連結、重點截圖",
+      "isPublished": false,
+      "publishUrl": "",
+      "sourceItemId": "AUTO-2026-11-29-1VWMBNJ",
+      "createdAt": "2026-11-28T16:18:10.960Z",
+      "updatedAt": "2026-11-28T16:18:10.960Z"
+    },
+    {
+      "id": "AUTO-IDEA-2026-11-29-1VNJEB5",
+      "sourceMode": "auto",
+      "date": "2026-11-29",
+      "articleType": "地方關懷文",
+      "ideaVariant": "fanpage",
+      "voiceVersion": "2026-07-human-local-v2",
+      "suggestedTopic": "粉絲專頁｜彰化政治：開票一路領先魏平政 陳素月自行宣布當選彰化縣長｜#鏡新聞",
+      "angle": "用服務處粉專語氣，把「是否影響日常生活、周邊動線或民眾權益」講清楚，少用口號，多給民眾下一步可以做什麼。",
+      "platform": "粉絲專頁 Facebook / LINE / Threads",
+      "title": "服務處整理：開票一路領先魏平政 陳素月自行宣布當選彰化縣長｜#鏡新聞",
+      "draft": "【彰化政治｜服務處提醒】\n\n這件事和生活有關，先把重點說清楚。（來源：Yahoo新聞）\n\n開票一路領先魏平政 陳素月自行宣布當選彰化縣長｜#鏡新聞\n\n鄉親可以先留意：\n- 是否影響日常生活、周邊動線或民眾權益\n- 需要協助反映時，請盡量提供具體位置與現場照片。\n- 服務處會協助彙整，後續有新資訊再更新給大家。",
+      "materials": "原始連結、重點截圖",
+      "isPublished": false,
+      "publishUrl": "",
+      "sourceItemId": "AUTO-2026-11-29-1VWMBNJ",
+      "createdAt": "2026-11-28T16:18:10.960Z",
+      "updatedAt": "2026-11-28T16:18:10.960Z"
+    }
+  ],
+  "socialWatchTasks": [
+    {
+      "id": "SOCIAL-2026-11-29-1JCESEX",
+      "date": "2026-11-29",
+      "targetType": "熱門社群",
+      "platform": "Facebook",
+      "queryName": "今日高回覆熱門貼文＋彰化 / 鹿港 / 福興 / 秀水",
+      "url": "https://www.facebook.com/search/posts/?q=%E5%BD%B0%E5%8C%96%20%E9%B9%BF%E6%B8%AF%20%E7%A6%8F%E8%88%88%20%E7%A7%80%E6%B0%B4",
+      "status": "待人工確認",
+      "notes": "請確認今日公開內容中，回覆率、互動數、留言數、分享數或觀看數較高，且與彰化、鹿港鎮、福興鄉、秀水鄉相關的熱門話題，再新增為社群輿情。"
+    },
+    {
+      "id": "SOCIAL-2026-11-29-1NUURR3",
+      "date": "2026-11-29",
+      "targetType": "熱門社群",
+      "platform": "Instagram",
+      "queryName": "今日高互動熱門貼文＋彰化 / 鹿港 / 福興 / 秀水",
+      "url": "https://www.instagram.com/explore/tags/%E5%BD%B0%E5%8C%96/",
+      "status": "待人工確認",
+      "notes": "請確認今日公開內容中，回覆率、互動數、留言數、分享數或觀看數較高，且與彰化、鹿港鎮、福興鄉、秀水鄉相關的熱門話題，再新增為社群輿情。"
+    },
+    {
+      "id": "SOCIAL-2026-11-29-6BL4G2",
+      "date": "2026-11-29",
+      "targetType": "熱門社群",
+      "platform": "Threads",
+      "queryName": "今日高回覆熱門討論＋彰化 / 鹿港 / 福興 / 秀水",
+      "url": "https://www.threads.com/search?q=%E5%BD%B0%E5%8C%96%20%E9%B9%BF%E6%B8%AF%20%E7%A6%8F%E8%88%88%20%E7%A7%80%E6%B0%B4",
+      "status": "待人工確認",
+      "notes": "請確認今日公開內容中，回覆率、互動數、留言數、分享數或觀看數較高，且與彰化、鹿港鎮、福興鄉、秀水鄉相關的熱門話題，再新增為社群輿情。"
+    },
+    {
+      "id": "SOCIAL-2026-11-29-1M65FLU",
+      "date": "2026-11-29",
+      "targetType": "熱門社群",
+      "platform": "YouTube",
+      "queryName": "今日高觀看熱門影片＋彰化 / 鹿港 / 福興 / 秀水",
+      "url": "https://www.youtube.com/results?search_query=%E5%BD%B0%E5%8C%96+%E9%B9%BF%E6%B8%AF+%E7%A6%8F%E8%88%88+%E7%A7%80%E6%B0%B4",
+      "status": "待人工確認",
+      "notes": "請確認今日公開內容中，回覆率、互動數、留言數、分享數或觀看數較高，且與彰化、鹿港鎮、福興鄉、秀水鄉相關的熱門話題，再新增為社群輿情。"
+    },
+    {
+      "id": "SOCIAL-2026-11-29-AK3QSX",
+      "date": "2026-11-29",
+      "targetType": "熱門社群",
+      "platform": "Dcard",
+      "queryName": "今日高回覆熱門話題＋彰化 / 鹿港 / 福興 / 秀水",
+      "url": "https://www.dcard.tw/search?query=%E5%BD%B0%E5%8C%96%20%E9%B9%BF%E6%B8%AF%20%E7%A6%8F%E8%88%88%20%E7%A7%80%E6%B0%B4",
+      "status": "待人工確認",
+      "notes": "請確認今日公開內容中，回覆率、互動數、留言數、分享數或觀看數較高，且與彰化、鹿港鎮、福興鄉、秀水鄉相關的熱門話題，再新增為社群輿情。"
+    },
+    {
+      "id": "SOCIAL-2026-11-29-BOF6E6",
+      "date": "2026-11-29",
+      "targetType": "熱門社群",
+      "platform": "PTT",
+      "queryName": "今日高回覆熱門話題＋彰化 / 鹿港 / 福興 / 秀水",
+      "url": "https://www.google.com/search?q=site%3Aptt.cc+%E5%BD%B0%E5%8C%96+%E9%B9%BF%E6%B8%AF+%E7%A6%8F%E8%88%88+%E7%A7%80%E6%B0%B4",
+      "status": "待人工確認",
+      "notes": "請確認今日公開內容中，回覆率、互動數、留言數、分享數或觀看數較高，且與彰化、鹿港鎮、福興鄉、秀水鄉相關的熱門話題，再新增為社群輿情。"
+    }
+  ],
+  "summary": {
+    "totalItems": 2,
+    "highImportance": 2,
+    "negativeOrControversial": 0,
+    "changhuaRelated": 1,
+    "lukangOrFuxing": 0,
+    "postIdeas": 2,
+    "feedErrors": 0,
+    "filteredOut": 490
+  }
+}
