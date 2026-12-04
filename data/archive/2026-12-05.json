@@ -1,0 +1,4002 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-04T16:12:16.379Z",
+  "generatedDate": "2026-12-05",
+  "timezone": "Asia/Taipei",
+  "source": "GitHub Actions daily crawler + Google News RSS",
+  "note": "新聞以公開 RSS 自動彙整，僅保留 Google News 發布時間為台灣時間當日且標題/摘要未出現舊日期線索的新聞；社群巡查列出 Facebook、Instagram、Threads、YouTube、Dcard、PTT 的公開搜尋入口，不登入、不抓私人資料。",
+  "strictTodayOnly": true,
+  "feeds": [
+    {
+      "name": "國際重大新聞",
+      "classification": "國際重大新聞",
+      "query": "國際 重大新聞 OR 全球 重大新聞",
+      "region": "國際"
+    },
+    {
+      "name": "與台灣相關的國際新聞",
+      "classification": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞 OR 臺灣 國際 新聞 OR 台海 國際",
+      "region": "國際"
+    },
+    {
+      "name": "台灣重大新聞",
+      "classification": "台灣重大新聞",
+      "query": "台灣 重大新聞 OR 全台 最新新聞",
+      "region": "台灣"
+    },
+    {
+      "name": "彰化縣重要新聞（台灣相關）",
+      "classification": "彰化縣重要新聞",
+      "query": "彰化 台灣 新聞 OR 彰化 縣府 OR 秀水 新聞",
+      "region": "彰化",
+      "mustIncludeAny": [
+        "彰化",
+        "鹿港",
+        "福興",
+        "秀水"
+      ]
+    },
+    {
+      "name": "彰化縣重要新聞",
+      "classification": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞 OR 彰化 最新新聞",
+      "region": "彰化",
+      "mustIncludeAny": [
+        "彰化",
+        "鹿港",
+        "福興",
+        "秀水"
+      ]
+    },
+    {
+      "name": "鹿港與福興地方新聞",
+      "classification": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞 OR 福興 新聞 OR 鹿港 福興",
+      "region": "鹿港",
+      "mustIncludeAny": [
+        "鹿港",
+        "福興"
+      ]
+    },
+    {
+      "name": "地方交通停車",
+      "classification": "彰化縣重要新聞",
+      "query": "彰化 交通 OR 彰化 停車 OR 鹿港 停車 OR 福興 交通 OR 秀水 交通",
+      "region": "彰化",
+      "mustIncludeAny": [
+        "彰化",
+        "鹿港",
+        "福興",
+        "秀水"
+      ]
+    },
+    {
+      "name": "地方民生服務",
+      "classification": "彰化縣重要新聞",
+      "query": "彰化 長照 OR 彰化 醫療 OR 彰化 教育 OR 彰化 社福 OR 秀水 民生",
+      "region": "彰化",
+      "mustIncludeAny": [
+        "彰化",
+        "鹿港",
+        "福興",
+        "秀水"
+      ]
+    },
+    {
+      "name": "地方風險事件",
+      "classification": "彰化縣重要新聞",
+      "query": "彰化 環境 OR 彰化 治安 OR 彰化 災害 OR 鹿港 災害 OR 福興 災害 OR 秀水 災害",
+      "region": "彰化",
+      "mustIncludeAny": [
+        "彰化",
+        "鹿港",
+        "福興",
+        "秀水"
+      ]
+    },
+    {
+      "name": "鹿港福興觀光活動",
+      "classification": "鹿港與福興地方新聞",
+      "query": "鹿港 觀光 OR 鹿港 宮廟 OR 福興 活動 OR 福興 觀光",
+      "region": "鹿港",
+      "mustIncludeAny": [
+        "鹿港",
+        "福興"
+      ]
+    }
+  ],
+  "errors": [],
+  "filteredOut": [
+    {
+      "feed": "國際重大新聞",
+      "query": "國際 重大新聞",
+      "title": "財經新聞週報｜本週台灣、世界財經新聞整理！重大新聞事件懶人包！",
+      "sourceName": "StockFeel 股感",
+      "pubDate": "Fri, 04 Dec 2026 03:37:20 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "國際 重大新聞",
+      "title": "12/4國際晚報｜赴日旅客注意！日本入境卡1月起加問守法意願、川普首訪台積電美國廠、蔡天鳳案前夫一家3 人判終身監禁",
+      "sourceName": "風傳媒",
+      "pubDate": "Fri, 04 Dec 2026 10:00:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "國際 重大新聞",
+      "title": "新聞360》國際挺台+1起風了！他卻曝台灣潛藏危機？",
+      "sourceName": "自由時報",
+      "pubDate": "Fri, 04 Dec 2026 11:33:12 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "國際 重大新聞",
+      "title": "澳洲將迎今夏首波熱浪雪梨高溫恐逾40度野火風險加劇當局急頒禁火令| 國際",
+      "sourceName": "Newtalk新聞",
+      "pubDate": "Fri, 04 Dec 2026 10:31:18 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "國際 重大新聞",
+      "title": "黃倩萍證實將離開三立！千字告別文藏細節 感性喊「最美好的一仗」",
+      "sourceName": "四季線上4gTV",
+      "pubDate": "Fri, 04 Dec 2026 06:17:38 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "國際 重大新聞",
+      "title": "雪佛龍出手震撼市場：2027年削減美國頁巖支出、資本轉向阿根廷、圭亞那與委內瑞拉",
+      "sourceName": "CMoney投資網誌",
+      "pubDate": "Thu, 03 Dec 2026 19:07:49 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "國際 重大新聞",
+      "title": "新北重大建設啟動！侯友宜主持A3轉運站開工逾105億元BOT案預計2030年完工| 鄧亦涵 | 地方新聞",
+      "sourceName": "風傳媒",
+      "pubDate": "Fri, 04 Dec 2026 08:07:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "國際 重大新聞",
+      "title": "臉書、IG成詐騙天堂! 歐盟揪數百萬問題廣告Meta面臨全球營收6%天價罰款| 國際",
+      "sourceName": "Newtalk新聞",
+      "pubDate": "Fri, 04 Dec 2026 10:40:22 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "國際 重大新聞",
+      "title": "黃倩萍證實將離開三立！千字告別文藏細節 感性喊「最美好的一仗」",
+      "sourceName": "民視新聞網",
+      "pubDate": "Thu, 03 Dec 2026 23:47:28 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "國際 重大新聞",
+      "title": "國際熱議》黃仁勳接受國會12小時嚴格拷問，五大要點一次看！",
+      "sourceName": "風傳媒",
+      "pubDate": "Fri, 04 Dec 2026 03:00:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "國際 重大新聞",
+      "title": "德國之聲：德在台協會處長重大宣示 「台灣有事等於歐洲有事」",
+      "sourceName": "壹蘋新聞網",
+      "pubDate": "Fri, 04 Dec 2026 13:58:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "AI熱潮助攻！全球億萬富豪財富、人數雙創新高 亞洲最多",
+      "sourceName": "自由財經",
+      "pubDate": "Fri, 04 Dec 2026 14:30:01 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "護國群山加大全球布局 台積電、緯穎領軍對外投資逾23億美元",
+      "sourceName": "鉅亨網",
+      "pubDate": "Fri, 04 Dec 2026 11:53:09 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "參議院黃仁勳聽證會全球矚目！婚外情晶片走私成焦點｜議員痛斥太天真！覺得貓王還活著嗎？｜2026/12/04 中央社全球午間快報",
+      "sourceName": "中央社 CNA",
+      "pubDate": "Fri, 04 Dec 2026 04:44:49 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高",
+      "sourceName": "BBC",
+      "pubDate": "Fri, 04 Dec 2026 10:06:23 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "打破慣例 美國仍未邀聯合國出席G20",
+      "sourceName": "台灣中評網",
+      "pubDate": "Fri, 04 Dec 2026 07:03:18 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "有記錄以來最強厄爾尼諾來襲 全球如何應對",
+      "sourceName": "中國評論新聞",
+      "pubDate": "Fri, 04 Dec 2026 03:06:03 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "歐盟初步認定Meta防堵詐騙廣告不力，最高恐罰全球年營收6%",
+      "sourceName": "iThome",
+      "pubDate": "Fri, 04 Dec 2026 00:44:30 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "台斯半導體合作創里程碑斯國首產車用碳化矽功率模組| 全球財經| 全球",
+      "sourceName": "UDN",
+      "pubDate": "Fri, 04 Dec 2026 10:07:37 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "FOCUS全球新聞／美和9科技巨頭 警加密系統威脅 比特幣跌至2年低點",
+      "sourceName": "TVBS新聞",
+      "pubDate": "Fri, 04 Dec 2026 12:00:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "2026「畫家畫玉山」頒獎 匯聚全球藝術視野 共繪台灣之美 | 陳怡慈 | 新聞",
+      "sourceName": "風傳媒",
+      "pubDate": "Fri, 04 Dec 2026 11:26:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "全球最大動物廊道 安全通行守護生命",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Fri, 04 Dec 2026 10:51:57 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "OECD上修明年全球經濟成長率至3.3% AI投資推升動能 但警示股市風險",
+      "sourceName": "鉅亨網",
+      "pubDate": "Fri, 04 Dec 2026 12:10:09 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "“志願同心、世界同行” 廈門思明“國際范”志願服務“繁花”盛開 - 人民网-福建频道",
+      "sourceName": "人民网-福建频道",
+      "pubDate": "Fri, 04 Dec 2026 07:59:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "全球海運貿易今年恐「零增長」四條主要航道罕見同時承壓",
+      "sourceName": "鉅亨網",
+      "pubDate": "Fri, 04 Dec 2026 02:11:37 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "【中東戰局】美軍被曝重大新戰損| 國際",
+      "sourceName": "鉅亨號",
+      "pubDate": "Fri, 04 Dec 2026 02:49:48 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "TEL台灣深耕台南 強化半導體供應鏈韌性",
+      "sourceName": "自由財經",
+      "pubDate": "Fri, 04 Dec 2026 05:05:22 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "八科技巨頭喊升級加密技術| 全球財經| 全球",
+      "sourceName": "UDN",
+      "pubDate": "Thu, 03 Dec 2026 19:07:27 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "美元升破105、金價承壓！專家曝：全球債務危機將推升金價| 財經",
+      "sourceName": "Newtalk新聞",
+      "pubDate": "Fri, 04 Dec 2026 08:19:32 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "快新聞／黃仁勳參院聽證遭圍剿！民主黨議員華倫控「說謊卸責」痛批川普持股是重大貪腐",
+      "sourceName": "民視新聞網",
+      "pubDate": "Fri, 04 Dec 2026 00:54:39 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "全球億萬富豪破3,300人 AI投資熱潮推升總資產近20兆美元- 財經新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Fri, 04 Dec 2026 00:12:54 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "AI恐加速全球資安升級！00875飆漲13%創新高",
+      "sourceName": "UDN",
+      "pubDate": "Fri, 04 Dec 2026 02:45:50 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "黃倩萍證實將離開三立！千字告別文藏細節 感性喊「最美好的一仗」",
+      "sourceName": "民視財經網",
+      "pubDate": "Thu, 03 Dec 2026 23:47:28 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "全球科學焦點：歐洲公布詳盡銀河圖譜、美俄中競逐太空",
+      "sourceName": "民視新聞網",
+      "pubDate": "Fri, 04 Dec 2026 05:16:09 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "黃仁勳出席美國參議院聽證會，回顧了自己在美國的成長經歷，並稱美國必須贏得全球人工智慧領域競爭，此前已經歷近12小時眾議院閉門質詢| 美股",
+      "sourceName": "鉅亨號",
+      "pubDate": "Fri, 04 Dec 2026 00:27:56 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "AI威脅現行加密技術 美國安局與科技巨頭急發升級警告 | 民視新聞網",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Thu, 03 Dec 2026 22:40:25 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "【即時新聞】AI熱潮推升全球億萬富翁破3千人，輝達(NVDA)與亞馬遜(AMZN)創近20兆美元財富",
+      "sourceName": "CMoney投資網誌",
+      "pubDate": "Thu, 03 Dec 2026 19:08:07 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "黃仁勳聽證會後...女議員「冷眼不理」畫面瘋傳 川普開砲了",
+      "sourceName": "壹蘋新聞網",
+      "pubDate": "Fri, 04 Dec 2026 05:52:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "南京江北新區：集聚青年科技力量引領產業變革- 國際新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Fri, 04 Dec 2026 04:15:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "瓜地馬拉馬雅遺址重大發現 考古團隊掘出千年王室古墓",
+      "sourceName": "民視新聞網",
+      "pubDate": "Thu, 03 Dec 2026 22:35:35 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "影音／川普挺黃仁勳口氣變了！ 台積電美廠擴廠典禮是否同台受矚",
+      "sourceName": "TVBS新聞",
+      "pubDate": "Fri, 04 Dec 2026 04:24:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "雪佛龍出手震撼市場：2027年削減美國頁巖支出、資本轉向阿根廷、圭亞那與委內瑞拉",
+      "sourceName": "CMoney投資網誌",
+      "pubDate": "Thu, 03 Dec 2026 19:07:49 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "黃仁勳認晶片走私：全球供應鏈很複雜 | NOWNEWS今日新聞",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Thu, 03 Dec 2026 16:14:21 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "量子製藥宣布停止營運全球六十名員工受影響",
+      "sourceName": "GeneOnline",
+      "pubDate": "Thu, 03 Dec 2026 17:17:29 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "桃園大溪高中棒球隊遠征美國「七連勝」奪貝比魯斯16-18U世界冠軍| 專欄",
+      "sourceName": "三立新聞",
+      "pubDate": "Thu, 03 Dec 2026 22:24:29 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "川普嗆聽證會民主黨議員、挺黃仁勳 讚他晶片界「貝比魯斯」",
+      "sourceName": "TVBS新聞",
+      "pubDate": "Thu, 03 Dec 2026 16:39:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "【新聞大解碼】黃仁勳認：中國共產黨是美國重大威脅",
+      "sourceName": "新唐人電視台",
+      "pubDate": "Fri, 04 Dec 2026 03:47:52 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "加拿大總理卡尼：無法達成2030氣候目標！ 加速重大專案審查法案同日過關",
+      "sourceName": "VOCO News",
+      "pubDate": "Thu, 03 Dec 2026 23:48:31 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "國際重大新聞",
+      "query": "全球 重大新聞",
+      "title": "八大科技巨頭緊急聯手 全球加密系統拉響警報",
+      "sourceName": "新唐人電視台",
+      "pubDate": "Fri, 04 Dec 2026 02:49:44 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "財經新聞週報｜本週台灣、世界財經新聞整理！重大新聞事件懶人包！",
+      "sourceName": "StockFeel 股感",
+      "pubDate": "Fri, 04 Dec 2026 03:37:20 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "新聞360》國際挺台+1起風了！他卻曝台灣潛藏危機？",
+      "sourceName": "自由時報",
+      "pubDate": "Fri, 04 Dec 2026 11:33:12 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "卓榮泰：續深化國際醫療交流 盼有意義參與WHO",
+      "sourceName": "Rti 中央廣播電臺",
+      "pubDate": "Fri, 04 Dec 2026 14:22:42 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "水中活寶石齊聚 2026台灣國際錦鯉大賽週末竹縣登場",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Fri, 04 Dec 2026 11:43:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "1151204《今日國際重點新聞》",
+      "sourceName": "台灣華報",
+      "pubDate": "Fri, 04 Dec 2026 00:53:10 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "水中活寶石齊聚竹縣！ 2026台灣國際錦鯉大賽本週末登場",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 14:13:20 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "新聞360》國際挺台+1起風了！他卻曝台灣潛藏危機？",
+      "sourceName": "CMoney",
+      "pubDate": "Fri, 04 Dec 2026 11:40:59 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "2026「畫家畫玉山」頒獎共繪台灣之美- 財經新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Fri, 04 Dec 2026 11:50:31 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "東京中華學校籌備百週年 僑界響應募款支持校務發展|僑社現場",
+      "sourceName": "僑新聞",
+      "pubDate": "Fri, 04 Dec 2026 09:40:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "Google、華碩、鴻海都來申請！台灣主權AI語料庫突破65億Tokens",
+      "sourceName": "Newtalk新聞",
+      "pubDate": "Fri, 04 Dec 2026 08:55:02 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "台灣首家！星宇導入Live TV 高空追體育賽事、看SJ演唱會電影",
+      "sourceName": "知新聞",
+      "pubDate": "Fri, 04 Dec 2026 03:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "新竹縣12月5日、6日舉辦國際錦鯉大賽 開放免費參觀",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 10:06:06 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "2026台灣國際錦鯉品評會12月5日新竹登場 1066尾名鯉爭艷",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Fri, 04 Dec 2026 13:17:58 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "行人地獄！外國男被撞飛空翻 駕駛反應惹怒網：要上國際新聞了",
+      "sourceName": "ETtoday新聞雲",
+      "pubDate": "Fri, 04 Dec 2026 02:01:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "新竹縣政府主辦2026台灣國際錦鯉品評會 12月5日至6日舉行",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 09:29:02 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "桃捷綠線優先通車段7站整備到位 張善政：獲國際安全許可下週啟動多列車動態測試",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 09:29:11 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "「2026台灣國際錦鯉品評會暨全國成魚大賽 明後天竹縣府前廣場舉行",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Fri, 04 Dec 2026 09:06:48 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "花蓮行人地獄！白車撞飛200cm老外翻1圈「秒起身」網：要上國際新聞了",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Thu, 03 Dec 2026 17:04:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "歐盟對中國輪胎與感熱紙課反補貼稅 輪胎稅率最高24.01%",
+      "sourceName": "VOCO News",
+      "pubDate": "Fri, 04 Dec 2026 14:10:08 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "伊朗稱重啟荷姆茲海峽七條件不讓步 革命衛隊再報3艘油輪觸雷",
+      "sourceName": "VOCO News",
+      "pubDate": "Fri, 04 Dec 2026 15:50:18 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "英法主持40國會議打擊影子艦隊！ 擬制裁供俄汽柴油船隻",
+      "sourceName": "VOCO News",
+      "pubDate": "Fri, 04 Dec 2026 13:24:48 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "俄羅斯薩羅夫核武研發中心事故5死 官方稱無輻射外洩風險",
+      "sourceName": "VOCO News",
+      "pubDate": "Fri, 04 Dec 2026 11:11:16 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "塞內加爾移民船擱淺 官員稱224人據信死亡、約170人獲救",
+      "sourceName": "VOCO News",
+      "pubDate": "Fri, 04 Dec 2026 12:51:41 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台灣 國際 新聞",
+      "title": "印尼巴布亞騷亂62死69傷！ 逾1萬1000居民撤離",
+      "sourceName": "VOCO News",
+      "pubDate": "Fri, 04 Dec 2026 10:24:40 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "出席台灣連鎖加盟促進協會會員大會 總統盼深耕臺灣、拓展國際市場 讓世界看見更多臺灣品牌",
+      "sourceName": "中華民國總統府",
+      "pubDate": "Fri, 04 Dec 2026 13:10:54 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "結合裝備陳展與互動體驗 國軍參與MOA展推廣全民國防",
+      "sourceName": "軍事新聞通訊社",
+      "pubDate": "Fri, 04 Dec 2026 08:13:33 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "彭啓明部長接見國際白海豚保育專家 攜手推動棲地永續",
+      "sourceName": "環境部新聞專區",
+      "pubDate": "Fri, 04 Dec 2026 10:11:12 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "國際保育專家訪台目睹8隻白海豚直呼像中樂透| 生活",
+      "sourceName": "中央社 CNA",
+      "pubDate": "Fri, 04 Dec 2026 13:19:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "水中活寶石齊聚 2026台灣國際錦鯉大賽週末竹縣登場",
+      "sourceName": "台灣好新聞",
+      "pubDate": "Fri, 04 Dec 2026 11:46:07 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "全球經濟指標",
+      "sourceName": "鉅亨網",
+      "pubDate": "Fri, 04 Dec 2026 14:29:15 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "影／水中活寶石！ 台灣國際錦鯉品評會及成魚大賽明、後兩天竹縣登場",
+      "sourceName": "UDN",
+      "pubDate": "Fri, 04 Dec 2026 14:08:05 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "台灣溪降教育與國際的真正差距不只技術！更在於「系統化訓練」與「專業決策思維」",
+      "sourceName": "Yahoo股市",
+      "pubDate": "Fri, 04 Dec 2026 09:09:54 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "外國男來台第3日遇車禍！花蓮路口遭車撞飛 網轟：又要上國際新聞了 | Newtalk",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Fri, 04 Dec 2026 06:00:46 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "1151204《今日國際重點新聞》",
+      "sourceName": "台灣華報",
+      "pubDate": "Fri, 04 Dec 2026 01:14:14 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "臺灣 國際 新聞",
+      "title": "「2026台灣國際錦鯉品評會暨全國成魚大賽 明後天竹縣府前廣場舉行",
+      "sourceName": "自由時報",
+      "pubDate": "Fri, 04 Dec 2026 09:06:48 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "圖解》北京把兩岸問題國際化？陸方舉辦「台海和平」研討會，美國學者反對為台灣出兵| 楊騰凱 | 新聞",
+      "sourceName": "風傳媒",
+      "pubDate": "Fri, 04 Dec 2026 08:11:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "傳大陸測試太空武器前美官員警告：若爆台海衝突恐迅速升級| 國際焦點| 全球",
+      "sourceName": "UDN",
+      "pubDate": "Fri, 04 Dec 2026 13:26:01 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "美國譴責中共擾台灣東部海域 台灣感謝",
+      "sourceName": "大紀元",
+      "pubDate": "Fri, 04 Dec 2026 06:23:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "若爆台海衝突「恐迅速燒到外太空」 美前軍控官員示警",
+      "sourceName": "ETtoday新聞雲",
+      "pubDate": "Fri, 04 Dec 2026 08:51:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "台海衝突恐「延燒到外太空」 前美軍官員：緊盯中國是否跨越紅線",
+      "sourceName": "TVBS新聞",
+      "pubDate": "Fri, 04 Dec 2026 09:44:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "【專欄】台灣「九合一」選舉展示了什麽？",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 04:24:03 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "一名美國議員責怪黃仁勳“出賣”美國",
+      "sourceName": "RFI",
+      "pubDate": "Thu, 03 Dec 2026 21:25:13 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "德駐台代表強調深化雙邊關係 台海有事即歐洲有事",
+      "sourceName": "民視新聞網",
+      "pubDate": "Fri, 04 Dec 2026 01:35:51 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "中國在太空測試能打衛星的動能武器！美國戰爭部證實，前官員警告：台海若開戰，美軍最敏感的衛星恐成目標| 中央社 | 新聞",
+      "sourceName": "風傳媒",
+      "pubDate": "Fri, 04 Dec 2026 14:36:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "傳大陸測試太空武器前美官員警告：若爆台海衝突恐迅速升級| 國際焦點| 全球",
+      "sourceName": "UDN",
+      "pubDate": "Fri, 04 Dec 2026 13:26:01 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "中國測試太空武器 前美官員：若爆台海衝突恐迅速升級",
+      "sourceName": "經濟日報",
+      "pubDate": "Fri, 04 Dec 2026 12:54:27 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "廈大國際研討會 卡瓦納：實現美中長期和平，美應從第一島鏈後撤",
+      "sourceName": "UDN",
+      "pubDate": "Fri, 04 Dec 2026 01:06:03 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "澤利吉以阿爾及利亞名義申遺成功",
+      "sourceName": "RFI",
+      "pubDate": "Thu, 03 Dec 2026 21:14:05 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "美國力挺台灣「地獄景象」！無人載具包圍台海 讓解放軍登陸受阻",
+      "sourceName": "ETtoday新聞雲",
+      "pubDate": "Fri, 04 Dec 2026 09:57:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "金正恩防彈列車照片凸顯李雪主",
+      "sourceName": "RFI",
+      "pubDate": "Thu, 03 Dec 2026 20:40:55 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "與台灣相關的國際新聞",
+      "query": "台海 國際",
+      "title": "彭博：美國台海戰略取決於菲律賓能否維持親美政治格局",
+      "sourceName": "堅料網",
+      "pubDate": "Thu, 03 Dec 2026 22:43:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "財經新聞週報｜本週台灣、世界財經新聞整理！重大新聞事件懶人包！",
+      "sourceName": "StockFeel 股感",
+      "pubDate": "Fri, 04 Dec 2026 03:37:20 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "無人機居核心華爾街日報揭台灣「地獄景象」防禦構想阻共軍登陸| 政治",
+      "sourceName": "中央社 CNA",
+      "pubDate": "Fri, 04 Dec 2026 13:59:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "台灣斯洛伐克 「關鍵產業合作計畫」達重大成果 (圖)",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Fri, 04 Dec 2026 10:02:33 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "台灣感性！野生伍佰走上街頭被拍 出道37年曝光重大計畫",
+      "sourceName": "自由娛樂",
+      "pubDate": "Fri, 04 Dec 2026 09:14:47 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "台灣首輛駕艙機車 Lean3 交車時間又延後！最快 2027 年 7 月才交車 - Yahoo",
+      "sourceName": "Yahoo - 汽機車",
+      "pubDate": "Fri, 04 Dec 2026 09:24:23 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "TIA座談》美中都在看！選後新局牽動台灣戰略 學者解析：中國不再寄望台灣民意 | 張大任 | 新聞",
+      "sourceName": "風傳媒",
+      "pubDate": "Fri, 04 Dec 2026 13:21:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "台斯半導體合作創里程碑 斯國首產車用碳化矽功率模組",
+      "sourceName": "Rti 中央廣播電臺",
+      "pubDate": "Fri, 04 Dec 2026 10:31:26 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "台灣億萬富豪年增2成至63人、財富成長近5成",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Fri, 04 Dec 2026 03:02:51 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "九合一選舉牽動台灣未來路線 學者：中國對賴政府恐更強硬",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Fri, 04 Dec 2026 07:23:04 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "新聞360》國際挺台+1起風了！他卻曝台灣潛藏危機？",
+      "sourceName": "自由時報",
+      "pubDate": "Fri, 04 Dec 2026 11:33:12 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "陽岱鋼獲日本台灣交流協會表彰不只為自己打拚更盼後輩走得順| 運動",
+      "sourceName": "中央社 CNA",
+      "pubDate": "Fri, 04 Dec 2026 06:33:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "2026「畫家畫玉山」頒獎 匯聚全球藝術視野 共繪台灣之美 | 陳怡慈 | 新聞",
+      "sourceName": "風傳媒",
+      "pubDate": "Fri, 04 Dec 2026 11:26:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "台灣50指數成分股新增台塑！高股息指數成分股5進5出 聯發科被刪除",
+      "sourceName": "自由財經",
+      "pubDate": "Fri, 04 Dec 2026 09:20:09 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "台灣南美唯一邦交政局動盪！澳洲智庫：巴拉圭面臨考驗，如何因應中國市場誘惑",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Fri, 04 Dec 2026 14:55:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "鴻海強化AI產能配置 砸逾4億元租賃鈺德廠房",
+      "sourceName": "自由財經",
+      "pubDate": "Fri, 04 Dec 2026 09:39:27 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "沈伯洋敗選輸！馬來西亞男星「來台16年」首公開表態：台灣是我的根",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Fri, 04 Dec 2026 06:45:56 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "被控拿「洋流錢」爽住台灣到明年2月？反共網紅張堯嗆：全部自費",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Thu, 03 Dec 2026 23:12:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "TEL台灣深耕台南 強化半導體供應鏈韌性",
+      "sourceName": "自由財經",
+      "pubDate": "Fri, 04 Dec 2026 05:05:22 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "台灣主權AI語料庫突破65億Tokens！ Google、華碩、鴻海申請使用",
+      "sourceName": "自由財經",
+      "pubDate": "Fri, 04 Dec 2026 03:59:26 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "2027最安全旅遊國家公布 台灣登第10亞洲僅次「這2國」",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Fri, 04 Dec 2026 04:26:51 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "台語金曲遭標「中國台灣」！作詞人怒轟：卑劣行徑",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Fri, 04 Dec 2026 04:51:51 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "好市多台中有望開到第五家！第三店選址拍板 台灣好市多回應了",
+      "sourceName": "UDN",
+      "pubDate": "Fri, 04 Dec 2026 03:45:23 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "廖港發攻擊矢板明夫1審重判！張育萌曝有「重大突破」",
+      "sourceName": "自由時報",
+      "pubDate": "Fri, 04 Dec 2026 10:51:55 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "台灣AI出口有多熱？亞洲航空貨運恐爆2波「搶艙潮」 背後原因曝光",
+      "sourceName": "自由財經",
+      "pubDate": "Fri, 04 Dec 2026 01:34:28 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "Tesla無人駕駛計程車Cybercab展開台灣巡展 參觀抽韓國首爾FSD體驗之旅 - Yahoo",
+      "sourceName": "Yahoo - 汽機車",
+      "pubDate": "Thu, 03 Dec 2026 22:19:23 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "高雄全民運動重大里程碑 小港運動中心盛大啟用",
+      "sourceName": "自由時報",
+      "pubDate": "Fri, 04 Dec 2026 00:00:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "台灣 重大新聞",
+      "title": "德國之聲：德在台協會處長重大宣示 「台灣有事等於歐洲有事」",
+      "sourceName": "壹蘋新聞網",
+      "pubDate": "Fri, 04 Dec 2026 13:58:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "九合一當選名單｜2026 縣市長當選人、雲林花蓮驗票、立委補選、核電公投結果一次看",
+      "sourceName": "經理人",
+      "pubDate": "Fri, 04 Dec 2026 14:52:58 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "台北耶誕愛無限邁入第七年 蔣萬安點燈盼打造全台最溫暖城市",
+      "sourceName": "互傳媒",
+      "pubDate": "Fri, 04 Dec 2026 13:43:19 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "2026語言復振影展今登場 展開全臺16場巡迴放映 | 青年日報",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Fri, 04 Dec 2026 12:16:53 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "台灣百大鵝肉名人推薦活動雲林登場 邀全國民眾品味國產鵝肉好滋味〜",
+      "sourceName": "台灣華報",
+      "pubDate": "Fri, 04 Dec 2026 09:23:43 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "全台近3成成人有高血壓！冬季低溫恐引發心肌梗塞、中風國健署提醒掌握722量血壓原則- 生活新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Fri, 04 Dec 2026 09:59:20 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "今日（12/4）重點新聞！普發2萬沒了？行政院回應曝光／全台大學聲量最高科系是「這1系」／長輩補助最高領15000元",
+      "sourceName": "風傳媒",
+      "pubDate": "Fri, 04 Dec 2026 04:07:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "知名手搖飲陸續收攤！全盛時期破50家 全台僅剩4間",
+      "sourceName": "TVBS新聞",
+      "pubDate": "Fri, 04 Dec 2026 06:19:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "郭雪芙吳映潔現身周大福全台首間Luxury Store 拓點BELLAVITA新亮相| 流行消費| 生活",
+      "sourceName": "UDN",
+      "pubDate": "Fri, 04 Dec 2026 08:32:17 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "全台迎大隻冬老虎！連3天「高溫衝3字頭」 這時才轉涼",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Fri, 04 Dec 2026 00:11:15 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "客委會語言復振影展16場免費 邀全民看見母語之美",
+      "sourceName": "放言Fount Media",
+      "pubDate": "Fri, 04 Dec 2026 13:18:17 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "員榮醫療體系參加「2026年台灣醫療科技展」。（照片員榮提供）",
+      "sourceName": "台灣華報",
+      "pubDate": "Fri, 04 Dec 2026 09:38:43 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "全台連3天晴暖！週日台北高溫恐破紀錄 下週二鋒面接近 | 鏡週刊",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Fri, 04 Dec 2026 11:19:30 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "台灣全新大型Outlet來了！「規模超大3萬坪、220品牌進駐」高鐵能到停車方便， 開幕時間地點曝",
+      "sourceName": "風傳媒",
+      "pubDate": "Fri, 04 Dec 2026 04:05:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "超商拚物流1／全家掀第三波革命戰「社區取」 全台管委會成宅配點",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Thu, 03 Dec 2026 22:00:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "台灣高鐵2款官方App惹民怨 整合終於有譜 最新進度曝",
+      "sourceName": "UDN",
+      "pubDate": "Fri, 04 Dec 2026 03:12:09 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "全台巨蛋房市大PK！高雄巨蛋買氣最旺 台北雙蛋房價逼百萬 | 太報",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Fri, 04 Dec 2026 05:05:21 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "2026-2027花蓮太平洋觀光節跨年演唱會卡司全公開｜5566、巫啟賢領銜、康士坦變化球、洪佩瑜接力開唱新年！",
+      "sourceName": "台灣華報",
+      "pubDate": "Fri, 04 Dec 2026 13:53:53 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "快訊／張峻得票數增加了！游淑貞花蓮縣長寶座會翻盤？最新票數一次看 | 社群中心 | 風生活",
+      "sourceName": "風傳媒",
+      "pubDate": "Fri, 04 Dec 2026 08:40:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "特斯拉Cybercab 無人駕駛計程車首度登台！全台6 城市巡展，再抽韓國首爾FSD 體驗之旅| electrify.tw",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Fri, 04 Dec 2026 05:23:19 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "未來4天全台晴暖高溫上看32度 下週鋒面到又要變天",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Thu, 03 Dec 2026 23:11:40 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "陳世軒奪全台議員最高票 「我處理」掀熱議 盼選民選賢與能不受政黨左右 | CTWANT",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Thu, 03 Dec 2026 23:45:25 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "台股震盪定期定額要喊卡？專家揭「停扣」代價：資產蒸發1,109萬",
+      "sourceName": "TVBS新聞",
+      "pubDate": "Fri, 04 Dec 2026 01:08:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "全聯買一送一2026/12最新DM》週三週六買一送一、6折優惠懶人包",
+      "sourceName": "TVBS新聞",
+      "pubDate": "Fri, 04 Dec 2026 04:44:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "現場體驗了豪山IH 微晶調理爐- 戀戀家- 旅遊新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Thu, 03 Dec 2026 18:15:17 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "快訊／1億大樂透頭獎開獎！12/4中獎號碼一次看",
+      "sourceName": "TVBS新聞",
+      "pubDate": "Fri, 04 Dec 2026 12:49:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "滿意九合一大選結果嗎？最新民調出爐",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 15:19:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "台灣重大新聞",
+      "query": "全台 最新新聞",
+      "title": "週末大變天！全台轉吹南風、氣溫急升 這時段「濕度飆90％」地板恐冒水珠",
+      "sourceName": "鏡報",
+      "pubDate": "Fri, 04 Dec 2026 09:17:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "新粉彩主義創作展在彰化 粉彩大師洪秀敏藉物抒情 | 中廣新聞網",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Fri, 04 Dec 2026 10:01:10 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "彰化永靖謝平安12/12封街登場 千人搓湯圓、《超級夜總會》陪過節",
+      "sourceName": "客新聞 HakkaNews",
+      "pubDate": "Fri, 04 Dec 2026 06:11:06 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "焚化廠遇整修，中台灣垃圾大戰再起！彰化祭全台最嚴破袋檢查、雲林找後端消化，能擺脫垃圾山？",
+      "sourceName": "財訊",
+      "pubDate": "Thu, 03 Dec 2026 23:00:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "彰化文化藝術驚豔國際 藝術家粘信敏再登國際舞台",
+      "sourceName": "Yahoo",
+      "pubDate": "Fri, 04 Dec 2026 00:15:43 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "12/18歲末壓軸！彰化在地大廠聯合徵才：全聯、彥豪、台灣斯巴克、品睿重磅登場~",
+      "sourceName": "彰化縣政府",
+      "pubDate": "Fri, 04 Dec 2026 09:22:01 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "彰化社頭芭樂觀光節12／11登場！400多攤連逛3天免費吃芭樂、玖壹壹接力開唱- 生活新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Fri, 04 Dec 2026 09:49:18 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "福興鄉首部原創繪本《阿梅與飛行場的大蘑菇》 讓長輩記憶成為孩子的故事",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 15:20:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "台灣新聞報Taiwan-News Post - taiwan-news.com.tw",
+      "sourceName": "taiwan-news.com.tw",
+      "pubDate": "Fri, 04 Dec 2026 00:36:07 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "一只手環跑出地球兩圈！彰化近2.6萬學童瘋運動 | 觀傳媒",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Fri, 04 Dec 2026 13:24:32 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "終結32年財務「黑洞」！彰化縣長王惠美卸任前還清全部債務",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Fri, 04 Dec 2026 12:11:10 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "彰化縣消防局提醒菸蒂清理與熄滅防範火災 104件火災案例",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 02:41:18 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "彰化表揚衛生保健績優志工 逾1700名志工深耕社區守護健康",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Fri, 04 Dec 2026 10:03:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "李宸楓勇奪全國跆拳道銀牌 彰化體育小將發光發熱",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 14:52:52 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "從疫苗接種到健康篩檢 彰化志工成社區最暖力量",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 14:47:39 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "福興首部原創繪本亮相 91歲阿嬤成活歷史教材",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 14:31:09 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "彰化成美文化園歡樂迎聖誕 8公尺落羽松聖誕樹亮麗登場",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 09:18:19 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "彰化縣長王惠美嘉勉信義國中小優秀跆拳道選手",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 13:58:14 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "鎮代會衝突誰先動手？曾福傳、蕭淑芬隔空交鋒",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 15:15:35 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "彰化縣政府表揚衛生保健志工 82歲的陳林久阿嬤等志工受表揚",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 10:04:07 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "彰化中興莊12月6日盛大開幕！金曲歌王殷正洋獻唱 眷村文化重現新生",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 12:34:11 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 台灣 新聞",
+      "title": "疑選舉恩怨？ 田中鎮長丈夫、兒子與鎮代會主席互毆 兩方互告傷害",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 11:04:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "轉知彰化縣政府115年1-9月交通事故及交通安全宣導",
+      "sourceName": "彰化縣政府",
+      "pubDate": "Fri, 04 Dec 2026 12:41:55 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "慶祝國際移民日暨彰化縣模範新住民表揚 12/13延平公園登場 | 王秀禾 | 地方新聞",
+      "sourceName": "風傳媒",
+      "pubDate": "Fri, 04 Dec 2026 07:59:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "彰化縣政府表揚衛生保健志工 82歲的陳林久阿嬤等志工受表揚",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 10:04:07 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "車禍坐輪椅仍不放棄！竹塘志工復健後重返服務崗位",
+      "sourceName": "觀傳媒",
+      "pubDate": "Fri, 04 Dec 2026 13:09:26 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "終結32年財務「黑洞」！彰化縣長王惠美卸任前還清全部債務",
+      "sourceName": "自由時報",
+      "pubDate": "Fri, 04 Dec 2026 12:11:10 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "彰化表揚115年績優志工與委員千人同心守護健康傳遞志願服務大愛- 社會新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Fri, 04 Dec 2026 13:54:59 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "好市多進軍彰化有譜？花壇鄉長曝「曾接洽」 縣府揭4大卡關難題",
+      "sourceName": "中時新聞網",
+      "pubDate": "Fri, 04 Dec 2026 07:30:16 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "嘉勉信義國中小優秀跆拳道選手",
+      "sourceName": "彰化縣政府",
+      "pubDate": "Fri, 04 Dec 2026 11:11:44 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "美好彰化／30分鐘車程變3分鐘、在地製造獲國際設計大獎，彰化這些年的改變 | 鏡週刊",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Fri, 04 Dec 2026 04:40:27 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "在地產業轉型升級，彰化縣府辦成果發表會。（照片縣府提供）",
+      "sourceName": "台灣華報",
+      "pubDate": "Thu, 03 Dec 2026 19:17:23 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "說到做到！陳素月捐300萬選舉補助款 楊子賢跟進捐28萬行善",
+      "sourceName": "鏡週刊Mirror Media",
+      "pubDate": "Fri, 04 Dec 2026 06:55:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "一只手環跑出地球兩圈！彰化近2.6萬學童瘋運動",
+      "sourceName": "觀傳媒",
+      "pubDate": "Fri, 04 Dec 2026 13:08:51 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "盧秀燕宣布台中第3家好市多 陳素月、葉繼元霸氣招手「來彰化」",
+      "sourceName": "自由時報",
+      "pubDate": "Fri, 04 Dec 2026 09:09:23 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "彰化縣政府舉辦模範新住民表揚活動 12月13日延平公園登場",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 02:41:26 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "本縣115年1-9月道路交通事故死傷累計23,009人",
+      "sourceName": "彰化縣政府",
+      "pubDate": "Fri, 04 Dec 2026 01:27:59 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "跆拳道小將李宸楓踢出全國銀牌 信義國中小體育實力亮眼",
+      "sourceName": "觀傳媒",
+      "pubDate": "Fri, 04 Dec 2026 13:09:59 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "職安守護・愛不打烊 彰化縣攜手各界守護彰化勞工平安",
+      "sourceName": "彰化縣政府",
+      "pubDate": "Thu, 03 Dec 2026 17:09:36 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "說了必做！陳素月捐300萬餘元選舉補助款給救助專戶 | 自由電子報",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Fri, 04 Dec 2026 03:50:27 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "彰化縣衛生局表揚115年績優志工及委員 促進健康服務",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 04:38:42 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "鹿港生態公園遊戲場啟用 梅花鹿為主題打造全齡空間|藝文臺灣",
+      "sourceName": "僑新聞",
+      "pubDate": "Thu, 03 Dec 2026 22:00:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞（台灣相關）",
+      "query": "彰化 縣府",
+      "title": "彰化捷運用地送審 拚2030年前取得",
+      "sourceName": "自由時報",
+      "pubDate": "Thu, 03 Dec 2026 21:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "彰化縣議員楊子賢連任獲1萬4024票 宣布捐出28萬選舉補助款助公益",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Fri, 04 Dec 2026 15:00:31 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "慶祝國際移民日暨彰化縣模範新住民表揚 12/13延平公園登場 | 王秀禾 | 地方新聞",
+      "sourceName": "風傳媒",
+      "pubDate": "Fri, 04 Dec 2026 07:59:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "車禍坐輪椅仍不放棄！竹塘志工復健後重返服務崗位",
+      "sourceName": "觀傳媒",
+      "pubDate": "Fri, 04 Dec 2026 13:09:26 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "環境部表揚12縣市公廁業務成果 台中市、彰化縣等獲特優",
+      "sourceName": "報新聞 Mega News",
+      "pubDate": "Fri, 04 Dec 2026 09:03:04 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "彰化縣千人同心守護健康 表揚績優志工與委員傳遞志願服務大愛",
+      "sourceName": "新頭條",
+      "pubDate": "Fri, 04 Dec 2026 11:02:10 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "彰化縣長王惠美嘉勉信義國中小優秀跆拳道選手",
+      "sourceName": "天天上新聞",
+      "pubDate": "Fri, 04 Dec 2026 14:29:50 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "彰化榮指員薪火相傳 陳麗英接掌會長領航企業共創新局 | 熱門亮點 | 商情",
+      "sourceName": "經濟日報",
+      "pubDate": "Fri, 04 Dec 2026 08:04:15 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "彰化超暖！榮服處攜公益團體送愛到家",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 08:50:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "成功連任，彰化縣議員楊子賢捐出28萬補助款給公益團體。（照片競總提供）",
+      "sourceName": "台灣華報",
+      "pubDate": "Fri, 04 Dec 2026 08:28:43 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "福興鄉首部原創繪本《阿梅與飛行場的大蘑菇》 讓長輩記憶成為孩子的故事",
+      "sourceName": "台灣好新聞",
+      "pubDate": "Fri, 04 Dec 2026 15:21:54 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "彰化產業升級補助收件逾700件帶動投資突破10億元| 台灣好新聞",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Fri, 04 Dec 2026 07:39:24 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "彰化永靖謝平安12/12封街登場 千人搓湯圓、《超級夜總會》陪過節",
+      "sourceName": "客新聞 HakkaNews",
+      "pubDate": "Fri, 04 Dec 2026 06:11:06 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "雙北客大舉南下掃貨台中大樓！數據卻揭露「多殺多」慘況：這幾區恐成重災區",
+      "sourceName": "自由時報",
+      "pubDate": "Fri, 04 Dec 2026 06:56:40 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "歡慶60周年校慶 和美展多元融合教育成果",
+      "sourceName": "新唐人亞太電視台",
+      "pubDate": "Fri, 04 Dec 2026 11:46:01 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "彰縣議員當選人楊子賢做公益捐28萬餘元選舉補助款- 地方",
+      "sourceName": "華視新聞網",
+      "pubDate": "Fri, 04 Dec 2026 06:41:56 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "慶祝國際移民日暨彰縣模範新住民表揚 12/13延平公園登場",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Fri, 04 Dec 2026 07:36:10 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "彰化表揚衛生保健績優志工 逾1700名志工深耕社區守護健康",
+      "sourceName": "台灣好新聞",
+      "pubDate": "Fri, 04 Dec 2026 10:05:30 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "員林警車禍重傷3周未醒 警專校友赴彰基慰問家屬 | 楊艾喬 | 地方新聞",
+      "sourceName": "風傳媒",
+      "pubDate": "Fri, 04 Dec 2026 08:41:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "彰化縣長頒獎信義國中小跆拳道選手 李宸楓勇奪全國銀牌",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 09:39:26 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "職安守護・愛不打烊 彰化縣攜手各界守護彰化勞工平安",
+      "sourceName": "彰化縣政府",
+      "pubDate": "Thu, 03 Dec 2026 17:09:36 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "彰化縣政府表揚衛生保健志工 82歲的陳林久阿嬤等志工受表揚",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 10:04:07 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "彰化縣政府舉辦模範新住民表揚活動 12月13日延平公園登場",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 02:41:26 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "說到做到！陳素月捐300萬選舉補助款 楊子賢跟進捐28萬行善",
+      "sourceName": "鏡週刊Mirror Media",
+      "pubDate": "Fri, 04 Dec 2026 06:55:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "彰化立委補選大亂鬥！王惠美：交縣黨部決定 | NOWNEWS今日新聞",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Fri, 04 Dec 2026 03:13:05 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "彰化縣衛生局表揚115年績優志工及委員 促進健康服務",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 04:38:42 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "「重複扣款」簡訊誘買點數卡 彰化縣警察局示警：解除訂單不需買點數",
+      "sourceName": "天天上新聞",
+      "pubDate": "Fri, 04 Dec 2026 02:24:58 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "彰化辦理加密控制測量 涵蓋溪州重測及北斗地籍圖整合",
+      "sourceName": "住展雜誌",
+      "pubDate": "Thu, 03 Dec 2026 22:47:03 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "彰化榮服處榮欣志工獲輔導會多項表揚志願服務與智慧照護成果受肯定- 社會新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Thu, 03 Dec 2026 23:33:17 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "彰化74歲婦左轉撞對向騎士 男摔落泥漿溝渠、婦顱底骨折命危",
+      "sourceName": "TVBS新聞",
+      "pubDate": "Fri, 04 Dec 2026 04:41:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "在地產業轉型升級，彰化縣府辦成果發表會。（照片縣府提供）",
+      "sourceName": "台灣華報",
+      "pubDate": "Thu, 03 Dec 2026 20:11:09 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "彰化 縣長、議員10候選人 保證金泡湯",
+      "sourceName": "中時新聞網",
+      "pubDate": "Thu, 03 Dec 2026 20:10:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "晶片手環帶動運動熱！彰化32校跑出8.5萬公里",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 14:42:39 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "李宸楓勇奪全國跆拳道銀牌 彰化體育小將發光發熱",
+      "sourceName": "newsdaily.tw",
+      "pubDate": "Fri, 04 Dec 2026 14:52:52 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "彰化市延平公園12月13日國際移民日 模範新住民表揚與異國市集登場",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 04:05:48 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "（有影片）／把戰爭記憶畫成童趣故事 福興首創繪本明年出版",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 13:07:47 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "彰基挹注650萬元辦運動會 歐洲機票、iPhone等大獎犒賞員工",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 13:23:40 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "彰化中興莊12月6日盛大開幕！金曲歌王殷正洋獻唱 眷村文化重現新生",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 12:34:11 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "彰化縣消防局提醒菸蒂清理與熄滅防範火災 104件火災案例",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 02:34:19 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "彰基挹注650萬元辦運動會 314項好禮犒賞員工辛勞",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 15:02:13 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "彰化成美文化園歡樂迎聖誕 8公尺落羽松聖誕樹亮麗登場",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 09:18:19 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "公益團體遭預算刪減波及 楊子賢捐選舉補助款",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 02:06:41 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化縣 重要新聞",
+      "title": "（有影片）／丈夫救不回來不怪醫 彰化妻暖心擁抱：我們一直相信你",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Thu, 03 Dec 2026 16:13:18 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化 最新新聞",
+      "title": "轉知彰化縣政府115年1-9月交通事故及交通安全宣導",
+      "sourceName": "彰化縣政府",
+      "pubDate": "Fri, 04 Dec 2026 12:41:55 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化 最新新聞",
+      "title": "(★★★) 因應空品不良，環保局已啟動應變，請縣民做好自身防護_最新消息",
+      "sourceName": "彰化縣環境保護局",
+      "pubDate": "Fri, 04 Dec 2026 03:09:20 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化 最新新聞",
+      "title": "終結32年財務「黑洞」！彰化縣長王惠美卸任前還清全部債務",
+      "sourceName": "自由時報",
+      "pubDate": "Fri, 04 Dec 2026 12:11:10 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化 最新新聞",
+      "title": "美好彰化／30分鐘車程變3分鐘、在地製造獲國際設計大獎，彰化這些年的改變",
+      "sourceName": "鏡週刊Mirror Media",
+      "pubDate": "Fri, 04 Dec 2026 04:00:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化 最新新聞",
+      "title": "彰化超暖！榮服處攜公益團體送愛到家 | 勁報",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Fri, 04 Dec 2026 09:36:17 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化 最新新聞",
+      "title": "彰化縣議員楊子賢連任獲1萬4024票 宣布捐出28萬選舉補助款助公益",
+      "sourceName": "互傳媒",
+      "pubDate": "Fri, 04 Dec 2026 15:00:31 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化 最新新聞",
+      "title": "彰化驚見垃圾屋！清潔隊1年清3次仍「長」回來 蚊蠅孳生逼走鄰居",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Fri, 04 Dec 2026 06:38:57 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化 最新新聞",
+      "title": "謝典霖能在監宣誓就職嗎？彰化地院點出2大前提",
+      "sourceName": "中天新聞網",
+      "pubDate": "Fri, 04 Dec 2026 08:44:54 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化 最新新聞",
+      "title": "「重複扣款」簡訊誘買點數卡 彰化縣警察局示警：解除訂單不需買點數 - 墨新聞-MORE News",
+      "sourceName": "墨新聞-MORE News",
+      "pubDate": "Fri, 04 Dec 2026 03:01:32 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化 最新新聞",
+      "title": "彰化文化藝術驚豔國際藝術家粘信敏再登國際舞台- 政府消息新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Fri, 04 Dec 2026 00:13:44 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化 最新新聞",
+      "title": "彰化表揚績優志工與委員 千人同心守護健康傳遞志願服務大愛",
+      "sourceName": "互傳媒",
+      "pubDate": "Fri, 04 Dec 2026 08:50:51 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化 最新新聞",
+      "title": "選後查賄不停歇，兩件賄選案三名樁腳，彰化檢察官向法院聲押獲准。（照片記者攝）",
+      "sourceName": "台灣華報",
+      "pubDate": "Fri, 04 Dec 2026 08:08:47 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化 最新新聞",
+      "title": "彰化芬園鄉長當選人洪千芸 遭恐嚇\"蓋布袋.出門小心被撞\" | 民視新聞網",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Fri, 04 Dec 2026 09:11:03 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "彰化縣重要新聞",
+      "query": "彰化 最新新聞",
+      "title": "彰化中興莊12月6日盛大開幕！金曲歌王殷正洋獻唱 眷村文化重現新生",
+      "sourceName": "互傳媒",
+      "pubDate": "Fri, 04 Dec 2026 12:34:11 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "鹿港老街40年爆米香轉型減油減糖年收翻倍衝破千萬| 生活",
+      "sourceName": "非凡新聞台",
+      "pubDate": "Thu, 03 Dec 2026 23:36:36 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "鹿港生態公園遊戲場啟用 梅花鹿為主題打造全齡空間|藝文臺灣",
+      "sourceName": "僑新聞",
+      "pubDate": "Thu, 03 Dec 2026 22:00:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "鹿港12/19歲末演唱會 摸彩+煙火480秒",
+      "sourceName": "自由時報",
+      "pubDate": "Thu, 03 Dec 2026 21:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "美好彰化／30分鐘車程變3分鐘、在地製造獲國際設計大獎，彰化這些年的改變",
+      "sourceName": "鏡新聞",
+      "pubDate": "Fri, 04 Dec 2026 04:20:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "桃園市榮服處辦理榮欣志工參訪活動 拓展知識學習凝聚志工向心力",
+      "sourceName": "台灣好新聞",
+      "pubDate": "Fri, 04 Dec 2026 07:34:40 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "鹿港知名110元干貝粽凍漲 端午節訂單破萬顆",
+      "sourceName": "台視全球資訊網",
+      "pubDate": "Fri, 04 Dec 2026 02:18:38 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "彰化2機車對撞釀雙傷！74歲嬤人車噴飛墜落溝渠 57歲男重摔陷昏迷",
+      "sourceName": "三立新聞",
+      "pubDate": "Fri, 04 Dec 2026 01:37:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "彰化2車對撞！74歲嬤人車墜溝 男陷昏迷",
+      "sourceName": "鏡週刊Mirror Media",
+      "pubDate": "Fri, 04 Dec 2026 01:37:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "彰化2機車猛撞！74歲婦命危 57歲男噴飛排水溝摔泥漿緩衝救命",
+      "sourceName": "自由時報",
+      "pubDate": "Fri, 04 Dec 2026 01:06:44 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "醫療科技展》國泰醫院 1份影像多種資訊",
+      "sourceName": "自由時報",
+      "pubDate": "Thu, 03 Dec 2026 21:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "防有心人造假 統一發票中獎 不再公布商店名稱",
+      "sourceName": "自由時報",
+      "pubDate": "Thu, 03 Dec 2026 21:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "水利署營造阿公店溪特色水岸 獲金質獎",
+      "sourceName": "自由時報",
+      "pubDate": "Thu, 03 Dec 2026 21:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "醫療科技展》長庚「小麒」 對話療癒病人",
+      "sourceName": "自由時報",
+      "pubDate": "Thu, 03 Dec 2026 21:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "醫療科技展》馬偕「智慧車」 跟護理師走",
+      "sourceName": "自由時報",
+      "pubDate": "Thu, 03 Dec 2026 21:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "苗栗歲末嘉年華 明登場",
+      "sourceName": "自由時報",
+      "pubDate": "Thu, 03 Dec 2026 21:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "新化果菜市場舊址 打造衛福園區",
+      "sourceName": "自由時報",
+      "pubDate": "Thu, 03 Dec 2026 21:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "台北耶誕愛無限 大安森林公園點燈",
+      "sourceName": "自由時報",
+      "pubDate": "Thu, 03 Dec 2026 21:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "橋頭合宜宅變移工宿舍引亂象 居民抗議",
+      "sourceName": "自由時報",
+      "pubDate": "Thu, 03 Dec 2026 21:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "八堵火車站周邊動線改善 爭取補助",
+      "sourceName": "自由時報",
+      "pubDate": "Thu, 03 Dec 2026 21:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 新聞",
+      "title": "影/彰化2機車碰撞！74歲嬤墜落溝渠、57歲男傷重陷昏迷",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 07:56:55 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "福興鄉首部原創繪本《阿梅與飛行場的大蘑菇》 讓長輩記憶成為孩子的故事",
+      "sourceName": "台灣好新聞",
+      "pubDate": "Fri, 04 Dec 2026 15:21:54 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "（有影片）／把戰爭記憶畫成童趣故事 福興首創繪本明年出版",
+      "sourceName": "觀傳媒",
+      "pubDate": "Fri, 04 Dec 2026 13:07:43 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "福興首部原創繪本亮相 91歲阿嬤成活歷史教材",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Fri, 04 Dec 2026 14:31:09 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "影/彰化2機車碰撞！74歲嬤墜落溝渠、57歲男傷重陷昏迷",
+      "sourceName": "中天新聞網",
+      "pubDate": "Fri, 04 Dec 2026 07:56:55 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "彰化74歲婦左轉撞對向騎士 男摔落泥漿溝渠、婦顱底骨折命危",
+      "sourceName": "TVBS新聞",
+      "pubDate": "Fri, 04 Dec 2026 04:41:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "294票對294票抽籤落選！彰化2名村里長候選人聲請驗票 法院裁准",
+      "sourceName": "三立新聞",
+      "pubDate": "Fri, 04 Dec 2026 02:08:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "彰化恐怖碰撞！男騎士噴飛墜水溝 74歲婦重傷昏迷搶救中",
+      "sourceName": "TVBS新聞",
+      "pubDate": "Fri, 04 Dec 2026 10:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "讓每個孩子都能親手種菜！苗栗特教攜手臺日扶輪打造智慧溫室教室",
+      "sourceName": "睿傳媒 Rightmedia",
+      "pubDate": "Fri, 04 Dec 2026 10:31:31 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "影/彰化2機車碰撞！74歲嬤墜落溝渠、57歲男傷重陷昏迷",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Fri, 04 Dec 2026 08:04:16 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "彰化公告當選名單 10人噴掉6位數保證金",
+      "sourceName": "自由時報",
+      "pubDate": "Fri, 04 Dec 2026 06:42:53 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "福懋油爆內線交易！董事許逸群偷賣股票避損 300萬交保",
+      "sourceName": "自由時報",
+      "pubDate": "Thu, 03 Dec 2026 22:15:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "苗栗縣教育處推動國際交流 參訪北歐學習新理念",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 08:34:48 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "彰化縣政府舉辦模範新住民表揚活動 12月13日延平公園登場",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 02:32:53 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "苗栗農業處推動農村體驗 擴展新加坡市場",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 08:43:40 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "園區與企業服務雙軌並進南投厚植產業動能- 社會新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Fri, 04 Dec 2026 04:25:53 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "選後大亂鬥！田中鎮公所、代表會關係惡化 互提傷害告訴",
+      "sourceName": "自由時報",
+      "pubDate": "Fri, 04 Dec 2026 04:57:07 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "驚險瞬間 大貨車左轉撞機車 騎士被撞飛多處挫傷",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 13:06:55 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "運動部主辦116年全國原住民族運動會 將2027年3月26日至29日在台中舉行",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 08:10:45 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "股東會：近期股東會一覽表",
+      "sourceName": "富聯網",
+      "pubDate": "Thu, 03 Dec 2026 23:15:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "新北市舉辦2026新北歡樂耶誕城活動 12月4日至6日德國市集登場",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 08:43:59 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "從交通導護到志工團經營 南投國小志工團長陳清忠27年志願服務精神感動人心",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 08:11:27 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "撞車畫面曝！婦重摔命危ICU搶救 男噴飛水溝軟爛泥漿保命",
+      "sourceName": "ETtoday新聞雲",
+      "pubDate": "Fri, 04 Dec 2026 01:51:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "彰化祕境打卡景點 福寶海堤獲雙金",
+      "sourceName": "中時新聞網",
+      "pubDate": "Thu, 03 Dec 2026 20:10:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "國1嘉義段休旅車擦撞運雞大貨車翻覆 雞隻散落、呆立現場",
+      "sourceName": "自由時報",
+      "pubDate": "Fri, 04 Dec 2026 01:57:19 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "新北市政府舉辦A3轉運站BOT開工典禮 預計105億打造新門戶",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 08:43:49 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "台中市政府舉行大里光正三期好宅上梁典禮 預計117年底完工",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 08:14:24 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "臺北市動物保護處公告禁養動物登記期限至116年4月30日",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 08:44:57 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "未進食突頭暈跌落八堡圳！警消合力救援 護送傷者就醫",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 02:19:09 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "捷運局第二區工程處配合信義線東延段施工 交通管制自12月8日起實施",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 02:06:18 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "南鯤鯓代天府無名男屍身分確認 學甲警跨轄追查順利聯繫家屬",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 00:00:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "福興 新聞",
+      "title": "國1嘉義段休旅車擦撞運雞大貨車翻覆 雞隻散落、呆立現場",
+      "sourceName": "自由時報",
+      "pubDate": "Fri, 04 Dec 2026 01:57:19 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 福興",
+      "title": "讓長輩的記憶成為孩子的故事 福興原創繪本《阿梅與飛行場的大蘑菇》即將問世",
+      "sourceName": "新頭條",
+      "pubDate": "Fri, 04 Dec 2026 10:22:41 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港與福興地方新聞",
+      "query": "鹿港 福興",
+      "title": "美好彰化／30分鐘車程變3分鐘、在地製造獲國際設計大獎，彰化這些年的改變 | 鏡週刊",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Fri, 04 Dec 2026 04:40:27 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "轉知彰化縣政府115年1-9月交通事故及交通安全宣導",
+      "sourceName": "彰化縣政府",
+      "pubDate": "Fri, 04 Dec 2026 12:41:55 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "盧秀燕宣布台中第3家好市多 陳素月、葉繼元霸氣招手「來彰化」 | 自由電子報",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Fri, 04 Dec 2026 09:47:10 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "美好彰化／30分鐘車程變3分鐘、在地製造獲國際設計大獎，彰化這些年的改變",
+      "sourceName": "鏡週刊Mirror Media",
+      "pubDate": "Fri, 04 Dec 2026 04:00:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "從疫苗接種到健康篩檢彰化志工成社區最暖力量- 政府消息新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Fri, 04 Dec 2026 14:47:39 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "彰化縣衛生保健績優志工與團隊暨社區衛促會績優委員表揚",
+      "sourceName": "中華新聞雲／中華日報",
+      "pubDate": "Fri, 04 Dec 2026 09:45:37 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "彰化表揚衛生保健績優志工 逾1700名志工深耕社區守護健康",
+      "sourceName": "台灣好新聞",
+      "pubDate": "Fri, 04 Dec 2026 10:05:30 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "社會傳真",
+      "sourceName": "臺灣導報",
+      "pubDate": "Fri, 04 Dec 2026 11:03:05 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "好市多進軍彰化有譜？花壇鄉長曝「曾接洽」 縣府揭4大卡關難題",
+      "sourceName": "中時新聞網",
+      "pubDate": "Fri, 04 Dec 2026 07:30:16 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "彰化田中鎮代主席與鎮長夫婿互控傷害 衝突導火線各執一詞",
+      "sourceName": "UDN",
+      "pubDate": "Fri, 04 Dec 2026 08:04:29 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "彰化縣政府表揚衛生保健志工 82歲的陳林久阿嬤等志工受表揚",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 10:04:07 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "彰化社頭芭樂觀光節12／11登場！400多攤連逛3天免費吃芭樂、玖壹壹接力開唱- 生活新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Fri, 04 Dec 2026 09:49:18 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "台鐵新站時間表曝光 挑「鐵路宅」得看這幾年",
+      "sourceName": "台灣好新聞",
+      "pubDate": "Fri, 04 Dec 2026 11:05:58 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "台中買房外地逾3成 彰化、雙北來人最多",
+      "sourceName": "鏡週刊Mirror Media",
+      "pubDate": "Fri, 04 Dec 2026 03:50:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "勝選後被恐嚇 芬園鄉長當選人報案：勿牽連家人 | 華視新聞",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Fri, 04 Dec 2026 11:46:49 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "好市多再傳來彰化？曾秘密來花壇探路 鄉長當選人承諾全力促成",
+      "sourceName": "UDN",
+      "pubDate": "Fri, 04 Dec 2026 07:13:43 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "台中房市磁吸外地買盤！每3名買家就有1人外縣市- 房產新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Fri, 04 Dec 2026 09:24:55 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "雙北客大舉南下掃貨台中大樓！數據卻揭露「多殺多」慘況：這幾區恐成重災區",
+      "sourceName": "自由時報",
+      "pubDate": "Fri, 04 Dec 2026 06:56:40 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "台中空污又怪中火？杜承哲點名盧秀燕：有人八年來都在鬼打牆| 網紅",
+      "sourceName": "Newtalk新聞",
+      "pubDate": "Fri, 04 Dec 2026 10:38:33 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "彰化恐怖碰撞！男騎士噴飛墜水溝 74歲婦重傷昏迷搶救中",
+      "sourceName": "TVBS新聞",
+      "pubDate": "Fri, 04 Dec 2026 10:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "彰化縣衛生局表揚115年績優志工及委員 促進健康服務",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 04:38:42 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "中台灣暨女性縣市長聯盟平台記者會 展現八年豐碩合作成果",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 00:26:01 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "距派出所僅40公尺 大膽賊偷神像10面金牌",
+      "sourceName": "鏡週刊Mirror Media",
+      "pubDate": "Fri, 04 Dec 2026 15:33:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 交通",
+      "title": "彰化表揚115年績優志工與委員千人同心守護健康傳遞志願服務大愛- 社會新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Fri, 04 Dec 2026 13:54:59 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 停車",
+      "title": "停車場大亂鬥！彰化田中鎮長夫婿與鎮代主席爆衝突互告傷害| 政治焦點",
+      "sourceName": "太報 TaiSounds",
+      "pubDate": "Fri, 04 Dec 2026 05:39:59 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 停車",
+      "title": "（有影片）／互控先動手！田中鎮代會衝突再升溫 曾福傳嗆不撤告",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 15:27:17 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 停車",
+      "title": "2026機場貴賓室免費使用》25+1家信用卡整理看這篇！",
+      "sourceName": "卡優新聞網",
+      "pubDate": "Fri, 04 Dec 2026 04:34:51 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "彰化 停車",
+      "title": "12/4氣象星座晨報｜彰化至臺南清晨防霧，週六屏東高溫上看33度",
+      "sourceName": "maygoddejia.com.tw",
+      "pubDate": "Thu, 03 Dec 2026 23:00:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "鹿港 停車",
+      "title": "圖解》台灣黑熊竟會翻垃圾、吃剩飯！為何吃過一次就可能再回來？ 背後危機曝光",
+      "sourceName": "風傳媒",
+      "pubDate": "Fri, 04 Dec 2026 03:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "鹿港 停車",
+      "title": "疑選舉恩怨演變成肢體衝突 田中鎮長先生、兒子與鎮代主席互毆 4人掛彩",
+      "sourceName": "新頭條",
+      "pubDate": "Fri, 04 Dec 2026 10:23:31 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "鹿港 停車",
+      "title": "橋頭合宜宅變移工宿舍引亂象 居民抗議",
+      "sourceName": "自由時報",
+      "pubDate": "Thu, 03 Dec 2026 21:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "鹿港 停車",
+      "title": "觀點投書：選民力挺北市警沒歧視，但大小泛綠已完成整合 | 邱子安 | 評論",
+      "sourceName": "風傳媒",
+      "pubDate": "Thu, 03 Dec 2026 21:20:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "鹿港 停車",
+      "title": "觀點投書：沈伯洋跌倒─王定宇為何成為下一個「選戰負債」？ | raki | 評論",
+      "sourceName": "風傳媒",
+      "pubDate": "Thu, 03 Dec 2026 21:50:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "福興 交通",
+      "title": "福興鄉首部原創繪本《阿梅與飛行場的大蘑菇》 讓長輩記憶成為孩子的故事",
+      "sourceName": "台灣好新聞",
+      "pubDate": "Fri, 04 Dec 2026 15:21:54 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "福興 交通",
+      "title": "福興首部原創繪本亮相91歲阿嬤成活歷史教材- 政府消息新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Fri, 04 Dec 2026 14:31:09 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "福興 交通",
+      "title": "美好彰化／30分鐘車程變3分鐘、在地製造獲國際設計大獎，彰化這些年的改變",
+      "sourceName": "鏡新聞",
+      "pubDate": "Fri, 04 Dec 2026 04:20:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "福興 交通",
+      "title": "美好彰化／30分鐘車程變3分鐘、在地製造獲國際設計大獎，彰化這些年的改變 | 鏡週刊",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Fri, 04 Dec 2026 04:40:27 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "福興 交通",
+      "title": "彰化2機車對撞釀雙傷！74歲嬤人車噴飛墜落溝渠 57歲男重摔陷昏迷",
+      "sourceName": "三立新聞",
+      "pubDate": "Fri, 04 Dec 2026 01:37:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "福興 交通",
+      "title": "從交通導護到志工團經營 南投國小志工團長陳清忠27年志願服務精神感動人心",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 08:11:27 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方交通停車",
+      "query": "福興 交通",
+      "title": "捷運局第二區工程處配合信義線東延段施工 交通管制自12月8日起實施",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 02:06:18 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "從疫苗接種到健康篩檢 彰化志工成社區最暖力量",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 15:03:33 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "勝選後被恐嚇芬園鄉長當選人報案：勿牽連家人- 政治",
+      "sourceName": "華視新聞網",
+      "pubDate": "Fri, 04 Dec 2026 10:55:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "終結32年財務「黑洞」！彰化縣長王惠美卸任前還清全部債務",
+      "sourceName": "自由時報",
+      "pubDate": "Fri, 04 Dec 2026 12:11:10 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "好市多再傳來彰化？曾秘密來花壇探路 鄉長當選人承諾全力促成",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Fri, 04 Dec 2026 08:05:30 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "連任成功，彰化縣議員楊子賢捐出28萬餘元補助款給公益團體。（照片記者攝）",
+      "sourceName": "台灣華報",
+      "pubDate": "Fri, 04 Dec 2026 08:38:43 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "員林警車禍重傷3周未醒 警專校友赴彰基慰問家屬 | 楊艾喬 | 地方新聞",
+      "sourceName": "風傳媒",
+      "pubDate": "Fri, 04 Dec 2026 08:41:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "影音/彰化市長青大學結業典禮展現長輩們積極學習、持續充實自我的熱忱- 最懂妳的女性風格誌",
+      "sourceName": "www.twjinmedia.com",
+      "pubDate": "Fri, 04 Dec 2026 05:43:59 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "彰化2機車對撞釀雙傷！74歲嬤人車噴飛墜落溝渠 57歲男重摔陷昏迷",
+      "sourceName": "三立新聞",
+      "pubDate": "Fri, 04 Dec 2026 01:37:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "李宸楓勇奪全國跆拳道銀牌 彰化體育小將發光發熱",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 14:58:31 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "彰化驚見垃圾屋！清潔隊1年清3次仍「長」回來 蚊蠅孳生逼走鄰居",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Fri, 04 Dec 2026 06:38:57 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "少子化衝擊 教育部核定苗栗、彰化、台南5私校退場",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Fri, 04 Dec 2026 04:39:44 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "彰化 縣長、議員10候選人 保證金泡湯",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Thu, 03 Dec 2026 20:10:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "彰化榮指員薪火相傳 陳麗英接掌會長領航企業共創新局 | 熱門亮點 | 商情",
+      "sourceName": "經濟日報",
+      "pubDate": "Fri, 04 Dec 2026 08:04:15 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "彰化文化藝術驚豔國際 藝術家粘信敏再登國際舞台",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Fri, 04 Dec 2026 00:15:18 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "彰化芬園鄉長當選人洪千芸 遭恐嚇「蓋布袋、出門小心被撞」",
+      "sourceName": "民視新聞網",
+      "pubDate": "Fri, 04 Dec 2026 09:26:43 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "被點名戰立委補選 國民黨「5虎將」回應一次看",
+      "sourceName": "自由時報",
+      "pubDate": "Fri, 04 Dec 2026 08:39:07 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "芬園鄉長當選人指控遭恐嚇 彰化警方持續追查來源",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Fri, 04 Dec 2026 11:51:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "294票對294票抽籤落選！彰化2名村里長候選人聲請驗票 法院裁准",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Fri, 04 Dec 2026 02:24:02 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "彰化芬園鄉長當選人洪千芸 遭恐嚇\"蓋布袋.出門小心被撞\"",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Fri, 04 Dec 2026 09:28:04 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "選後遭恐嚇人身安全！ 彰化芬園鄉長當選人急報警：別把家人和孩子扯進來 | 華視新聞",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Fri, 04 Dec 2026 01:35:14 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "搭自強號坐錯位被提醒 婦人竟從台中罵到彰化...下場出爐",
+      "sourceName": "自由時報",
+      "pubDate": "Fri, 04 Dec 2026 09:59:47 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "小小菸蒂莫輕忽 彰化縣消防局籲落實熄滅與清理 不亂丟菸蒂防範火災發生 - 墨新聞-MORE News",
+      "sourceName": "墨新聞-MORE News",
+      "pubDate": "Fri, 04 Dec 2026 03:34:27 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "新粉彩主義創作展在彰化 粉彩大師洪秀敏藉物抒情",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 09:32:48 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 長照",
+      "title": "北榮桃分院推動榮民照護數位轉型 亮眼成果獲頒推退輔會3獎",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 06:45:37 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 醫療",
+      "title": "彰基挹注650萬元辦運動會 歐洲機票、iPhone等大獎犒賞員工",
+      "sourceName": "觀傳媒",
+      "pubDate": "Fri, 04 Dec 2026 13:23:36 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 醫療",
+      "title": "台灣大攜員榮醫院推動智慧醫療 myVoca導入智能醫囑系統正確率高達95%",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 09:45:59 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 醫療",
+      "title": "[彰基運動會豪撒650萬寵員工314項豪禮抽不完]",
+      "sourceName": "1111人力銀行",
+      "pubDate": "Fri, 04 Dec 2026 06:18:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 醫療",
+      "title": "勝選後被恐嚇 芬園鄉長當選人報案：勿牽連家人 | 華視新聞",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Fri, 04 Dec 2026 11:46:49 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 醫療",
+      "title": "去年台中購屋人逾三成外地人在買 彰化買最多、雙北市也入榜",
+      "sourceName": "UDN",
+      "pubDate": "Fri, 04 Dec 2026 03:08:33 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 醫療",
+      "title": "2026台灣醫療科技展，智慧照護全流程登場",
+      "sourceName": "美醫誌",
+      "pubDate": "Fri, 04 Dec 2026 02:44:57 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 醫療",
+      "title": "彰基130智慧醫療展 AI助攻搶救腦中風、護理減負擔",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 13:05:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 醫療",
+      "title": "夫腦瘤手術後搶救不治 妻忍痛安慰醫師：不要失志！",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Fri, 04 Dec 2026 08:32:25 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 醫療",
+      "title": "彰基運動會大手筆寵員工！650萬元福利、314份好禮 啦啦隊女神李雅英熱力助陣",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 10:11:05 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 醫療",
+      "title": "（有影片）／丈夫救不回來不怪醫 彰化妻暖心擁抱：我們一直相信你",
+      "sourceName": "觀傳媒",
+      "pubDate": "Thu, 03 Dec 2026 16:13:16 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 醫療",
+      "title": "彰基運動會大手筆寵員工！650萬元福利與314個好禮 啦啦隊女神李雅英熱力助陣",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 14:15:02 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 醫療",
+      "title": "每晚夜尿10多次、連親密行為都痛！45歲女快憂鬱 醫揪「間質性膀胱炎」",
+      "sourceName": "健康醫療網",
+      "pubDate": "Fri, 04 Dec 2026 03:00:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 醫療",
+      "title": "健康伴你行拿好禮 12/6羅東轉運站有癌檢打疫苗",
+      "sourceName": "睿傳媒 Rightmedia",
+      "pubDate": "Fri, 04 Dec 2026 15:11:14 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 醫療",
+      "title": "彰基運動會豪砸650萬 啦啦隊女神李雅英助陣、314個大獎等著抱回家",
+      "sourceName": "UDN",
+      "pubDate": "Fri, 04 Dec 2026 11:23:07 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 醫療",
+      "title": "台灣大myVoca導入員榮「智能醫囑系統」 深化智慧醫療布局",
+      "sourceName": "UDN",
+      "pubDate": "Fri, 04 Dec 2026 09:00:02 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 醫療",
+      "title": "「重複扣款」簡訊誘買點數卡 彰化縣警察局示警：解除訂單不需買點數",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 01:47:52 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 醫療",
+      "title": "被點名投入立委補選 盧秀燕：國會應該注入新血 | 中廣新聞網",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Fri, 04 Dec 2026 04:02:55 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 醫療",
+      "title": "彰化74歲婦左轉撞對向騎士 男摔落泥漿溝渠、婦顱底骨折命危",
+      "sourceName": "TVBS新聞",
+      "pubDate": "Fri, 04 Dec 2026 04:41:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 醫療",
+      "title": "高榮「鋼琴王子」許宏明登國際研討會 醫療音樂志工研究獲肯定",
+      "sourceName": "newsdaily.tw",
+      "pubDate": "Fri, 04 Dec 2026 07:30:19 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 醫療",
+      "title": "七旬翁低血糖癱倒超市休息區！警火速馳援護送就醫",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 02:33:09 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "福興鄉首部原創繪本《阿梅與飛行場的大蘑菇》 讓長輩記憶成為孩子的故事",
+      "sourceName": "台灣好新聞",
+      "pubDate": "Fri, 04 Dec 2026 15:21:54 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "歡慶60周年校慶 和美展多元融合教育成果",
+      "sourceName": "新唐人亞太電視台",
+      "pubDate": "Fri, 04 Dec 2026 11:46:01 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "彰化表揚115年績優志工與委員千人同心守護健康傳遞志願服務大愛- 社會新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Fri, 04 Dec 2026 13:54:59 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "5私校走入歷史！私校工會憂15年內130校恐退場 少子化大冰河期剛開始",
+      "sourceName": "翻轉教育",
+      "pubDate": "Fri, 04 Dec 2026 03:46:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "彰化縣長王惠美嘉勉信義國中小優秀跆拳道選手",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 14:15:19 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "東海、清大等16校共享AI課程 張國恩預測未來5年將走向AI原生大學",
+      "sourceName": "中央社 CNA",
+      "pubDate": "Fri, 04 Dec 2026 09:52:13 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "（有影片）／把戰爭記憶畫成童趣故事 福興首創繪本明年出版",
+      "sourceName": "觀傳媒",
+      "pubDate": "Fri, 04 Dec 2026 13:07:43 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "環境部表揚12縣市公廁業務成果 台中市、彰化縣等獲特優",
+      "sourceName": "報新聞 Mega News",
+      "pubDate": "Fri, 04 Dec 2026 09:03:04 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "和美實驗學校創校60周年！校友感嘆校園變了但這件事沒變",
+      "sourceName": "中時新聞網",
+      "pubDate": "Fri, 04 Dec 2026 08:12:40 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "5所私校退場！教育部核定新榮高中、大慶商工等校解散 將清算剩餘財產",
+      "sourceName": "四季線上4gTV",
+      "pubDate": "Fri, 04 Dec 2026 06:17:38 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "影／和美實驗學校歡慶60週年校慶運動會展現多元融合教育成果- 社會新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Fri, 04 Dec 2026 06:58:11 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "彰化縣長頒獎信義國中小跆拳道選手 李宸楓勇奪全國銀牌",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 09:39:26 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "影／和美實驗學校歡慶60週年校慶運動會 展現多元融合教育成果",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 08:33:17 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "大葉大學第四座永續場域揭幕 打造全齡健康生活空間",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 13:08:27 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "跆拳道小將李宸楓踢出全國銀牌 信義國中小體育實力亮眼",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 13:10:02 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "彰化縣衛生局表揚115年績優志工及委員 促進健康服務",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 04:38:42 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "前議員李文正投入立委補選提名訴求還原開羅宣言歷史真相",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 13:38:17 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "轉知二林鎮公所辦理「2027二林鎮創意花燈彩繪比賽及展覽」活動，歡迎踴躍參加。",
+      "sourceName": "彰化縣政府",
+      "pubDate": "Thu, 03 Dec 2026 18:04:31 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "私校工會：未來15年 逾百所私中退場",
+      "sourceName": "自由時報",
+      "pubDate": "Thu, 03 Dec 2026 21:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "晶片手環帶動運動熱！彰化32校跑出8.5萬公里",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 14:42:39 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "【投書】國際身心障礙者日 融合教育別只剩口號",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 07:37:16 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "串聯16校、橫跨五縣市 東海大學揭牌成立中區AI人才培育協作輔導中心",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 12:30:05 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "彰化中興莊12月6日盛大開幕！金曲歌王殷正洋獻唱 眷村文化重現新生",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 12:34:11 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 教育",
+      "title": "16所大學共享AI課程資源 東海預測未來五年走向AI原生大學",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 10:19:06 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 社福",
+      "title": "轉知中華民國老人福利推動聯盟辦理116年度「孤獨處方箋計畫」合作社區招募，歡迎符合資格社區及團體踴躍申請",
+      "sourceName": "彰化縣政府",
+      "pubDate": "Fri, 04 Dec 2026 08:23:31 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 社福",
+      "title": "彰化縣議員楊子賢連任獲1萬4024票宣布捐出28萬選舉補助款助公益- 社會新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Fri, 04 Dec 2026 15:00:31 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 社福",
+      "title": "成功連任，彰化縣議員楊子賢捐出28萬補助款給公益團體。（照片競總提供）",
+      "sourceName": "台灣華報",
+      "pubDate": "Fri, 04 Dec 2026 08:28:43 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 社福",
+      "title": "彰縣議員當選人楊子賢做公益捐28萬餘元選舉補助款- 地方",
+      "sourceName": "華視新聞網",
+      "pubDate": "Fri, 04 Dec 2026 06:41:56 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 社福",
+      "title": "愛心承諾兌現！陳素月捐300萬選舉補助款做公益 彰縣議員楊子賢跟進28萬 | 太報",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Fri, 04 Dec 2026 09:51:47 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 社福",
+      "title": "說到做到！陳素月捐300萬選舉補助款 楊子賢跟進捐28萬行善",
+      "sourceName": "鏡新聞",
+      "pubDate": "Fri, 04 Dec 2026 06:55:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 社福",
+      "title": "選舉補助款化為公益暖流 陳素月承諾捐300萬 楊子賢也捐28萬助弱勢",
+      "sourceName": "翻爆",
+      "pubDate": "Fri, 04 Dec 2026 04:00:49 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 社福",
+      "title": "彰化表揚衛生保健績優志工 逾1700名志工深耕社區守護健康",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 10:03:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 社福",
+      "title": "母雞做了小雞也跟！繼陳素月後 楊子賢捐出全部選舉補助款",
+      "sourceName": "自由時報",
+      "pubDate": "Fri, 04 Dec 2026 04:15:19 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 社福",
+      "title": "（有影片）／把戰爭記憶畫成童趣故事 福興首創繪本明年出版",
+      "sourceName": "樂聯網",
+      "pubDate": "Fri, 04 Dec 2026 05:07:47 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 社福",
+      "title": "公益團體遭預算刪減波及楊子賢捐選舉補助款- 政治新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Fri, 04 Dec 2026 02:06:41 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方民生服務",
+      "query": "彰化 社福",
+      "title": "彰化榮服處榮欣志工獲輔導會多項表揚 志願服務與智慧照護成果受肯定",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 01:45:22 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "環境部表揚12縣市公廁業務成果 台中市、彰化縣等獲特優",
+      "sourceName": "報新聞 Mega News",
+      "pubDate": "Fri, 04 Dec 2026 09:03:04 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "(★★★) 因應空品不良，環保局已啟動應變，請縣民做好自身防護_最新消息",
+      "sourceName": "彰化縣環境保護局",
+      "pubDate": "Fri, 04 Dec 2026 03:09:20 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "芬園鄉長當選人指控遭恐嚇 彰化警方持續追查來源",
+      "sourceName": "公視新聞",
+      "pubDate": "Fri, 04 Dec 2026 11:51:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "一只手環跑出地球兩圈！彰化近2.6萬學童瘋運動",
+      "sourceName": "觀傳媒",
+      "pubDate": "Fri, 04 Dec 2026 13:08:51 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "彰化驚見垃圾屋！清潔隊1年清3次仍「長」回來 蚊蠅孳生逼走鄰居",
+      "sourceName": "三立新聞",
+      "pubDate": "Fri, 04 Dec 2026 06:21:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "焚化廠遇整修，中台灣垃圾大戰再起！彰化祭全台最嚴破袋檢查、雲林找後端消化，能擺脫垃圾山？",
+      "sourceName": "財訊",
+      "pubDate": "Thu, 03 Dec 2026 23:00:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "彰化福寶海堤工程勇奪金質獎、金安獎雙金殊榮 四河分署工程團隊打造海岸防護新典範",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Fri, 04 Dec 2026 06:56:51 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "李宸楓勇奪全國跆拳道銀牌彰化體育小將發光發熱- 體育新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Fri, 04 Dec 2026 14:52:52 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "防範火災 彰縣消防局籲落實菸蒂熄滅與清理",
+      "sourceName": "臺灣導報",
+      "pubDate": "Fri, 04 Dec 2026 11:03:04 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "美好彰化／30分鐘車程變3分鐘、在地製造獲國際設計大獎，彰化這些年的改變",
+      "sourceName": "鏡週刊Mirror Media",
+      "pubDate": "Fri, 04 Dec 2026 04:00:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "大葉大學第四座永續場域揭幕 打造全齡健康生活空間",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 13:08:27 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "讓長輩的記憶成為孩子的故事 福興原創繪本《阿梅與飛行場的大蘑菇》即將問世",
+      "sourceName": "勢傳媒",
+      "pubDate": "Fri, 04 Dec 2026 11:33:33 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "螺絲廠大火延燒食品廠！腐肉臭飄了17天...居民崩潰：蛆蟲四竄",
+      "sourceName": "ETtoday新聞雲",
+      "pubDate": "Fri, 04 Dec 2026 06:23:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "歡慶60周年校慶 和美展多元融合教育成果",
+      "sourceName": "新唐人亞太電視台",
+      "pubDate": "Fri, 04 Dec 2026 11:46:01 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "碳揭露CDP評比出爐！第一金連2年摘3A、兆豐金首獲3A 4家公股永續亮點一次看 | 太報",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Fri, 04 Dec 2026 04:10:28 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "影音/彰化市長青大學結業典禮展現長輩們積極學習、持續充實自我的熱忱- 最懂妳的女性風格誌",
+      "sourceName": "www.twjinmedia.com",
+      "pubDate": "Fri, 04 Dec 2026 05:43:59 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "彰化螺絲廠大火延燒食品廠 14天未清腐肉臭翻、蛆蟲四竄",
+      "sourceName": "自由時報",
+      "pubDate": "Fri, 04 Dec 2026 04:08:15 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "彰化縣長王惠美嘉勉信義國中小優秀跆拳道選手",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 14:15:19 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "大葉大學全齡健康促進場域啟用 智慧科技打造跨世代健康生活圈",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 13:09:02 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "彰化縣政府舉辦模範新住民表揚活動 12月13日延平公園登場",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 02:41:26 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "台中空污又怪中火？杜承哲點名盧秀燕：有人八年來都在鬼打牆| 網紅",
+      "sourceName": "Newtalk新聞",
+      "pubDate": "Fri, 04 Dec 2026 10:38:33 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "彰化祕境打卡景點 福寶海堤獲雙金",
+      "sourceName": "中時新聞網",
+      "pubDate": "Thu, 03 Dec 2026 20:10:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "桃園廠停擺拖累美光產能？ 經長：自信外商會持續投資台灣",
+      "sourceName": "自由財經",
+      "pubDate": "Thu, 03 Dec 2026 21:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "兒童公園起火 彰化縣累計104件 消防局籲小小菸蒂莫輕忽",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 09:53:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 環境",
+      "title": "全球可持續時尚發展指數發佈 賦能時尚產業綠色轉型",
+      "sourceName": "newsdaily.tw",
+      "pubDate": "Fri, 04 Dec 2026 01:39:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 治安",
+      "title": "從校園到駕訓全面守護 臺東道安成果獲中央肯定",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 10:24:11 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 災害",
+      "title": "轉知彰化縣政府115年1-9月交通事故及交通安全宣導",
+      "sourceName": "彰化縣政府",
+      "pubDate": "Fri, 04 Dec 2026 12:41:55 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 災害",
+      "title": "第二次替代役驗證型競賽再傳捷報 臺南市獲全國第三",
+      "sourceName": "臺南市政府新聞及國際關係處",
+      "pubDate": "Fri, 04 Dec 2026 10:29:21 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 災害",
+      "title": "慶祝國際移民日暨彰化縣模範新住民表揚 12/13延平公園登場 | 王秀禾 | 地方新聞",
+      "sourceName": "風傳媒",
+      "pubDate": "Fri, 04 Dec 2026 07:59:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 災害",
+      "title": "彰化產業升級補助收件逾700件帶動投資突破10億元| 台灣好新聞",
+      "sourceName": "LINE TODAY",
+      "pubDate": "Fri, 04 Dec 2026 07:39:24 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 災害",
+      "title": "職安守護・愛不打烊 彰化縣攜手各界守護彰化勞工平安",
+      "sourceName": "彰化縣政府",
+      "pubDate": "Thu, 03 Dec 2026 17:09:36 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 災害",
+      "title": "中台灣暨女性縣市長聯盟平台記者會展現八年豐碩合作成果- 生活新聞",
+      "sourceName": "PChome Online 新聞",
+      "pubDate": "Fri, 04 Dec 2026 00:18:15 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 災害",
+      "title": "轉知二林鎮公所辦理「2027二林鎮創意花燈彩繪比賽及展覽」活動，歡迎踴躍參加。",
+      "sourceName": "彰化縣政府",
+      "pubDate": "Thu, 03 Dec 2026 18:04:31 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 災害",
+      "title": "彰化表揚績優志工與委員 千人同心守護健康傳遞志願服務大愛",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 08:50:51 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "地方風險事件",
+      "query": "彰化 災害",
+      "title": "臺南市民政局參加替代役競賽 獲全國第三名",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 00:03:05 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港福興觀光活動",
+      "query": "鹿港 觀光",
+      "title": "全臺十大熱門商圈排名揭曉！逢甲聲量飆破15萬筆奪冠臺中購物節助攻觀光消費熱潮｜熱門話題",
+      "sourceName": "網路溫度計 DailyView",
+      "pubDate": "Fri, 04 Dec 2026 03:38:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港福興觀光活動",
+      "query": "鹿港 觀光",
+      "title": "屏東觀光雙軌搶攻星馬市場！ 攜手指標性旅行業者與人氣祖孫KOL 打造南臺灣旅遊新亮點",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 12:37:23 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港福興觀光活動",
+      "query": "鹿港 觀光",
+      "title": "逾500攤大促銷！社頭織襪芭樂節11日登場",
+      "sourceName": "新唐人亞太電視台",
+      "pubDate": "Fri, 04 Dec 2026 03:15:04 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港福興觀光活動",
+      "query": "鹿港 觀光",
+      "title": "安全檢核不過 重機上國道遭否決",
+      "sourceName": "中時新聞網",
+      "pubDate": "Thu, 03 Dec 2026 20:10:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港福興觀光活動",
+      "query": "鹿港 觀光",
+      "title": "原北港武德殿附屬建築坍塌 修復動工",
+      "sourceName": "自由時報",
+      "pubDate": "Thu, 03 Dec 2026 21:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港福興觀光活動",
+      "query": "鹿港 觀光",
+      "title": "國道拖吊費調漲 小客車漲20％最高",
+      "sourceName": "中時新聞網",
+      "pubDate": "Thu, 03 Dec 2026 20:10:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港福興觀光活動",
+      "query": "鹿港 觀光",
+      "title": "台北耶誕愛無限 大安森林公園點燈",
+      "sourceName": "自由時報",
+      "pubDate": "Thu, 03 Dec 2026 21:30:00 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港福興觀光活動",
+      "query": "鹿港 觀光",
+      "title": "私刻兩任分局長、偵查隊長職章 中山分局「懶警」盜蓋1年3月起訴",
+      "sourceName": "中時新聞網",
+      "pubDate": "Fri, 04 Dec 2026 01:51:53 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港福興觀光活動",
+      "query": "福興 活動",
+      "title": "（有影片）／把戰爭記憶畫成童趣故事 福興首創繪本明年出版",
+      "sourceName": "觀傳媒",
+      "pubDate": "Fri, 04 Dec 2026 13:07:43 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港福興觀光活動",
+      "query": "福興 活動",
+      "title": "福興首部原創繪本亮相 91歲阿嬤成活歷史教材",
+      "sourceName": "Yahoo新聞",
+      "pubDate": "Fri, 04 Dec 2026 14:31:09 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港福興觀光活動",
+      "query": "福興 活動",
+      "title": "台中空氣品質轉差啟動應變 市府呼籲減少戶外活動",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 14:03:23 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港福興觀光活動",
+      "query": "福興 活動",
+      "title": "新北市舉辦2026新北歡樂耶誕城活動 12月4日至6日德國市集登場",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 08:43:59 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港福興觀光活動",
+      "query": "福興 活動",
+      "title": "彰化縣政府舉辦模範新住民表揚活動 12月13日延平公園登場",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 02:32:53 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港福興觀光活動",
+      "query": "福興 活動",
+      "title": "福興鄉首部原創繪本《阿梅與飛行場的大蘑菇》 讓長輩記憶成為孩子的故事",
+      "sourceName": "台灣好新聞",
+      "pubDate": "Fri, 04 Dec 2026 15:21:54 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港福興觀光活動",
+      "query": "福興 活動",
+      "title": "嚴防大型車超載與內輪差奪命！佳里警祭出「活動地磅」 嚴格取締大型車超載違規",
+      "sourceName": "蕃新聞",
+      "pubDate": "Fri, 04 Dec 2026 10:52:04 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港福興觀光活動",
+      "query": "福興 活動",
+      "title": "宜蘭縣政府衛生局辦癌症篩檢及疫苗施打活動 12月6日舉行",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 02:41:10 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港福興觀光活動",
+      "query": "福興 觀光",
+      "title": "讓長輩的記憶成為孩子的故事 福興原創繪本《阿梅與飛行場的大蘑菇》即將問世",
+      "sourceName": "新頭條",
+      "pubDate": "Fri, 04 Dec 2026 10:22:41 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    },
+    {
+      "feed": "鹿港福興觀光活動",
+      "query": "福興 觀光",
+      "title": "（有影片）／把戰爭記憶畫成童趣故事 福興首創繪本明年出版",
+      "sourceName": "LIFE 生活網",
+      "pubDate": "Fri, 04 Dec 2026 13:07:47 GMT",
+      "reason": "RSS 發布時間不是 2026-12-05"
+    }
+  ],
+  "opinionItems": [],
+  "dailyPostIdeas": [],
+  "socialWatchTasks": [
+    {
+      "id": "SOCIAL-2026-12-05-1JCESEX",
+      "date": "2026-12-05",
+      "targetType": "熱門社群",
+      "platform": "Facebook",
+      "queryName": "今日高回覆熱門貼文＋彰化 / 鹿港 / 福興 / 秀水",
+      "url": "https://www.facebook.com/search/posts/?q=%E5%BD%B0%E5%8C%96%20%E9%B9%BF%E6%B8%AF%20%E7%A6%8F%E8%88%88%20%E7%A7%80%E6%B0%B4",
+      "status": "待人工確認",
+      "notes": "請確認今日公開內容中，回覆率、互動數、留言數、分享數或觀看數較高，且與彰化、鹿港鎮、福興鄉、秀水鄉相關的熱門話題，再新增為社群輿情。"
+    },
+    {
+      "id": "SOCIAL-2026-12-05-1NUURR3",
+      "date": "2026-12-05",
+      "targetType": "熱門社群",
+      "platform": "Instagram",
+      "queryName": "今日高互動熱門貼文＋彰化 / 鹿港 / 福興 / 秀水",
+      "url": "https://www.instagram.com/explore/tags/%E5%BD%B0%E5%8C%96/",
+      "status": "待人工確認",
+      "notes": "請確認今日公開內容中，回覆率、互動數、留言數、分享數或觀看數較高，且與彰化、鹿港鎮、福興鄉、秀水鄉相關的熱門話題，再新增為社群輿情。"
+    },
+    {
+      "id": "SOCIAL-2026-12-05-6BL4G2",
+      "date": "2026-12-05",
+      "targetType": "熱門社群",
+      "platform": "Threads",
+      "queryName": "今日高回覆熱門討論＋彰化 / 鹿港 / 福興 / 秀水",
+      "url": "https://www.threads.com/search?q=%E5%BD%B0%E5%8C%96%20%E9%B9%BF%E6%B8%AF%20%E7%A6%8F%E8%88%88%20%E7%A7%80%E6%B0%B4",
+      "status": "待人工確認",
+      "notes": "請確認今日公開內容中，回覆率、互動數、留言數、分享數或觀看數較高，且與彰化、鹿港鎮、福興鄉、秀水鄉相關的熱門話題，再新增為社群輿情。"
+    },
+    {
+      "id": "SOCIAL-2026-12-05-1M65FLU",
+      "date": "2026-12-05",
+      "targetType": "熱門社群",
+      "platform": "YouTube",
+      "queryName": "今日高觀看熱門影片＋彰化 / 鹿港 / 福興 / 秀水",
+      "url": "https://www.youtube.com/results?search_query=%E5%BD%B0%E5%8C%96+%E9%B9%BF%E6%B8%AF+%E7%A6%8F%E8%88%88+%E7%A7%80%E6%B0%B4",
+      "status": "待人工確認",
+      "notes": "請確認今日公開內容中，回覆率、互動數、留言數、分享數或觀看數較高，且與彰化、鹿港鎮、福興鄉、秀水鄉相關的熱門話題，再新增為社群輿情。"
+    },
+    {
+      "id": "SOCIAL-2026-12-05-AK3QSX",
+      "date": "2026-12-05",
+      "targetType": "熱門社群",
+      "platform": "Dcard",
+      "queryName": "今日高回覆熱門話題＋彰化 / 鹿港 / 福興 / 秀水",
+      "url": "https://www.dcard.tw/search?query=%E5%BD%B0%E5%8C%96%20%E9%B9%BF%E6%B8%AF%20%E7%A6%8F%E8%88%88%20%E7%A7%80%E6%B0%B4",
+      "status": "待人工確認",
+      "notes": "請確認今日公開內容中，回覆率、互動數、留言數、分享數或觀看數較高，且與彰化、鹿港鎮、福興鄉、秀水鄉相關的熱門話題，再新增為社群輿情。"
+    },
+    {
+      "id": "SOCIAL-2026-12-05-BOF6E6",
+      "date": "2026-12-05",
+      "targetType": "熱門社群",
+      "platform": "PTT",
+      "queryName": "今日高回覆熱門話題＋彰化 / 鹿港 / 福興 / 秀水",
+      "url": "https://www.google.com/search?q=site%3Aptt.cc+%E5%BD%B0%E5%8C%96+%E9%B9%BF%E6%B8%AF+%E7%A6%8F%E8%88%88+%E7%A7%80%E6%B0%B4",
+      "status": "待人工確認",
+      "notes": "請確認今日公開內容中，回覆率、互動數、留言數、分享數或觀看數較高，且與彰化、鹿港鎮、福興鄉、秀水鄉相關的熱門話題，再新增為社群輿情。"
+    }
+  ],
+  "summary": {
+    "totalItems": 0,
+    "highImportance": 0,
+    "negativeOrControversial": 0,
+    "changhuaRelated": 0,
+    "lukangOrFuxing": 0,
+    "postIdeas": 0,
+    "feedErrors": 0,
+    "filteredOut": 477
+  }
+}
